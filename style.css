@@ -100,11 +100,14 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .photo-loading { padding-bottom: 36px; }
 .photo-loading .who p { color: #e2eafa; }
 .photo-loading .reg { border-color: #c7d0ea; }
-/* Keep the featured plane in frame in off-centre Commons shots. */
+/* Keep off-centre and steeply banked aircraft in frame. */
 #jet-JA73NG .commons::before { background-position: 40% 15%; background-size: 135% auto; }
 #jet-JA607A .commons::before { background-position: center 94%; }
 #jet-B-18101 .commons::before { background-position: center bottom; }
 #jet-PK-GPY .commons::before { background-position: center 75%; }
+#jet-JA344J .commons::before { background-position: center 25%; }
+#jet-JA339J .commons::before { background-position: center 68%; }
+#jet-JA807X .commons { padding-top: 65%; }
 .with-photo .head {
   padding-bottom: 12px; position: relative;
   background: rgb(11 23 47 / .88);

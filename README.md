@@ -137,6 +137,11 @@ and shades the text area. To replace a photo, visually verify the exact paint,
 registration and permission to
 republish, then update both the tracked image and its manifest entry.
 
+This ad-free fan site uses five photos for noncommercial purposes under
+[CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). Before any
+commercial use, replace or remove JA609A, JA819A, JA807X, JA344J and JA339J
+or obtain separate permission. Check the manifest for all other license terms.
+
 For a private override, create `photos-local/` next to `index.html` and save a JPEG
 under its exact registration, for example `photos-local/JA894A.jpg`. Run the loopback
 server above and reload the board. Only localhost, IPv4 loopback and IPv6 loopback

@@ -278,5 +278,55 @@
     "source": "https://commons.wikimedia.org/wiki/File:Alaska_Airlines_Boeing_737-890_N537AS_(Friendship_and_Beyond_at_Disneyland_Resort_-_Pixar_Pier_livery)_at_JFK_Airport.jpg",
     "file": "N537AS.jpg",
     "historical": false
+  },
+  "JA609A": {
+    "file": "JA609A.jpg",
+    "year": 2026,
+    "historical": false,
+    "photographer": "saku_y",
+    "title": "ANA JA609A \"ちいかわジェット(Chiikawa Jet)\"",
+    "source": "https://www.flickr.com/photos/saku_y/55610640016/",
+    "license": "CC BY-NC 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "JA807X": {
+    "file": "JA807X.jpg",
+    "year": 2026,
+    "historical": false,
+    "photographer": "saku_y",
+    "title": "Solaseed Air JA807X \"Go! forward Kumamoto\"",
+    "source": "https://www.flickr.com/photos/saku_y/55681797848/",
+    "license": "CC BY-NC 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "JA344J": {
+    "file": "JA344J.jpg",
+    "year": 2026,
+    "historical": false,
+    "photographer": "saku_y",
+    "title": "Japan Airlines JA344J \"JAL Tunku Tunku JET/GREEN×EXPO 2027\"",
+    "source": "https://www.flickr.com/photos/saku_y/55667369725/",
+    "license": "CC BY-NC 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "JA339J": {
+    "file": "JA339J.jpg",
+    "year": 2026,
+    "historical": false,
+    "photographer": "saku_y",
+    "title": "Japan Airlines JA339J \"JAL Jubilee Express\"",
+    "source": "https://www.flickr.com/photos/saku_y/55567212417/",
+    "license": "CC BY-NC 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "JA819A": {
+    "file": "JA819A.jpg",
+    "year": 2026,
+    "historical": false,
+    "photographer": "Kwok Ho Eddie Wong",
+    "title": "NH B788 JA819A @ NH628",
+    "source": "https://www.flickr.com/photos/f14eddiewong/55605316280/",
+    "license": "CC BY-NC 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc/4.0/"
   }
 }
