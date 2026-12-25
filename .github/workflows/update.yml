@@ -1,0 +1,71 @@
+name: Update and deploy
+
+on:
+  schedule:
+    # Every 20 minutes, away from the top of the hour (GitHub's busiest time).
+    - cron: "7,27,47 * * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: wheres-my-jet
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          # Branch tip, not the triggering commit: a queued run must see the last run's data.
+          ref: ${{ github.ref_name }}
+
+      - name: Run tests
+        if: github.event_name != 'schedule'
+        run: python3 -m unittest discover -s tests
+
+      - name: Fetch live data
+        id: fetch
+        run: python3 scripts/update.py
+
+      - name: Commit status.json if aircraft data changed
+        if: steps.fetch.outputs.changed == 'true' && github.ref_name == 'main'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/status.json
+          git commit -m "data: update jet status"
+          # If main moved during the run, replay our data commit on top of it.
+          git push || { git pull --rebase -X theirs && git push; }
+
+      - name: Assemble the site
+        run: |
+          mkdir -p _site/data
+          cp index.html app.js style.css jets.json _site/
+          cp data/status.json _site/data/
+
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site
+
+  deploy:
+    needs: update
+    if: github.ref_name == 'main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5

@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Where's My Jet? Special-livery plane board</title>
+  <meta name="description" content="Where are the special-livery jets right now?">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✈️</text></svg>">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+        integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+          integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#board">Skip to the jets</a>
+  <header>
+    <p class="kicker">Spotter’s board</p>
+    <h1>Where’s My Jet?</h1>
+    <p id="summary" class="summary" role="status">Looking for jets…</p>
+    <p id="checked" class="checked"></p>
+  </header>
+
+  <main>
+    <noscript><p class="notice">This board needs JavaScript to show the jets.</p></noscript>
+    <p id="notice" class="notice" hidden></p>
+
+    <nav class="filters" aria-label="Filter jets">
+      <div class="chips" id="airline-filter" role="group" aria-label="Airline"></div>
+      <div class="chips" id="theme-filter" role="group" aria-label="Theme"></div>
+    </nav>
+
+    <section aria-labelledby="map-title">
+      <h2 id="map-title">In the air <span id="map-count"></span></h2>
+      <div id="map" aria-label="Map of airborne jets"></div>
+      <p id="map-note" class="map-note"></p>
+    </section>
+
+    <section id="board" aria-labelledby="board-title" tabindex="-1">
+      <h2 id="board-title">The fleet</h2>
+      <ul id="cards" class="cards"></ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>Aircraft positions: <a href="https://www.adsb.lol/">adsb.lol</a>
+      (<a href="https://opendatacommons.org/licenses/odbl/1-0/">ODbL 1.0</a>) and
+      <a href="https://adsb.fi/">adsb.fi</a>.
+      Routes: <a href="https://github.com/vradarserver/standing-data">Virtual Radar Server standing data</a> (CC0);
+      usual route for a callsign, not today’s schedule.
+      Airports: <a href="https://ourairports.com/data/">OurAirports</a>.
+      Map © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>.</p>
+    <p>Arrival times are rough estimates from distance and speed. Liveries, aircraft swaps and coverage gaps happen:
+      check the airline before you travel to see one. Unofficial fan project, not affiliated with any airline or brand.</p>
+  </footer>
+</body>
+</html>
