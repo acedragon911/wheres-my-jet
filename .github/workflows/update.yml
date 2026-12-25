@@ -47,9 +47,11 @@ jobs:
 
       - name: Assemble the site
         run: |
-          mkdir -p _site/data
+          mkdir -p _site/data _site/photos
           cp index.html app.js style.css jets.json _site/
           cp data/status.json _site/data/
+          # Ship only tracked public images and credits. Never copy photos-local/.
+          git ls-files -z 'photos/*.jpg' 'photos/*.png' photos/credits.json | xargs -0 -I {} cp {} _site/photos/
 
       - uses: actions/upload-pages-artifact@v5
         with:

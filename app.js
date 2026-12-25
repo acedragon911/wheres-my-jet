@@ -7,6 +7,10 @@ const ORDER = { airborne: 0, on_ground: 1, last_seen: 2, unknown: 3 };
 const $ = (id) => document.getElementById(id);
 const filter = { airline: "All", theme: "All" };
 let jets = [];
+let credits = {};
+const photos = new Map();
+const localHost = location.hostname === "localhost" || location.hostname === "[::1]"
+  || /^127(?:\.\d{1,3}){3}$/.test(location.hostname);
 let status = null;
 let statusProblem = "";
 let map = null;
@@ -133,6 +137,61 @@ function describe(jet) {
 }
 
 /* ---------- cards ---------- */
+function externalLink(text, href) {
+  const link = el("a", "", text);
+  link.href = href;
+  link.target = "_blank";
+  link.rel = "noopener noreferrer";
+  return link;
+}
+
+function imageAvailable(url) {
+  return new Promise((resolve) => {
+    const image = new Image();
+    image.onload = () => resolve(true);
+    image.onerror = () => resolve(false);
+    image.src = url;
+  });
+}
+
+async function findPhoto(reg) {
+  if (!/^[A-Z0-9-]+$/.test(reg)) return null;
+  if (localHost) {
+    const url = new URL(`photos-local/${reg}.jpg`, location.href).href;
+    if (await imageAvailable(url)) return { url };
+  }
+  const credit = credits[reg];
+  if (!credit || !/^[A-Z0-9-]+\.(jpg|png)$/.test(credit.file)) return null;
+  const url = `photos/${credit.file}`;
+  return await imageAvailable(url) ? { url, credit } : null;
+}
+
+async function addPhoto(reg, cover, foot) {
+  // Filters and minute updates rebuild cards. Probe each file only once per visit.
+  if (credits[reg]) cover.classList.add("photo-loading");
+  if (!photos.has(reg)) photos.set(reg, findPhoto(reg));
+  const photo = await photos.get(reg);
+  cover.classList.remove("photo-loading");
+  if (!photo) {
+    const link = externalLink("See photos",
+      `https://www.jetphotos.com/registration/${encodeURIComponent(reg)}`);
+    link.setAttribute("aria-label", `See photos of ${reg} on JetPhotos (new tab)`);
+    foot.append(link);
+    return;
+  }
+
+  const { url, credit } = photo;
+  cover.classList.add("with-photo");
+  cover.style.setProperty("--photo", `url("${url}")`);
+  if (!credit) return;
+  cover.classList.add("commons");
+  if (credit.historical) cover.prepend(el("span", "archive", `Earlier livery · ${credit.year}`));
+  const author = externalLink(credit.photographer, credit.source);
+  author.title = credit.title;
+  const license = externalLink(credit.license, credit.licenseUrl);
+  cover.after(el("p", "credit", "© ", author, " · ", license));
+}
+
 function stat(label, value) {
   return el("div", "stat", el("dt", "", label), el("dd", "", value));
 }
@@ -173,7 +232,9 @@ function card(view) {
     button.addEventListener("click", () => showOnMap(jet.registration));
     foot.append(button);
   }
-  item.append(head, body, foot);
+  const cover = el("div", "cover", head);
+  item.append(cover, body, foot);
+  addPhoto(jet.registration, cover, foot);
   return item;
 }
 
@@ -271,7 +332,11 @@ function render() {
   const focused = active && $("cards").contains(active) ? active.closest(".card").id : null;
   $("cards").replaceChildren(...(shown.length ? shown.map(card)
     : [el("li", "empty", jets.length ? "No jets match both filters." : "No jets to show.")]));
-  if (focused) $(focused)?.querySelector("button")?.focus({ preventScroll: true });
+  // Cached photo links are restored in a microtask after the cards are built.
+  if (focused) queueMicrotask(() => {
+    const controls = $(focused)?.querySelectorAll("button, a") || [];
+    [...controls].find((node) => node.href === active.href)?.focus({ preventScroll: true });
+  });
   drawMap(shown);
 
   const count = (s) => all.filter((v) => v.state === s).length;
@@ -322,7 +387,8 @@ async function start() {
   chips("airline-filter", "airline", [...new Set(jets.map((j) => j.airline))]);
   chips("theme-filter", "theme", [...new Set(jets.map((j) => j.theme).filter(Boolean))]);
   try { initMap(); } catch { map = null; $("map").hidden = true; }
-  await loadStatus();
+  const [, gallery] = await Promise.all([loadStatus(), getJSON("photos/credits.json").catch(() => null)]);
+  credits = gallery || {};
   render();
   setInterval(render, 60 * 1000);
   setInterval(async () => { await loadStatus(); render(); }, 5 * 60 * 1000);

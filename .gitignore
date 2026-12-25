@@ -2,3 +2,5 @@ __pycache__/
 *.tmp
 _site/
 .DS_Store
+
+/photos-local/

@@ -86,10 +86,29 @@ The run started by your first push will fail at `deploy` if Pages was not yet sw
 ```sh
 python3 scripts/update.py                  # live fetch, rewrites data/status.json
 python3 -m unittest discover -s tests      # offline tests
-python3 -m http.server                     # then open http://localhost:8000
+python3 -m http.server 8000 --bind 127.0.0.1  # open http://127.0.0.1:8000/
 ```
 
 Python 3.9+ standard library only.
+
+## Card photos
+
+Public images are Wikimedia Commons thumbnails stored in `photos/`. Each card links to
+the photographer’s source page and license. [The manifest](photos/credits.json) records
+the original title, registration, year and license. The layout crops each image to fit
+and shades the text area. An **Earlier livery** label marks photos taken before the
+featured paint scheme. To replace a photo, verify the registration and permission to
+republish, then update both the tracked image and its manifest entry.
+
+For a private override, create `photos-local/` next to `index.html` and save a JPEG
+under its exact registration, for example `photos-local/JA894A.jpg`. Run the loopback
+server above and reload the board. Only localhost, IPv4 loopback and IPv6 loopback
+check this folder. A missing or unreadable override falls back to the public photo.
+Without either photo the card offers **See photos** on JetPhotos.
+
+Keep the server bound to loopback. Anyone who can reach a server serving the checkout
+can request files directly. Git ignores `photos-local/` and Pages only copies tracked
+public photos.
 
 Unofficial fan project; not affiliated with any airline, The Pokémon Company, Sanrio or other
 brand owner. Icons are plain emoji.
