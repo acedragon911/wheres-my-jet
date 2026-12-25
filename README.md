@@ -4,16 +4,51 @@ A static board of special-livery airliners: which are in the air, where they are
 and where the rest were last seen. Vanilla HTML/CSS/JS, hosted on GitHub Pages, data refreshed
 by a GitHub Action. No API keys, no paid services.
 
+## Fleet coverage
+
+The 24 December 2026 snapshot covers 674 passenger jets across six regions. It is a
+curated sample. The flight feed updates independently of the paint list. A jet can
+be in service without being airborne or visible to receivers right now.
+
+| Region of airline | Jets |
+|---|---:|
+| Africa | 18 |
+| Asia | 357 |
+| Europe | 112 |
+| North America (including Central America and the Caribbean) | 138 |
+| Oceania | 16 |
+| South America | 33 |
+
+The registration, airline, type and scheme were checked against the 18 December
+[Airport Webcams special livery index](https://airportwebcams.net/special-liveries/).
+For the expanded list, the `activity` field in [jets.json](jets.json) gives an
+example callsign from [adsb.lol’s 24 December archive](https://github.com/adsblol/globe_history_2026/releases/tag/v2026.12.24-planes-readsb-staging-0)
+([ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/)). The registration and
+aircraft type had to agree with an observed flight above 5,500 ft at 140 knots
+or more. The original fleet also has observed callsigns, including [JA923A on
+ANA841](https://github.com/acedragon911/wheres-my-jet/blob/dd9240f/data/status.json)
+on the evening of 24 December US Eastern time. Activity is evidence of flying,
+not proof of paint. The airline or a recent photo is the best check before a trip.
+
+Excluded freighters, propeller aircraft, ambiguous operators, known past schemes,
+most small decals and entries without good activity evidence. A one-day sample
+misses aircraft on rest days, in maintenance and in areas with poor reception.
+The index may lag repaints. Refresh the snapshot and its source dates when
+adding or retiring jets. Regions group operators, with Türkiye in Asia and
+Russia in Europe. The original themed collection and the broader character
+category have separate theme filters.
+
 ## Add a jet
 
 Add one line to `jets.json`:
 
 ```json
-{"name": "My Jet", "airline": "ANA", "iata": "NH", "icao": "ANA", "type": "Boeing 787-9", "registration": "JA000A", "color": "#3366cc", "emoji": "🛩️", "theme": "Pokémon", "home": "Where it usually flies"},
+{"name": "My Jet", "airline": "ANA", "country": "Japan", "region": "Asia", "iata": "NH", "icao": "ANA", "activity": "ANA765", "type": "Boeing 787-9", "registration": "JA000A", "color": "#3366cc", "emoji": "🛩️", "theme": "Pokémon", "home": "Where it usually flies"},
 ```
 
 `icao` is the callsign prefix (used to recognise the airline's own flights), `iata` turns
-`ANA765` into `NH765`, and `theme` creates the filter buttons. To retire a jet, delete its line.
+`ANA765` into `NH765`, and the filter menus are populated from the fleet.
+To retire a jet, delete its line and remove any public photo and credit.
 
 ## What the statuses mean
 
@@ -39,8 +74,10 @@ Arrival times are estimates from distance and ground speed, not schedules.
   with [adsb.fi](https://adsb.fi/) ([terms](https://github.com/adsbfi/opendata): personal,
   non-commercial use, cite and link; 1 request per second) for any jet the first did not return
   with a position. Keep this project non-commercial, or remove adsb.fi from `SOURCES`.
-- One request lists every registration (not one per jet), so a run costs at most one call per source
-  and stays inside adsb.lol's daily limit. Each request is retried once.
+- At most three batches of 300 registrations, with at most one retry per request.
+  At 72 scheduled runs per day the worst case is 432 adsb.lol calls, leaving 68
+  for extra runs per IP. Revisit the budget before expanding past 900 aircraft.
+  The updater spaces secondary requests and isolates failures by batch.
 - airplanes.live is not used: it now requires an API key.
 - Routes: [Virtual Radar Server standing data](https://github.com/vradarserver/standing-data) (CC0),
   via `vrs-standing-data.adsb.lol`.
@@ -93,18 +130,19 @@ Python 3.9+ standard library only.
 
 ## Card photos
 
-Public images are Wikimedia Commons thumbnails stored in `photos/`. Each card links to
+Public images are from Wikimedia Commons and Flickr and stored in `photos/`. Each photo links to
 the photographer’s source page and license. [The manifest](photos/credits.json) records
 the original title, registration, year and license. The layout crops each image to fit
-and shades the text area. An **Earlier livery** label marks photos taken before the
-featured paint scheme. To replace a photo, verify the registration and permission to
+and shades the text area. To replace a photo, visually verify the exact paint,
+registration and permission to
 republish, then update both the tracked image and its manifest entry.
 
 For a private override, create `photos-local/` next to `index.html` and save a JPEG
 under its exact registration, for example `photos-local/JA894A.jpg`. Run the loopback
 server above and reload the board. Only localhost, IPv4 loopback and IPv6 loopback
 check this folder. A missing or unreadable override falls back to the public photo.
-Without either photo the card offers **See photos** on JetPhotos.
+Without either photo the card offers **See photos** on the jet’s `photoPage`
+or JetPhotos registration page. The photo filter uses the public manifest.
 
 Keep the server bound to loopback. Anyone who can reach a server serving the checkout
 can request files directly. Git ignores `photos-local/` and Pages only copies tracked

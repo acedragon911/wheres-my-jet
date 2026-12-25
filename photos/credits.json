@@ -1,14 +1,4 @@
 {
-  "JA609A": {
-    "file": "JA609A.jpg",
-    "year": 2016,
-    "historical": true,
-    "photographer": "Masahiro TAKAGI",
-    "title": "All Nippon Airways Boeing 767-300ER (JA609A) at Tokyo Haneda Airport.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:All_Nippon_Airways_Boeing_767-300ER_(JA609A)_at_Tokyo_Haneda_Airport.jpg",
-    "license": "CC BY 2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
-  },
   "JA894A": {
     "file": "JA894A.jpg",
     "year": 2026,
@@ -28,36 +18,6 @@
     "source": "https://commons.wikimedia.org/wiki/File:JA784A(Pok%C3%A9mon_Jet)B777-381ER.jpg",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "JA819A": {
-    "file": "JA819A.jpg",
-    "year": 2017,
-    "historical": true,
-    "photographer": "Masahiro TAKAGI",
-    "title": "All Nippon Airways Boeing 787-8 (JA819A) at Tokyo Haneda Airport (2).jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:All_Nippon_Airways_Boeing_787-8_(JA819A)_at_Tokyo_Haneda_Airport_(2).jpg",
-    "license": "CC BY 2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
-  },
-  "JA923A": {
-    "file": "JA923A.jpg",
-    "year": 2023,
-    "historical": true,
-    "photographer": "Windmemories",
-    "title": "20230911 Boeing 787-9 of All Nippon Airways (JA923A) at HND.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:20230911_Boeing_787-9_of_All_Nippon_Airways_(JA923A)_at_HND.jpg",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "JA56AN": {
-    "file": "JA56AN.jpg",
-    "year": 2010,
-    "historical": true,
-    "photographer": "J o",
-    "title": "ANK B737-800 JA56AN ITM 20100429-001.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:ANK_B737-800_JA56AN_ITM_20100429-001.jpg",
-    "license": "CC BY-SA 3.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
   },
   "B-18101": {
     "file": "B-18101.jpg",
@@ -119,16 +79,6 @@
     "license": "CC BY-SA 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
   },
-  "B-16740": {
-    "file": "B-16740.jpg",
-    "year": 2017,
-    "historical": true,
-    "photographer": "John Taggart",
-    "title": "B-16740 28102017LHR (38105536935).jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:B-16740_28102017LHR_(38105536935).jpg",
-    "license": "CC BY-SA 2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
-  },
   "9V-OJJ": {
     "file": "9V-OJJ.jpg",
     "year": 2026,
@@ -149,16 +99,6 @@
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   },
-  "JA807X": {
-    "file": "JA807X.jpg",
-    "year": 2024,
-    "historical": true,
-    "photographer": "BWard 1997",
-    "title": "Solaseed Air JA807X 737-81D HND 17-09-2024 (1).jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Solaseed_Air_JA807X_737-81D_HND_17-09-2024_(1).jpg",
-    "license": "CC BY 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
-  },
   "JA73NG": {
     "file": "JA73NG.jpg",
     "year": 2023,
@@ -168,26 +108,6 @@
     "source": "https://commons.wikimedia.org/wiki/File:HANEDA_INTERNATIONAL_AIRPORT_28-FEB-2023_(52890870432).jpg",
     "license": "CC BY-SA 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
-  },
-  "JA344J": {
-    "file": "JA344J.jpg",
-    "year": 2019,
-    "historical": true,
-    "photographer": "Alan Wilson",
-    "title": "Boeing 737-846 ‘JA344J’ Japan Airlines (47572423592).jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Boeing_737-846_%E2%80%98JA344J%E2%80%99_Japan_Airlines_(47572423592).jpg",
-    "license": "CC BY-SA 2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
-  },
-  "JA339J": {
-    "file": "JA339J.jpg",
-    "year": 2018,
-    "historical": true,
-    "photographer": "Japanbird",
-    "title": "JA339J (aircraft) Ukishima-cho Park.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:JA339J_(aircraft)_Ukishima-cho_Park.jpg",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   },
   "PK-GMU": {
     "file": "PK-GMU.jpg",
@@ -201,12 +121,162 @@
   },
   "PK-GPY": {
     "file": "PK-GPY.jpg",
-    "year": 2023,
-    "historical": true,
-    "photographer": "Steven Byles",
-    "title": "GARUDA INDONESIA A330-343E PK-GPY HND RJTT 29-MAR-2023 (52779140814).jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:GARUDA_INDONESIA_A330-343E_PK-GPY_HND_RJTT_29-MAR-2023_(52779140814).jpg",
+    "year": 2026,
+    "historical": false,
+    "photographer": "Mitchell R Hope",
+    "source": "https://www.flickr.com/photos/mitchulhope/55481723562/",
+    "title": "Garuda Indonesia | PK-GPY | Airbus A330-343 (Pokémon Livery) | Melbourne International Airport (MEL/YMML)",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "B-16740": {
+    "file": "B-16740.jpg",
+    "year": 2025,
+    "historical": false,
+    "photographer": "Walmaul",
+    "source": "https://commons.wikimedia.org/wiki/File:B-16740.jpg",
+    "title": "B-16740.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "VH-ZND": {
+    "title": "Qantas (Yam Dreaming Livery), VH-ZND, Boeing 787-9 Dreamliner (49596942288).jpg",
+    "year": 2019,
     "license": "CC BY-SA 2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "photographer": "Anna Zvereva",
+    "source": "https://commons.wikimedia.org/wiki/File:Qantas_(Yam_Dreaming_Livery),_VH-ZND,_Boeing_787-9_Dreamliner_(49596942288).jpg",
+    "file": "VH-ZND.jpg",
+    "historical": false
+  },
+  "ZK-NZE": {
+    "title": "ZK-NZE (2).jpg",
+    "year": 2026,
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "photographer": "Liam Thompson",
+    "source": "https://commons.wikimedia.org/wiki/File:ZK-NZE_(2).jpg",
+    "file": "ZK-NZE.jpg",
+    "historical": false
+  },
+  "JA381A": {
+    "title": "JA381A NRT 27.12.23 (53483036983).jpg",
+    "year": 2024,
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "photographer": "Michael Steffen",
+    "source": "https://commons.wikimedia.org/wiki/File:JA381A_NRT_27.12.23_(53483036983).jpg",
+    "file": "JA381A.jpg",
+    "historical": false
+  },
+  "JA383A": {
+    "title": "JA383A NRT 2026-05-24.jpg",
+    "year": 2026,
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "photographer": "LMP 2001",
+    "source": "https://commons.wikimedia.org/wiki/File:JA383A_NRT_2026-05-24.jpg",
+    "file": "JA383A.jpg",
+    "historical": false
+  },
+  "PR-YSH": {
+    "title": "Mickey Mouse Livery.jpg",
+    "year": 2024,
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "photographer": "Alexandro Dias",
+    "source": "https://commons.wikimedia.org/wiki/File:Mickey_Mouse_Livery.jpg",
+    "file": "PR-YSH.jpg",
+    "historical": false
+  },
+  "SU-BQM": {
+    "title": "Nile Air (Egypt Livery), SU-BQM, Airbus A320-214 (54007345312).jpg",
+    "year": 2024,
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "photographer": "Anna Zvereva",
+    "source": "https://commons.wikimedia.org/wiki/File:Nile_Air_(Egypt_Livery),_SU-BQM,_Airbus_A320-214_(54007345312).jpg",
+    "file": "SU-BQM.jpg",
+    "historical": false
+  },
+  "CN-RGV": {
+    "title": "Royal Air Maroc CN-RGV (60 Years Livery) Boeing 737-85P Amsterdam Airport Schiphol (AMS EHAM) (52724483608).jpg",
+    "year": 2023,
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "photographer": "Mitchul Hope",
+    "source": "https://commons.wikimedia.org/wiki/File:Royal_Air_Maroc_CN-RGV_(60_Years_Livery)_Boeing_737-85P_Amsterdam_Airport_Schiphol_(AMS_EHAM)_(52724483608).jpg",
+    "file": "CN-RGV.jpg",
+    "historical": false
+  },
+  "JA871A": {
+    "title": "JA871A.jpg",
+    "year": 2026,
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "photographer": "Liam Thompson",
+    "source": "https://commons.wikimedia.org/wiki/File:JA871A.jpg",
+    "file": "JA871A.jpg",
+    "historical": false
+  },
+  "OO-SNO": {
+    "title": "OO-SNO A320 Brussels OPO 01.jpg",
+    "year": 2026,
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "photographer": "Bene Riobó",
+    "source": "https://commons.wikimedia.org/wiki/File:OO-SNO_A320_Brussels_OPO_01.jpg",
+    "file": "OO-SNO.jpg",
+    "historical": false
+  },
+  "PR-AIV": {
+    "title": "02162019 Azul PR-AIV A332 KFLL NASEDIT (46592214525).jpg",
+    "year": 2019,
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "photographer": "Nathan Coats",
+    "source": "https://commons.wikimedia.org/wiki/File:02162019_Azul_PR-AIV_A332_KFLL_NASEDIT_(46592214525).jpg",
+    "file": "PR-AIV.jpg",
+    "historical": false
+  },
+  "ZK-OKQ": {
+    "title": "ZK-OKQ (55240013515).jpg",
+    "year": 2026,
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "photographer": "Liam Thompson",
+    "source": "https://commons.wikimedia.org/wiki/File:ZK-OKQ_(55240013515).jpg",
+    "file": "ZK-OKQ.jpg",
+    "historical": false
+  },
+  "JA874A": {
+    "title": "ALL NIPPON AIRWAYS B787-8 JA874A HND RJTT 16-NOV-2022 (52503905228).jpg",
+    "year": 2022,
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "photographer": "Steven Byles",
+    "source": "https://commons.wikimedia.org/wiki/File:ALL_NIPPON_AIRWAYS_B787-8_JA874A_HND_RJTT_16-NOV-2022_(52503905228).jpg",
+    "file": "JA874A.jpg",
+    "historical": false
+  },
+  "N932AK": {
+    "title": "N932AK FLL 18.01.23 (53512379882).jpg",
+    "year": 2024,
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "photographer": "Michael Steffen",
+    "source": "https://commons.wikimedia.org/wiki/File:N932AK_FLL_18.01.23_(53512379882).jpg",
+    "file": "N932AK.jpg",
+    "historical": false
+  },
+  "N537AS": {
+    "title": "Alaska Airlines Boeing 737-890 N537AS (Friendship and Beyond at Disneyland Resort - Pixar Pier livery) at JFK Airport.jpg",
+    "year": 2019,
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "photographer": "Adam Moreira (AEMoreira042281)",
+    "source": "https://commons.wikimedia.org/wiki/File:Alaska_Airlines_Boeing_737-890_N537AS_(Friendship_and_Beyond_at_Disneyland_Resort_-_Pixar_Pier_livery)_at_JFK_Airport.jpg",
+    "file": "N537AS.jpg",
+    "historical": false
   }
 }

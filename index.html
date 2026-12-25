@@ -17,7 +17,7 @@
 <body>
   <a class="skip" href="#board">Skip to the jets</a>
   <header>
-    <p class="kicker">Spotter’s board</p>
+    <p class="kicker">Worldwide · Special liveries</p>
     <h1>Where’s My Jet?</h1>
     <p id="summary" class="summary" role="status">Looking for jets…</p>
     <p id="checked" class="checked"></p>
@@ -27,10 +27,19 @@
     <noscript><p class="notice">This board needs JavaScript to show the jets.</p></noscript>
     <p id="notice" class="notice" hidden></p>
 
-    <nav class="filters" aria-label="Filter jets">
-      <div class="chips" id="airline-filter" role="group" aria-label="Airline"></div>
-      <div class="chips" id="theme-filter" role="group" aria-label="Theme"></div>
-    </nav>
+    <form id="filters" aria-label="Filter jets">
+      <label class="search">Search<input type="search" id="search" placeholder="Name or tail no."></label>
+      <label>Region<select id="region"><option value="">All regions</option></select></label>
+      <label>Country / territory<select id="country"><option value="">All countries</option></select></label>
+      <label>Airline<select id="airline"><option value="">All airlines</option></select></label>
+      <label>Theme<select id="theme"><option value="">All themes</option></select></label>
+      <label>Aircraft type<select id="type"><option value="">All aircraft</option></select></label>
+      <div class="actions">
+        <label><input id="pictured" type="checkbox"> With photos only</label>
+        <button type="reset">Clear filters</button>
+        <span id="results" role="status"></span>
+      </div>
+    </form>
 
     <section aria-labelledby="map-title">
       <h2 id="map-title">In the air <span id="map-count"></span></h2>
@@ -41,11 +50,18 @@
     <section id="board" aria-labelledby="board-title" tabindex="-1">
       <h2 id="board-title">The fleet</h2>
       <ul id="cards" class="cards"></ul>
+      <button class="show" id="more" type="button" hidden>Show more jets</button>
     </section>
   </main>
 
   <footer>
-    <p>Aircraft photos from <a href="photos/credits.json">Wikimedia Commons contributors</a>.
+    <p>Fleet snapshot · 24 December 2026. Registrations and liveries from
+      <a href="https://airportwebcams.net/special-liveries/">Airport Webcams</a> (18 December),
+      cross-checked against <a href="https://github.com/adsblol/globe_history_2026/releases/tag/v2026.12.24-planes-readsb-staging-0">ADS-B flight records</a>.
+      <a href="jets.json">Fleet data and sample callsigns</a> ·
+      <a href="https://github.com/acedragon911/wheres-my-jet#fleet-coverage">Coverage and limitations</a>.
+      Flight reports update separately. Countries refer to airlines, not aircraft locations.</p>
+    <p>Aircraft photos from <a href="photos/credits.json">Wikimedia Commons and Flickr contributors</a>.
       Each photographer’s name links to the original. Photos are resized and framed to fit,
       with a shaded text overlay. Each remains under the license linked on its card.
       Livery artwork and trademarks belong to their respective owners.</p>

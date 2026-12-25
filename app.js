@@ -5,7 +5,9 @@ const LIVE_MIN = 45;       // older "airborne" reports are not drawn or called l
 const ORDER = { airborne: 0, on_ground: 1, last_seen: 2, unknown: 3 };
 
 const $ = (id) => document.getElementById(id);
-const filter = { airline: "All", theme: "All" };
+const facets = ["region", "country", "airline", "theme", "type"];
+const PAGE_SIZE = 24;
+let limit = PAGE_SIZE;
 let jets = [];
 let credits = {};
 const photos = new Map();
@@ -91,7 +93,8 @@ function describe(jet) {
 
   if (!seen) {
     view.state = "unknown";
-    view.line = "No signal heard yet, so we don’t know where it is";
+    view.line = "No live position yet";
+    if (jet.activity) view.sub.push(`Fleet sample · ${jet.activity} in December 2026`);
   } else if (state === "airborne" && minutesAgo(seen) <= LIVE_MIN) {
     view.live = isNum(obs.lat) && isNum(obs.lon);
     view.tag = "Airborne";
@@ -166,16 +169,17 @@ async function findPhoto(reg) {
   return await imageAvailable(url) ? { url, credit } : null;
 }
 
-async function addPhoto(reg, cover, foot) {
+async function addPhoto(jet, cover, foot) {
+  const reg = jet.registration;
   // Filters and minute updates rebuild cards. Probe each file only once per visit.
   if (credits[reg]) cover.classList.add("photo-loading");
   if (!photos.has(reg)) photos.set(reg, findPhoto(reg));
   const photo = await photos.get(reg);
   cover.classList.remove("photo-loading");
   if (!photo) {
-    const link = externalLink("See photos",
+    const link = externalLink("See photos", jet.photoPage ||
       `https://www.jetphotos.com/registration/${encodeURIComponent(reg)}`);
-    link.setAttribute("aria-label", `See photos of ${reg} on JetPhotos (new tab)`);
+    link.setAttribute("aria-label", `See photos of ${reg} (new tab)`);
     foot.append(link);
     return;
   }
@@ -185,7 +189,6 @@ async function addPhoto(reg, cover, foot) {
   cover.style.setProperty("--photo", `url("${url}")`);
   if (!credit) return;
   cover.classList.add("commons");
-  if (credit.historical) cover.prepend(el("span", "archive", `Earlier livery · ${credit.year}`));
   const author = externalLink(credit.photographer, credit.source);
   author.title = credit.title;
   const license = externalLink(credit.license, credit.licenseUrl);
@@ -209,6 +212,7 @@ function card(view) {
     el("span", "reg", jet.registration));
 
   const body = el("div", "body",
+    el("p", "origin", `${jet.country} · ${jet.theme}`),
     el("p", "badges", el("span", `badge ${view.state}`, view.tag), view.stale ? el("span", "badge old", "Stale") : ""),
     el("p", "line", view.line),
     ...view.sub.map((t) => el("p", "sub", t)));
@@ -234,7 +238,7 @@ function card(view) {
   }
   const cover = el("div", "cover", head);
   item.append(cover, body, foot);
-  addPhoto(jet.registration, cover, foot);
+  addPhoto(jet, cover, foot);
   return item;
 }
 
@@ -255,6 +259,17 @@ function initMap() {
   tiles.on("tileerror", () => { $("map-note").textContent = "Some map tiles did not load."; });
   tiles.addTo(map);
   layer = L.layerGroup().addTo(map);
+  // Keep markers small on the world view and restore themed icons when zoomed in.
+  const sizePins = () => $("map").classList.toggle("overview", map.getZoom() <= 3);
+  sizePins();
+  map.on("zoomend", sizePins);
+  map.on("resize", () => {
+    if (markers.size) fitFleet([...markers.values()].map((m) => m.getLatLng()));
+  });
+}
+
+function fitFleet(points) {
+  map.fitBounds(points, { padding: [20, 20], maxZoom: 5, animate: false });
 }
 
 function drawMap(views) {
@@ -266,8 +281,7 @@ function drawMap(views) {
   const points = [];
   for (const v of live) {
     const { jet, obs } = v;
-    // Keep Pacific crossings next to Asia instead of at the far left edge.
-    const point = [obs.lat, obs.lon < -30 ? obs.lon + 360 : obs.lon];
+    const point = [obs.lat, obs.lon];
     const pin = el("span", "pin", el("span", "pin-emoji", jet.emoji || "✈️"));
     if (/^#[0-9a-f]{6}$/i.test(jet.color)) pin.style.setProperty("--jet", jet.color);
     if (isNum(obs.track)) {
@@ -289,7 +303,7 @@ function drawMap(views) {
   $("map-note").textContent = live.length ? "" : "No jets matching this filter are being heard in the air right now.";
   const key = [...markers.keys()].join();
   if (key !== fittedFor && points.length) {
-    map.fitBounds(points, { padding: [30, 30], maxZoom: 5 });
+    fitFleet(points);
     fittedFor = key;
   }
 }
@@ -304,34 +318,41 @@ function showOnMap(reg) {
 }
 
 /* ---------- filters & render ---------- */
-function chips(id, key, values) {
-  const box = $(id);
-  box.replaceChildren();
-  for (const value of ["All", ...values]) {
-    const text = value === "All" ? (key === "airline" ? "All airlines" : "All themes") : value;
-    const b = el("button", "chip", text);
-    b.type = "button";
-    b.setAttribute("aria-pressed", String(filter[key] === value));
-    b.addEventListener("click", () => {
-      filter[key] = value;
-      for (const other of box.children) other.setAttribute("aria-pressed", String(other === b));
-      render();
-    });
-    box.append(b);
+function setupFilters() {
+  for (const key of facets) {
+    const values = new Set(jets.map((j) => j[key]).filter(Boolean));
+    for (const value of [...values].sort((a, b) => a.localeCompare(b))) {
+      $(key).add(new Option(value, value));
+    }
   }
+  const refresh = () => { limit = PAGE_SIZE; render(); };
+  $("filters").addEventListener("input", refresh);
+  $("filters").addEventListener("submit", (event) => event.preventDefault());
+  $("filters").addEventListener("reset", () => requestAnimationFrame(refresh));
+  $("more").addEventListener("click", () => {
+    limit += PAGE_SIZE;
+    render();
+  });
 }
 
 function render() {
-  const all = jets.map(describe);
-  const shown = all
-    .filter((v) => (filter.airline === "All" || v.jet.airline === filter.airline)
-      && (filter.theme === "All" || v.jet.theme === filter.theme))
-    .sort((a, b) => ORDER[a.state] - ORDER[b.state] || (b.seen || 0) - (a.seen || 0));
+  const query = $("search").value.trim().toLowerCase();
+  const selected = facets.filter((key) => $(key).value);
+  const shown = jets.filter((j) => selected.every((key) => j[key] === $(key).value)
+    && (!$("pictured").checked || credits[j.registration])
+    && `${j.name} ${j.registration} ${j.airline}`.toLowerCase().includes(query))
+    .map(describe)
+    .sort((a, b) => ORDER[a.state] - ORDER[b.state]
+      || Number(Boolean(credits[b.jet.registration])) - Number(Boolean(credits[a.jet.registration]))
+      || (b.seen || 0) - (a.seen || 0));
+  $("results").textContent = `${shown.length} of ${jets.length} jets`;
+  $("board-title").textContent = `The fleet · ${Math.min(limit, shown.length)} of ${shown.length}`;
+  $("more").hidden = shown.length <= limit;
 
   const active = document.activeElement;
   const focused = active && $("cards").contains(active) ? active.closest(".card").id : null;
-  $("cards").replaceChildren(...(shown.length ? shown.map(card)
-    : [el("li", "empty", jets.length ? "No jets match both filters." : "No jets to show.")]));
+  $("cards").replaceChildren(...(shown.length ? shown.slice(0, limit).map(card)
+    : [el("li", "empty", jets.length ? "No jets match these filters." : "No jets to show.")]));
   // Cached photo links are restored in a microtask after the cards are built.
   if (focused) queueMicrotask(() => {
     const controls = $(focused)?.querySelectorAll("button, a") || [];
@@ -339,7 +360,7 @@ function render() {
   });
   drawMap(shown);
 
-  const count = (s) => all.filter((v) => v.state === s).length;
+  const count = (s) => shown.filter((v) => v.state === s).length;
   $("summary").textContent = !jets.length ? "The fleet list could not be loaded."
     : `${count("airborne")} airborne · ${count("on_ground")} on ground · ${count("last_seen")} last seen · ${count("unknown")} no signal`;
 
@@ -384,8 +405,7 @@ async function start() {
   } catch {
     jets = [];
   }
-  chips("airline-filter", "airline", [...new Set(jets.map((j) => j.airline))]);
-  chips("theme-filter", "theme", [...new Set(jets.map((j) => j.theme).filter(Boolean))]);
+  setupFilters();
   try { initMap(); } catch { map = null; $("map").hidden = true; }
   const [, gallery] = await Promise.all([loadStatus(), getJSON("photos/credits.json").catch(() => null)]);
   credits = gallery || {};

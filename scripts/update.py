@@ -17,8 +17,9 @@ from datetime import datetime, timedelta, timezone
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 USER_AGENT = "wheres-my-jet/1.0"
 
-# Both accept a comma-separated list, so one request covers the whole fleet.
-# (adsb.lol allows 500 keyless requests a day per IP; one per jet would not fit.)
+# 72 scheduled runs × 3 batches × at most 2 attempts = 432 adsb.lol requests/day.
+BATCH_SIZE = 300
+MAX_BATCHES = 3
 SOURCES = [
     ("adsb.lol", "https://api.adsb.lol/v2/reg/{regs}"),
     ("adsb.fi", "https://opendata.adsb.fi/api/v2/registration/{regs}"),
@@ -376,15 +377,33 @@ def write_status(path, status):
     os.replace(tmp, path)
 
 
+def refresh_fleet(jets, previous, airports, fetch=fetch_json, pause=time.sleep, route_lookup=fetch_route):
+    """Keep failures scoped to their batch and rate-limit requests across batches."""
+    if len(jets) > BATCH_SIZE * MAX_BATCHES:
+        raise ValueError("Fleet exceeds the scheduled ADS-B request budget")
+    batches = []
+    for start in range(0, len(jets), BATCH_SIZE):
+        if start:
+            pause(REQUEST_DELAY)
+        group = jets[start:start + BATCH_SIZE]
+        result = fetch_fleet([j["registration"] for j in group], fetch, pause)
+        batches.append((group, result))
+
+    now = datetime.now(timezone.utc).replace(microsecond=0)
+    status = {"schema": 1, "checkedAt": iso(now), "sources": {}, "jets": {}}
+    for index, (group, (records, answered, sources)) in enumerate(batches, 1):
+        status["sources"][str(index)] = sources
+        partial = build_status(group, previous, records, answered, sources, now, airports, route_lookup)
+        status["jets"].update(partial["jets"])
+    return status
+
+
 def main():
     with open(os.path.join(ROOT, "jets.json"), encoding="utf-8") as f:
         jets = json.load(f)
     path = os.path.join(ROOT, "data", "status.json")
     previous = load_previous(path)
-    records, answered, sources = fetch_fleet([j["registration"].upper() for j in jets])
-    now = datetime.now(timezone.utc).replace(microsecond=0)
-    status = build_status(jets, previous, records, answered, sources, now,
-                          load_airports(), fetch_route)
+    status = refresh_fleet(jets, previous, load_airports())
     changed = meaningful(status) != meaningful(previous)
     # Always written, so the deployed site shows a true "last checked".
     # The workflow commits it only when `changed` is true.
@@ -398,10 +417,10 @@ def main():
             obs.get("callsign") or "",
             "%s>%s" % (route["origin"]["iata"], route["destination"]["iata"]) if route
             else e.get("routeNote") or ""))
-    print("sources: %s" % sources)
+    print("sources: %s" % status["sources"])
     print("changed: %s" % ("true" if changed else "false"))
-    if not answered:
-        print("::warning::every ADS-B source failed; kept last known data")
+    if any("ok" not in batch.values() for batch in status["sources"].values()):
+        print("::warning::ADS-B batch failed, kept last known data")
     if os.environ.get("GITHUB_OUTPUT"):
         with open(os.environ["GITHUB_OUTPUT"], "a") as f:
             f.write("changed=%s\n" % ("true" if changed else "false"))

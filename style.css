@@ -36,9 +36,23 @@ main { max-width: 1112px; margin: 0 auto; padding: 14px 16px 8px; }
 h2 { font-size: .85rem; text-transform: uppercase; letter-spacing: .12em; margin: 18px 0 8px; }
 .notice { background: #fff0c2; border: 1px solid #b7860b; border-radius: 10px; padding: 10px 12px; }
 
-.chips { display: flex; gap: 8px; overflow-x: auto; padding: 4px 3px; scrollbar-width: thin; }
+#filters { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+#filters label { font-size: .8rem; font-weight: 650; min-width: 0; }
+#filters select, #search {
+  display: block; margin-top: 4px; width: 100%; border: 1px solid #938970;
+  min-height: 44px; padding: 6px 8px; color: var(--ink); background: var(--card);
+  font: 400 1rem system-ui, sans-serif; border-radius: 8px;
+}
+.actions { grid-column: 1 / -1; display: flex; align-items: center; flex-wrap: wrap; gap: 4px 16px; }
+.actions label { display: flex; gap: 6px; align-items: center; min-height: 38px; }
+#pictured { height: 18px; width: 18px; margin: 0; accent-color: var(--ink); }
+.actions button { border: 0; background: transparent; text-decoration: underline; padding: 8px 0; font-size: .85rem; }
+#results { margin-left: auto; font: 700 .83rem ui-monospace, monospace; }
+#more { display: block; margin: 20px auto; background: var(--ink); color: white; }
+#more[hidden] { display: none; }
+.origin { font-size: .78rem; color: var(--muted); margin-bottom: 7px; }
 button { font: inherit; color: inherit; cursor: pointer; }
-.chip, .show {
+.show {
   flex: none;
   min-height: 40px;
   border: 1.5px solid var(--ink);
@@ -47,11 +61,14 @@ button { font: inherit; color: inherit; cursor: pointer; }
   padding: 6px 14px;
   font-size: .88rem;
 }
-.chip[aria-pressed="true"] { background: var(--ink); color: #fff; }
 
 #map { height: 300px; border-radius: 14px; border: 2px solid var(--ink); background: #cfe0ea; z-index: 0; }
 .map-note { color: var(--muted); font-size: .85rem; margin-top: 6px; }
 .pin-wrap { background: none; border: 0; }
+.overview .pin { width: 14px; height: 14px; margin: 11px; border: 2px solid white; background: var(--jet); }
+.overview .pin-wrap { pointer-events: none; }
+.overview .pin-wrap .pin { pointer-events: auto; }
+.overview .pin-emoji, .overview .pin-nose { display: none; }
 .pin {
   position: relative; display: grid; place-items: center; width: 36px; height: 36px;
   background: #fff; border: 3px solid var(--jet); border-radius: 50%;
@@ -87,8 +104,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 #jet-JA73NG .commons::before { background-position: 40% 15%; background-size: 135% auto; }
 #jet-JA607A .commons::before { background-position: center 94%; }
 #jet-B-18101 .commons::before { background-position: center bottom; }
-#jet-JA344J .commons::before { background-position: center 23%; }
-#jet-PK-GPY .archive, #jet-JA923A .archive, #jet-B-16740 .archive { left: auto; right: 12px; }
+#jet-PK-GPY .commons::before { background-position: center 75%; }
 .with-photo .head {
   padding-bottom: 12px; position: relative;
   background: rgb(11 23 47 / .88);
@@ -99,15 +115,11 @@ button { font: inherit; color: inherit; cursor: pointer; }
 }
 .with-photo .who p { color: #e2eafa; }
 .with-photo .reg { border-color: #c7d0ea; }
-.archive {
-  position: absolute; top: 9px; left: 12px; background: var(--ink); color: white;
-  font-size: .76rem; font-weight: 600; padding: 3px 8px; border-radius: 5px;
-}
 .credit { padding: 6px 14px 0; color: var(--muted); font-size: .76rem; }
 .credit a, .foot a { text-underline-offset: 2px; }
 .icon { font-size: 1.9rem; line-height: 1.2; }
 .who { flex: 1; min-width: 0; }
-.who h3 { font-size: 1.08rem; line-height: 1.25; }
+.who h3 { font-size: 1.08rem; line-height: 1.25; overflow-wrap: anywhere; }
 .who p { color: var(--muted); font-size: .8rem; }
 .reg { border: 1.5px solid var(--ink); border-radius: 5px; padding: 1px 6px; font-size: .78rem; font-weight: 700; white-space: nowrap; }
 .body { padding: 10px 14px 12px; flex: 1; }
@@ -137,7 +149,10 @@ footer p + p { margin-top: 8px; }
 
 @media (min-width: 720px) {
   #map { height: 440px; }
-  .chips { flex-wrap: wrap; overflow: visible; }
+  #filters { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (min-width: 1040px) {
+  #filters { grid-template-columns: 1.25fr .95fr 1.1fr 1.15fr 1fr 1fr; }
 }
 @media (prefers-reduced-motion: no-preference) {
   html { scroll-behavior: smooth; }
