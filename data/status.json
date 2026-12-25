@@ -1,24 +1,63 @@
 {
- "checkedAt": "2026-12-25T04:10:00Z",
+ "checkedAt": "2026-12-25T04:20:43Z",
  "jets": {
   "9V-OJJ": {
    "airport": null,
-   "basis": null,
+   "basis": "observed",
    "error": null,
-   "eta": null,
+   "eta": "2026-12-25T07:45:00Z",
    "near": null,
-   "observed": null,
-   "route": null,
-   "routeCache": null,
+   "observed": {
+    "alt_ft": 39000,
+    "callsign": "TGW42",
+    "ground": false,
+    "gs_kt": 512,
+    "lat": -17.458,
+    "lon": 126.3043,
+    "source": "adsb.lol",
+    "time": "2026-12-25T04:20:42Z",
+    "track": 135,
+    "vrate": -64
+   },
+   "route": {
+    "destination": {
+     "iata": "SYD",
+     "name": "Sydney"
+    },
+    "origin": {
+     "iata": "SIN",
+     "name": "Singapore"
+    },
+    "source": "Virtual Radar Server standing data"
+   },
+   "routeCache": {
+    "callsign": "TGW42",
+    "stops": [
+     {
+      "iata": "SIN",
+      "icao": "WSSS",
+      "lat": 1.35019,
+      "lon": 103.994003,
+      "name": "Singapore"
+     },
+     {
+      "iata": "SYD",
+      "icao": "YSSY",
+      "lat": -33.946098,
+      "lon": 151.177002,
+      "name": "Sydney"
+     }
+    ]
+   },
    "routeNote": null,
    "since": null,
-   "state": "unknown"
+   "state": "airborne"
   },
   "B-16217": {
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": "2026-12-25T05:10:00Z",
+   "eta": null,
    "near": {
     "iata": "HKG",
     "km": 146,
@@ -68,7 +107,7 @@
    },
    "routeNote": null,
    "since": null,
-   "state": "airborne"
+   "state": "last_seen"
   },
   "B-16332": {
    "airport": null,
@@ -87,22 +126,22 @@
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": "2026-12-25T07:10:00Z",
+   "eta": "2026-12-25T07:20:00Z",
    "near": {
     "iata": "MNL",
-    "km": 24,
+    "km": 179,
     "name": "Manila"
    },
    "observed": {
     "alt_ft": 32000,
     "callsign": "EVA255",
     "ground": false,
-    "gs_kt": 502,
-    "lat": 14.4333,
-    "lon": 120.8101,
-    "source": "adsb.lol",
-    "time": "2026-12-25T04:09:59Z",
-    "track": 189,
+    "gs_kt": 479,
+    "lat": 13.0507,
+    "lon": 120.3184,
+    "source": "adsb.fi",
+    "time": "2026-12-25T04:20:42Z",
+    "track": 205,
     "vrate": 0
    },
    "route": {
@@ -143,23 +182,23 @@
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": "2026-12-25T04:30:00Z",
+   "eta": "2026-12-25T04:35:00Z",
    "near": {
     "iata": "HAN",
-    "km": 119,
+    "km": 36,
     "name": "Hanoi"
    },
    "observed": {
-    "alt_ft": 21575,
+    "alt_ft": 9225,
     "callsign": "EVA397",
     "ground": false,
-    "gs_kt": 378,
-    "lat": 22.0878,
-    "lon": 106.4876,
-    "source": "adsb.fi",
-    "time": "2026-12-25T04:09:57Z",
-    "track": 213,
-    "vrate": -1664
+    "gs_kt": 278,
+    "lat": 21.5411,
+    "lon": 105.7848,
+    "source": "adsb.lol",
+    "time": "2026-12-25T04:20:42Z",
+    "track": 169,
+    "vrate": -768
    },
    "route": {
     "destination": {
@@ -212,7 +251,7 @@
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": "2026-12-25T06:10:00Z",
+   "eta": null,
    "near": {
     "iata": "CJU",
     "km": 44,
@@ -262,7 +301,7 @@
    },
    "routeNote": null,
    "since": null,
-   "state": "airborne"
+   "state": "last_seen"
   },
   "B-18916": {
    "airport": null,
@@ -278,39 +317,53 @@
    "state": "unknown"
   },
   "JA339J": {
-   "airport": null,
-   "basis": null,
+   "airport": {
+    "iata": "HND",
+    "name": "Haneda"
+   },
+   "basis": "observed",
    "error": null,
    "eta": null,
    "near": null,
-   "observed": null,
+   "observed": {
+    "alt_ft": 0,
+    "callsign": "JAL481",
+    "ground": true,
+    "gs_kt": null,
+    "lat": 35.545,
+    "lon": 139.7836,
+    "source": "adsb.lol",
+    "time": "2026-12-25T04:19:31Z",
+    "track": null,
+    "vrate": null
+   },
    "route": null,
    "routeCache": null,
    "routeNote": null,
-   "since": null,
-   "state": "unknown"
+   "since": "2026-12-25T04:19:31Z",
+   "state": "on_ground"
   },
   "JA344J": {
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": "2026-12-25T04:30:00Z",
+   "eta": "2026-12-25T04:40:00Z",
    "near": {
-    "iata": "MYE",
-    "km": 71,
-    "name": "Miyakejima"
+    "iata": "OIM",
+    "km": 56,
+    "name": "Izu Oshima"
    },
    "observed": {
-    "alt_ft": 23675,
+    "alt_ft": 10700,
     "callsign": "JAL456",
     "ground": false,
-    "gs_kt": 482,
-    "lat": 34.292,
-    "lon": 138.8291,
+    "gs_kt": 309,
+    "lat": 34.7777,
+    "lon": 139.9723,
     "source": "adsb.lol",
-    "time": "2026-12-25T04:09:59Z",
-    "track": 92,
-    "vrate": -2080
+    "time": "2026-12-25T04:20:42Z",
+    "track": 52,
+    "vrate": -1120
    },
    "route": {
     "destination": {
@@ -350,7 +403,7 @@
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": "2026-12-25T04:40:00Z",
+   "eta": null,
    "near": {
     "iata": "UEO",
     "km": 98,
@@ -400,29 +453,29 @@
    },
    "routeNote": null,
    "since": null,
-   "state": "airborne"
+   "state": "last_seen"
   },
   "JA607A": {
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": "2026-12-25T05:10:00Z",
+   "eta": "2026-12-25T05:15:00Z",
    "near": {
-    "iata": "MSJ",
-    "km": 32,
-    "name": "Misawa"
+    "iata": "HNA",
+    "km": 48,
+    "name": "Hanamaki"
    },
    "observed": {
     "alt_ft": 40000,
     "callsign": "ADO20",
     "ground": false,
-    "gs_kt": 383,
-    "lat": 40.966,
-    "lon": 141.5141,
+    "gs_kt": 378,
+    "lat": 39.8554,
+    "lon": 141.2366,
     "source": "adsb.lol",
-    "time": "2026-12-25T04:09:59Z",
+    "time": "2026-12-25T04:20:42Z",
     "track": 191,
-    "vrate": -32
+    "vrate": 64
    },
    "route": {
     "destination": {
@@ -514,23 +567,23 @@
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": "2026-12-25T05:35:00Z",
+   "eta": "2026-12-25T05:30:00Z",
    "near": {
-    "iata": "OIT",
-    "km": 114,
-    "name": "Oita"
+    "iata": "KMI",
+    "km": 19,
+    "name": "Miyazaki"
    },
    "observed": {
-    "alt_ft": 39975,
+    "alt_ft": 40000,
     "callsign": "ANA765",
     "ground": false,
-    "gs_kt": 380,
-    "lat": 32.7277,
-    "lon": 132.567,
+    "gs_kt": 412,
+    "lat": 31.8997,
+    "lon": 131.6517,
     "source": "adsb.lol",
-    "time": "2026-12-25T04:09:59Z",
-    "track": 224,
-    "vrate": 64
+    "time": "2026-12-25T04:20:42Z",
+    "track": 211,
+    "vrate": 160
    },
    "route": {
     "destination": {
@@ -570,23 +623,23 @@
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": null,
+   "eta": "2026-12-25T04:30:00Z",
    "near": {
     "iata": "TSA",
-    "km": 107,
+    "km": 9,
     "name": "Taipei Songshan"
    },
    "observed": {
-    "alt_ft": 14275,
+    "alt_ft": 6850,
     "callsign": "ANA851",
     "ground": false,
-    "gs_kt": null,
-    "lat": 25.7745,
-    "lon": 122.2807,
+    "gs_kt": 263,
+    "lat": 25.1128,
+    "lon": 121.4811,
     "source": "adsb.lol",
-    "time": "2026-12-25T04:07:40Z",
-    "track": null,
-    "vrate": null
+    "time": "2026-12-25T04:20:42Z",
+    "track": 212,
+    "vrate": -544
    },
    "route": {
     "destination": {
