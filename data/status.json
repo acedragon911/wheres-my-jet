@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-26T02:40:09Z",
+ "checkedAt": "2026-12-26T09:06:55Z",
  "jets": {
   "4R-ABO": {
    "airport": null,
@@ -18,78 +18,18 @@
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": null,
-   "near": {
-    "iata": "SYD",
-    "km": 23,
-    "name": "Sydney"
-   },
+   "eta": "2026-12-26T17:10:00Z",
+   "near": null,
    "observed": {
-    "alt_ft": 3050,
-    "callsign": "ALK606",
+    "alt_ft": 34000,
+    "callsign": "ALK607",
     "ground": false,
-    "gs_kt": 203,
-    "lat": -33.7477,
-    "lon": 151.1212,
+    "gs_kt": 472,
+    "lat": -27.8016,
+    "lon": 132.9353,
     "source": "adsb.lol",
-    "time": "2026-12-25T04:58:47Z",
-    "track": 136,
-    "vrate": -64
-   },
-   "route": {
-    "destination": {
-     "iata": "SYD",
-     "name": "Sydney"
-    },
-    "origin": {
-     "iata": "CMB",
-     "name": "Colombo"
-    },
-    "source": "Virtual Radar Server standing data"
-   },
-   "routeCache": {
-    "callsign": "ALK606",
-    "stops": [
-     {
-      "iata": "CMB",
-      "icao": "VCBI",
-      "lat": 7.18076,
-      "lon": 79.884102,
-      "name": "Colombo"
-     },
-     {
-      "iata": "SYD",
-      "icao": "YSSY",
-      "lat": -33.946098,
-      "lon": 151.177002,
-      "name": "Sydney"
-     }
-    ]
-   },
-   "routeNote": null,
-   "since": null,
-   "state": "last_seen"
-  },
-  "4R-ANC": {
-   "airport": null,
-   "basis": "observed",
-   "error": null,
-   "eta": null,
-   "near": {
-    "iata": "IXE",
-    "km": 131,
-    "name": "Mangaluru"
-   },
-   "observed": {
-    "alt_ft": 35025,
-    "callsign": "ALK142",
-    "ground": false,
-    "gs_kt": 449,
-    "lat": 13.7983,
-    "lon": 75.7256,
-    "source": "adsb.lol",
-    "time": "2026-12-25T22:44:41Z",
-    "track": 152,
+    "time": "2026-12-26T09:06:20Z",
+    "track": 304,
     "vrate": 0
    },
    "route": {
@@ -98,20 +38,20 @@
      "name": "Colombo"
     },
     "origin": {
-     "iata": "BOM",
-     "name": "Mumbai"
+     "iata": "SYD",
+     "name": "Sydney"
     },
     "source": "Virtual Radar Server standing data"
    },
    "routeCache": {
-    "callsign": "ALK142",
+    "callsign": "ALK607",
     "stops": [
      {
-      "iata": "BOM",
-      "icao": "VABB",
-      "lat": 19.088699,
-      "lon": 72.867897,
-      "name": "Mumbai"
+      "iata": "SYD",
+      "icao": "YSSY",
+      "lat": -33.946098,
+      "lon": 151.177002,
+      "name": "Sydney"
      },
      {
       "iata": "CMB",
@@ -124,7 +64,63 @@
    },
    "routeNote": null,
    "since": null,
-   "state": "last_seen"
+   "state": "airborne"
+  },
+  "4R-ANC": {
+   "airport": null,
+   "basis": "observed",
+   "error": null,
+   "eta": "2026-12-26T09:35:00Z",
+   "near": {
+    "iata": "JAF",
+    "km": 82,
+    "name": "Jaffna"
+   },
+   "observed": {
+    "alt_ft": 33000,
+    "callsign": "ALK127",
+    "ground": false,
+    "gs_kt": 472,
+    "lat": 10.4863,
+    "lon": 79.8272,
+    "source": "adsb.lol",
+    "time": "2026-12-26T09:06:54Z",
+    "track": 9,
+    "vrate": 0
+   },
+   "route": {
+    "destination": {
+     "iata": "MAA",
+     "name": "Chennai"
+    },
+    "origin": {
+     "iata": "CMB",
+     "name": "Colombo"
+    },
+    "source": "Virtual Radar Server standing data"
+   },
+   "routeCache": {
+    "callsign": "ALK127",
+    "stops": [
+     {
+      "iata": "CMB",
+      "icao": "VCBI",
+      "lat": 7.18076,
+      "lon": 79.884102,
+      "name": "Colombo"
+     },
+     {
+      "iata": "MAA",
+      "icao": "VOMM",
+      "lat": 12.990005,
+      "lon": 80.169296,
+      "name": "Chennai"
+     }
+    ]
+   },
+   "routeNote": null,
+   "since": null,
+   "state": "airborne"
   },
   "4X-EDF": {
    "airport": null,
@@ -156,57 +152,57 @@
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": null,
+   "eta": "2026-12-26T10:15:00Z",
    "near": {
-    "iata": "ALG",
-    "km": 131,
-    "name": "Algiers"
+    "iata": "FSC",
+    "km": 104,
+    "name": "Figari"
    },
    "observed": {
-    "alt_ft": 28700,
-    "callsign": "DAH2046",
+    "alt_ft": 36000,
+    "callsign": "DAH1170",
     "ground": false,
-    "gs_kt": 436,
-    "lat": 37.8236,
-    "lon": 3.6343,
+    "gs_kt": 391,
+    "lat": 41.238,
+    "lon": 7.9058,
     "source": "adsb.lol",
-    "time": "2026-12-25T11:41:11Z",
-    "track": 21,
-    "vrate": 2304
+    "time": "2026-12-26T09:06:54Z",
+    "track": 17,
+    "vrate": 0
    },
    "route": {
     "destination": {
-     "iata": "GVA",
-     "name": "Geneva"
+     "iata": "BSL",
+     "name": "Bâle"
     },
     "origin": {
-     "iata": "ALG",
-     "name": "Algiers"
+     "iata": "CZL",
+     "name": "Constantine"
     },
     "source": "Virtual Radar Server standing data"
    },
    "routeCache": {
-    "callsign": "DAH2046",
+    "callsign": "DAH1170",
     "stops": [
      {
-      "iata": "ALG",
-      "icao": "DAAG",
-      "lat": 36.691002,
-      "lon": 3.21541,
-      "name": "Algiers"
+      "iata": "CZL",
+      "icao": "DABC",
+      "lat": 36.276001,
+      "lon": 6.62039,
+      "name": "Constantine"
      },
      {
-      "iata": "GVA",
-      "icao": "LSGG",
-      "lat": 46.238098,
-      "lon": 6.10895,
-      "name": "Geneva"
+      "iata": "EAP",
+      "icao": "LFSB",
+      "lat": 47.5896,
+      "lon": 7.52991,
+      "name": "Saint-Louis"
      }
     ]
    },
    "routeNote": null,
    "since": null,
-   "state": "last_seen"
+   "state": "airborne"
   },
   "7T-VLA": {
    "airport": null,
@@ -266,16 +262,59 @@
   },
   "9A-CAS": {
    "airport": null,
-   "basis": null,
+   "basis": "observed",
    "error": null,
-   "eta": null,
-   "near": null,
-   "observed": null,
-   "route": null,
-   "routeCache": null,
+   "eta": "2026-12-26T09:55:00Z",
+   "near": {
+    "iata": "DRS",
+    "km": 41,
+    "name": "Dresden"
+   },
+   "observed": {
+    "alt_ft": 34000,
+    "callsign": "CTN480",
+    "ground": false,
+    "gs_kt": 414,
+    "lat": 51.1497,
+    "lon": 14.3596,
+    "source": "adsb.lol",
+    "time": "2026-12-26T09:06:54Z",
+    "track": 347,
+    "vrate": 0
+   },
+   "route": {
+    "destination": {
+     "iata": "CPH",
+     "name": "Copenhagen"
+    },
+    "origin": {
+     "iata": "ZAG",
+     "name": "Velika Gorica"
+    },
+    "source": "Virtual Radar Server standing data"
+   },
+   "routeCache": {
+    "callsign": "CTN480",
+    "stops": [
+     {
+      "iata": "ZAG",
+      "icao": "LDZA",
+      "lat": 45.742901,
+      "lon": 16.0688,
+      "name": "Zagreb"
+     },
+     {
+      "iata": "CPH",
+      "icao": "EKCH",
+      "lat": 55.617901,
+      "lon": 12.656,
+      "name": "Copenhagen"
+     }
+    ]
+   },
    "routeNote": null,
    "since": null,
-   "state": "unknown"
+   "state": "airborne"
   },
   "9H-CXG": {
    "airport": null,
@@ -283,25 +322,25 @@
    "error": null,
    "eta": null,
    "near": {
-    "iata": "LNZ",
-    "km": 10,
-    "name": "Linz"
+    "iata": "RHO",
+    "km": 178,
+    "name": "Rhodes"
    },
    "observed": {
-    "alt_ft": 35000,
-    "callsign": "CXI22DN",
+    "alt_ft": 38000,
+    "callsign": "CXI62YF",
     "ground": false,
-    "gs_kt": 487,
-    "lat": 48.1567,
-    "lon": 14.1111,
-    "source": "adsb.lol",
-    "time": "2026-12-26T02:40:08Z",
-    "track": 145,
+    "gs_kt": 444,
+    "lat": 35.1378,
+    "lon": 29.2953,
+    "source": "adsb.fi",
+    "time": "2026-12-26T09:06:54Z",
+    "track": 321,
     "vrate": 0
    },
    "route": null,
    "routeCache": {
-    "callsign": "CXI22DN",
+    "callsign": "CXI62YF",
     "stops": []
    },
    "routeNote": "no route listed for this callsign",
@@ -319,20 +358,20 @@
    "near": null,
    "observed": {
     "alt_ft": 0,
-    "callsign": "WMT248",
+    "callsign": "WMT2NH",
     "ground": true,
-    "gs_kt": 14,
-    "lat": 45.2088,
-    "lon": 7.6483,
+    "gs_kt": 20,
+    "lat": 45.1972,
+    "lon": 7.647,
     "source": "adsb.lol",
-    "time": "2026-12-25T22:44:09Z",
+    "time": "2026-12-26T09:06:50Z",
     "track": null,
     "vrate": null
    },
    "route": null,
    "routeCache": null,
    "routeNote": null,
-   "since": "2026-12-25T22:44:09Z",
+   "since": "2026-12-26T09:06:50Z",
    "state": "on_ground"
   },
   "9M-AFD": {
@@ -421,7 +460,7 @@
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": "2026-12-26T05:20:00Z",
+   "eta": null,
    "near": {
     "iata": "KUL",
     "km": 6,
@@ -471,57 +510,57 @@
    },
    "routeNote": null,
    "since": null,
-   "state": "airborne"
+   "state": "last_seen"
   },
   "9M-AHX": {
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": "2026-12-26T03:10:00Z",
+   "eta": "2026-12-26T11:40:00Z",
    "near": {
-    "iata": "SZB",
-    "km": 104,
-    "name": "Subang"
+    "iata": "CNX",
+    "km": 79,
+    "name": "Chiang Mai"
    },
    "observed": {
-    "alt_ft": 26625,
-    "callsign": "AXM6442",
+    "alt_ft": 19700,
+    "callsign": "AXM857",
     "ground": false,
-    "gs_kt": 421,
-    "lat": 3.8204,
-    "lon": 102.187,
+    "gs_kt": 394,
+    "lat": 18.1563,
+    "lon": 99.3465,
     "source": "adsb.lol",
-    "time": "2026-12-26T02:40:08Z",
-    "track": 12,
-    "vrate": 864
+    "time": "2026-12-26T09:06:54Z",
+    "track": 162,
+    "vrate": 1120
    },
    "route": {
     "destination": {
-     "iata": "KBR",
-     "name": "Kota Baharu"
-    },
-    "origin": {
      "iata": "KUL",
      "name": "Kuala Lumpur"
+    },
+    "origin": {
+     "iata": "CNX",
+     "name": "Chiang Mai"
     },
     "source": "Virtual Radar Server standing data"
    },
    "routeCache": {
-    "callsign": "AXM6442",
+    "callsign": "AXM857",
     "stops": [
+     {
+      "iata": "CNX",
+      "icao": "VTCC",
+      "lat": 18.7668,
+      "lon": 98.962601,
+      "name": "Chiang Mai"
+     },
      {
       "iata": "KUL",
       "icao": "WMKK",
       "lat": 2.74558,
       "lon": 101.709999,
       "name": "Kuala Lumpur"
-     },
-     {
-      "iata": "KBR",
-      "icao": "WMKC",
-      "lat": 6.16685,
-      "lon": 102.292999,
-      "name": "Kota Baharu"
      }
     ]
    },
@@ -589,7 +628,7 @@
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": "2026-12-26T04:30:00Z",
+   "eta": null,
    "near": {
     "iata": "BWN",
     "km": 82,
@@ -639,7 +678,7 @@
    },
    "routeNote": null,
    "since": null,
-   "state": "airborne"
+   "state": "last_seen"
   },
   "9M-AJA": {
    "airport": null,
@@ -768,27 +807,69 @@
   },
   "9M-AJS": {
    "airport": null,
-   "basis": null,
+   "basis": "observed",
+   "error": null,
+   "eta": "2026-12-26T09:50:00Z",
+   "near": {
+    "iata": "BWN",
+    "km": 180,
+    "name": "Bandar Seri Begawan"
+   },
+   "observed": {
+    "alt_ft": 34000,
+    "callsign": "AXM6357",
+    "ground": false,
+    "gs_kt": 462,
+    "lat": 4.1144,
+    "lon": 113.533,
+    "source": "adsb.fi",
+    "time": "2026-12-26T09:06:54Z",
+    "track": 226,
+    "vrate": -32
+   },
+   "route": {
+    "destination": {
+     "iata": "KCH",
+     "name": "Kuching"
+    },
+    "origin": {
+     "iata": "BKI",
+     "name": "Kota Kinabalu"
+    },
+    "source": "Virtual Radar Server standing data"
+   },
+   "routeCache": {
+    "callsign": "AXM6357",
+    "stops": [
+     {
+      "iata": "BKI",
+      "icao": "WBKK",
+      "lat": 5.93721,
+      "lon": 116.051003,
+      "name": "Kota Kinabalu"
+     },
+     {
+      "iata": "KCH",
+      "icao": "WBGG",
+      "lat": 1.4847,
+      "lon": 110.347,
+      "name": "Kuching"
+     }
+    ]
+   },
+   "routeNote": null,
+   "since": null,
+   "state": "airborne"
+  },
+  "9M-AJZ": {
+   "airport": {
+    "iata": "KUL",
+    "name": "Kuala Lumpur"
+   },
+   "basis": "inferred",
    "error": null,
    "eta": null,
    "near": null,
-   "observed": null,
-   "route": null,
-   "routeCache": null,
-   "routeNote": null,
-   "since": null,
-   "state": "unknown"
-  },
-  "9M-AJZ": {
-   "airport": null,
-   "basis": "observed",
-   "error": null,
-   "eta": null,
-   "near": {
-    "iata": "KUL",
-    "km": 9,
-    "name": "Kuala Lumpur"
-   },
    "observed": {
     "alt_ft": 1025,
     "callsign": "AXM819",
@@ -801,17 +882,7 @@
     "track": 326,
     "vrate": -768
    },
-   "route": {
-    "destination": {
-     "iata": "KUL",
-     "name": "Kuala Lumpur"
-    },
-    "origin": {
-     "iata": "HKT",
-     "name": "Phuket"
-    },
-    "source": "Virtual Radar Server standing data"
-   },
+   "route": null,
    "routeCache": {
     "callsign": "AXM819",
     "stops": [
@@ -832,8 +903,8 @@
     ]
    },
    "routeNote": null,
-   "since": null,
-   "state": "airborne"
+   "since": "2026-12-26T02:39:48Z",
+   "state": "on_ground"
   },
   "9M-AQB": {
    "airport": null,
@@ -910,55 +981,55 @@
    "error": null,
    "eta": null,
    "near": {
-    "iata": "SZB",
-    "km": 25,
-    "name": "Subang"
+    "iata": "KUL",
+    "km": 15,
+    "name": "Kuala Lumpur"
    },
    "observed": {
-    "alt_ft": 14150,
-    "callsign": "AXM5646",
+    "alt_ft": 2025,
+    "callsign": "AXM189",
     "ground": false,
-    "gs_kt": 326,
-    "lat": 3.0615,
-    "lon": 101.7605,
+    "gs_kt": 170,
+    "lat": 2.6218,
+    "lon": 101.7555,
     "source": "adsb.lol",
-    "time": "2026-12-25T11:41:12Z",
-    "track": 19,
-    "vrate": 896
+    "time": "2026-12-26T09:06:53Z",
+    "track": 326,
+    "vrate": -832
    },
    "route": {
     "destination": {
-     "iata": "MYY",
-     "name": "Miri"
-    },
-    "origin": {
      "iata": "KUL",
      "name": "Kuala Lumpur"
+    },
+    "origin": {
+     "iata": "MFM",
+     "name": "Macau"
     },
     "source": "Virtual Radar Server standing data"
    },
    "routeCache": {
-    "callsign": "AXM5646",
+    "callsign": "AXM189",
     "stops": [
+     {
+      "iata": "MFM",
+      "icao": "VMMC",
+      "lat": 22.149599,
+      "lon": 113.592003,
+      "name": "Taipa"
+     },
      {
       "iata": "KUL",
       "icao": "WMKK",
       "lat": 2.74558,
       "lon": 101.709999,
       "name": "Kuala Lumpur"
-     },
-     {
-      "iata": "MYY",
-      "icao": "WBGR",
-      "lat": 4.32201,
-      "lon": 113.987,
-      "name": "Miri"
      }
     ]
    },
    "routeNote": null,
    "since": null,
-   "state": "last_seen"
+   "state": "airborne"
   },
   "9M-AQH": {
    "airport": null,
@@ -1020,28 +1091,28 @@
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": null,
+   "eta": "2026-12-26T09:30:00Z",
    "near": {
-    "iata": "BWN",
-    "km": 39,
-    "name": "Bandar Seri Begawan"
+    "iata": "KUL",
+    "km": 151,
+    "name": "Kuala Lumpur"
    },
    "observed": {
-    "alt_ft": 36675,
-    "callsign": "AXM6350",
+    "alt_ft": 27550,
+    "callsign": "AXM5221",
     "ground": false,
-    "gs_kt": 464,
-    "lat": 4.7051,
-    "lon": 114.6751,
+    "gs_kt": 428,
+    "lat": 2.9409,
+    "lon": 103.059,
     "source": "adsb.lol",
-    "time": "2026-12-25T22:43:51Z",
-    "track": 52,
+    "time": "2026-12-26T09:06:54Z",
+    "track": 235,
     "vrate": -928
    },
    "route": {
     "destination": {
-     "iata": "BKI",
-     "name": "Kota Kinabalu"
+     "iata": "KUL",
+     "name": "Kuala Lumpur"
     },
     "origin": {
      "iata": "KCH",
@@ -1050,7 +1121,7 @@
     "source": "Virtual Radar Server standing data"
    },
    "routeCache": {
-    "callsign": "AXM6350",
+    "callsign": "AXM5221",
     "stops": [
      {
       "iata": "KCH",
@@ -1060,17 +1131,17 @@
       "name": "Kuching"
      },
      {
-      "iata": "BKI",
-      "icao": "WBKK",
-      "lat": 5.93721,
-      "lon": 116.051003,
-      "name": "Kota Kinabalu"
+      "iata": "KUL",
+      "icao": "WMKK",
+      "lat": 2.74558,
+      "lon": 101.709999,
+      "name": "Kuala Lumpur"
      }
     ]
    },
    "routeNote": null,
    "since": null,
-   "state": "last_seen"
+   "state": "airborne"
   },
   "9M-AQZ": {
    "airport": null,
@@ -1358,16 +1429,34 @@
   },
   "9M-MTJ": {
    "airport": null,
-   "basis": null,
+   "basis": "observed",
    "error": null,
    "eta": null,
-   "near": null,
-   "observed": null,
+   "near": {
+    "iata": "KYD",
+    "km": 156,
+    "name": "Orchid Island"
+   },
+   "observed": {
+    "alt_ft": 39000,
+    "callsign": "MAS038",
+    "ground": false,
+    "gs_kt": 481,
+    "lat": 20.8331,
+    "lon": 120.7446,
+    "source": "adsb.lol",
+    "time": "2026-12-26T09:06:53Z",
+    "track": 4,
+    "vrate": 0
+   },
    "route": null,
-   "routeCache": null,
-   "routeNote": null,
+   "routeCache": {
+    "callsign": "MAS038",
+    "stops": []
+   },
+   "routeNote": "no route listed for this callsign",
    "since": null,
-   "state": "unknown"
+   "state": "airborne"
   },
   "9M-MTL": {
    "airport": null,
@@ -1429,7 +1518,7 @@
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": "2026-12-26T03:00:00Z",
+   "eta": null,
    "near": {
     "iata": "DOH",
     "km": 135,
@@ -1479,13 +1568,13 @@
    },
    "routeNote": null,
    "since": null,
-   "state": "airborne"
+   "state": "last_seen"
   },
   "9M-MTO": {
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": "2026-12-26T09:10:00Z",
+   "eta": null,
    "near": {
     "iata": "KUM",
     "km": 53,
@@ -1535,34 +1624,34 @@
    },
    "routeNote": null,
    "since": null,
-   "state": "airborne"
+   "state": "last_seen"
   },
   "9M-MXC": {
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": "2026-12-26T03:20:00Z",
+   "eta": "2026-12-26T09:45:00Z",
    "near": {
-    "iata": "BWN",
-    "km": 111,
-    "name": "Bandar Seri Begawan"
+    "iata": "SZB",
+    "km": 12,
+    "name": "Subang"
    },
    "observed": {
-    "alt_ft": 33000,
-    "callsign": "MAS2710",
+    "alt_ft": 9275,
+    "callsign": "MAS1152",
     "ground": false,
-    "gs_kt": 462,
-    "lat": 5.3973,
-    "lon": 114.0328,
-    "source": "adsb.fi",
-    "time": "2026-12-26T02:40:07Z",
-    "track": 76,
-    "vrate": -160
+    "gs_kt": 316,
+    "lat": 3.058,
+    "lon": 101.4746,
+    "source": "adsb.lol",
+    "time": "2026-12-26T09:06:36Z",
+    "track": 275,
+    "vrate": 1216
    },
    "route": {
     "destination": {
-     "iata": "SDK",
-     "name": "Sandakan"
+     "iata": "PEN",
+     "name": "Penang"
     },
     "origin": {
      "iata": "KUL",
@@ -1571,7 +1660,7 @@
     "source": "Virtual Radar Server standing data"
    },
    "routeCache": {
-    "callsign": "MAS2710",
+    "callsign": "MAS1152",
     "stops": [
      {
       "iata": "KUL",
@@ -1581,11 +1670,11 @@
       "name": "Kuala Lumpur"
      },
      {
-      "iata": "SDK",
-      "icao": "WBKS",
-      "lat": 5.9009,
-      "lon": 118.058998,
-      "name": "Sandakan"
+      "iata": "PEN",
+      "icao": "WMKP",
+      "lat": 5.29714,
+      "lon": 100.277,
+      "name": "Penang"
      }
     ]
    },
@@ -1819,7 +1908,7 @@
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": "2026-12-26T06:10:00Z",
+   "eta": null,
    "near": {
     "iata": "KHH",
     "km": 175,
@@ -1869,13 +1958,13 @@
    },
    "routeNote": null,
    "since": null,
-   "state": "airborne"
+   "state": "last_seen"
   },
   "9V-SWJ": {
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": "2026-12-26T06:05:00Z",
+   "eta": null,
    "near": {
     "iata": "BUS",
     "km": 76,
@@ -1925,7 +2014,7 @@
    },
    "routeNote": null,
    "since": null,
-   "state": "airborne"
+   "state": "last_seen"
   },
   "9V-SWM": {
    "airport": null,
@@ -2126,7 +2215,7 @@
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": "2026-12-26T04:05:00Z",
+   "eta": null,
    "near": {
     "iata": "BOJ",
     "km": 29,
@@ -2176,7 +2265,7 @@
    },
    "routeNote": null,
    "since": null,
-   "state": "airborne"
+   "state": "last_seen"
   },
   "A6-BMI": {
    "airport": null,
@@ -2360,31 +2449,60 @@
    "state": "last_seen"
   },
   "A6-EOD": {
-   "airport": {
-    "iata": "SYD",
-    "name": "Sydney"
-   },
+   "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": null,
-   "near": null,
-   "observed": {
-    "alt_ft": 0,
-    "callsign": "UAE414",
-    "ground": true,
-    "gs_kt": 13,
-    "lat": -33.9409,
-    "lon": 151.171,
-    "source": "adsb.lol",
-    "time": "2026-12-25T11:41:12Z",
-    "track": 340,
-    "vrate": 0
+   "eta": "2026-12-26T09:20:00Z",
+   "near": {
+    "iata": "DXB",
+    "km": 21,
+    "name": "Dubai"
    },
-   "route": null,
-   "routeCache": null,
+   "observed": {
+    "alt_ft": 3300,
+    "callsign": "UAE1DP",
+    "ground": false,
+    "gs_kt": 207,
+    "lat": 25.2835,
+    "lon": 55.1686,
+    "source": "adsb.lol",
+    "time": "2026-12-26T09:06:54Z",
+    "track": 303,
+    "vrate": -576
+   },
+   "route": {
+    "destination": {
+     "iata": "DXB",
+     "name": "Dubai"
+    },
+    "origin": {
+     "iata": "SYD",
+     "name": "Sydney"
+    },
+    "source": "Virtual Radar Server standing data"
+   },
+   "routeCache": {
+    "callsign": "UAE1DP",
+    "stops": [
+     {
+      "iata": "SYD",
+      "icao": "YSSY",
+      "lat": -33.946098,
+      "lon": 151.177002,
+      "name": "Sydney"
+     },
+     {
+      "iata": "DXB",
+      "icao": "OMDB",
+      "lat": 25.2528,
+      "lon": 55.364399,
+      "name": "Dubai"
+     }
+    ]
+   },
    "routeNote": null,
-   "since": "2026-12-25T11:41:12Z",
-   "state": "on_ground"
+   "since": null,
+   "state": "airborne"
   },
   "A6-EOE": {
    "airport": {
@@ -2764,49 +2882,60 @@
    "state": "unknown"
   },
   "A7-BAA": {
-   "airport": {
-    "iata": "DOH",
-    "name": "Doha"
-   },
+   "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": null,
-   "near": null,
-   "observed": {
-    "alt_ft": 0,
-    "callsign": "QTR871",
-    "ground": true,
-    "gs_kt": 5,
-    "lat": 25.2702,
-    "lon": 51.602,
-    "source": "adsb.lol",
-    "time": "2026-12-26T02:39:45Z",
-    "track": null,
-    "vrate": null
+   "eta": "2026-12-26T13:50:00Z",
+   "near": {
+    "iata": "BHO",
+    "km": 16,
+    "name": "Bhopal"
    },
-   "route": null,
+   "observed": {
+    "alt_ft": 33000,
+    "callsign": "QTR872",
+    "ground": false,
+    "gs_kt": 530,
+    "lat": 23.2767,
+    "lon": 77.4968,
+    "source": "adsb.fi",
+    "time": "2026-12-26T09:06:54Z",
+    "track": 93,
+    "vrate": 0
+   },
+   "route": {
+    "destination": {
+     "iata": "PVG",
+     "name": "Shanghai Pudong"
+    },
+    "origin": {
+     "iata": "DOH",
+     "name": "Doha"
+    },
+    "source": "Virtual Radar Server standing data"
+   },
    "routeCache": {
-    "callsign": "QTR871",
+    "callsign": "QTR872",
     "stops": [
-     {
-      "iata": "PVG",
-      "icao": "ZSPD",
-      "lat": 31.1434,
-      "lon": 121.805,
-      "name": "Shanghai"
-     },
      {
       "iata": "DOH",
       "icao": "OTHH",
       "lat": 25.273056,
       "lon": 51.608056,
       "name": "Doha"
+     },
+     {
+      "iata": "PVG",
+      "icao": "ZSPD",
+      "lat": 31.1434,
+      "lon": 121.805,
+      "name": "Shanghai"
      }
     ]
    },
    "routeNote": null,
-   "since": "2026-12-26T02:39:45Z",
-   "state": "on_ground"
+   "since": null,
+   "state": "airborne"
   },
   "A7-BAB": {
    "airport": null,
@@ -3034,7 +3163,7 @@
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": "2026-12-26T02:55:00Z",
+   "eta": null,
    "near": {
     "iata": "BAH",
     "km": 36,
@@ -3084,7 +3213,7 @@
    },
    "routeNote": null,
    "since": null,
-   "state": "airborne"
+   "state": "last_seen"
   },
   "A9C-FG": {
    "airport": null,
@@ -3146,7 +3275,7 @@
    },
    "routeNote": "no route listed for this callsign",
    "since": null,
-   "state": "airborne"
+   "state": "last_seen"
   },
   "A9C-XA": {
    "airport": null,
@@ -3205,31 +3334,60 @@
    "state": "last_seen"
   },
   "B-1017": {
-   "airport": {
-    "iata": "MEL",
-    "name": "Melbourne"
-   },
+   "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": null,
-   "near": null,
-   "observed": {
-    "alt_ft": 0,
-    "callsign": "CSZ812",
-    "ground": true,
-    "gs_kt": 15,
-    "lat": -37.6619,
-    "lon": 144.8408,
-    "source": "adsb.lol",
-    "time": "2026-12-25T11:41:12Z",
-    "track": null,
-    "vrate": null
+   "eta": "2026-12-26T09:35:00Z",
+   "near": {
+    "iata": "SJW",
+    "km": 84,
+    "name": "Shijiazhuang"
    },
-   "route": null,
-   "routeCache": null,
+   "observed": {
+    "alt_ft": 18950,
+    "callsign": "CSZ9107",
+    "ground": false,
+    "gs_kt": 365,
+    "lat": 38.178,
+    "lon": 115.6467,
+    "source": "adsb.lol",
+    "time": "2026-12-26T09:06:54Z",
+    "track": 14,
+    "vrate": -1472
+   },
+   "route": {
+    "destination": {
+     "iata": "PEK",
+     "name": "Beijing Capital"
+    },
+    "origin": {
+     "iata": "SZX",
+     "name": "Shenzhen"
+    },
+    "source": "Virtual Radar Server standing data"
+   },
+   "routeCache": {
+    "callsign": "CSZ9107",
+    "stops": [
+     {
+      "iata": "SZX",
+      "icao": "ZGSZ",
+      "lat": 22.639299,
+      "lon": 113.810997,
+      "name": "Shenzhen"
+     },
+     {
+      "iata": "PEK",
+      "icao": "ZBAA",
+      "lat": 40.080101,
+      "lon": 116.584999,
+      "name": "Beijing"
+     }
+    ]
+   },
    "routeNote": null,
-   "since": "2026-12-25T11:41:12Z",
-   "state": "on_ground"
+   "since": null,
+   "state": "airborne"
   },
   "B-1037": {
    "airport": null,
@@ -3248,7 +3406,7 @@
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": "2026-12-26T05:00:00Z",
+   "eta": null,
    "near": {
     "iata": "XIY",
     "km": 259,
@@ -3298,7 +3456,7 @@
    },
    "routeNote": null,
    "since": null,
-   "state": "airborne"
+   "state": "last_seen"
   },
   "B-1061": {
    "airport": null,
@@ -3386,7 +3544,7 @@
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": "2026-12-26T10:10:00Z",
+   "eta": null,
    "near": {
     "iata": "PKX",
     "km": 24,
@@ -3436,7 +3594,7 @@
    },
    "routeNote": null,
    "since": null,
-   "state": "airborne"
+   "state": "last_seen"
   },
   "B-1131": {
    "airport": null,
@@ -3468,7 +3626,7 @@
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": "2026-12-26T03:35:00Z",
+   "eta": null,
    "near": {
     "iata": "XIY",
     "km": 95,
@@ -3518,20 +3676,63 @@
    },
    "routeNote": null,
    "since": null,
-   "state": "airborne"
+   "state": "last_seen"
   },
   "B-1168": {
    "airport": null,
-   "basis": null,
+   "basis": "observed",
    "error": null,
-   "eta": null,
-   "near": null,
-   "observed": null,
-   "route": null,
-   "routeCache": null,
+   "eta": "2026-12-26T13:35:00Z",
+   "near": {
+    "iata": "BWN",
+    "km": 153,
+    "name": "Bandar Seri Begawan"
+   },
+   "observed": {
+    "alt_ft": 35975,
+    "callsign": "CSN319",
+    "ground": false,
+    "gs_kt": 499,
+    "lat": 3.8349,
+    "lon": 115.7389,
+    "source": "adsb.fi",
+    "time": "2026-12-26T09:06:54Z",
+    "track": 191,
+    "vrate": 0
+   },
+   "route": {
+    "destination": {
+     "iata": "PER",
+     "name": "Perth"
+    },
+    "origin": {
+     "iata": "CAN",
+     "name": "Guangzhou"
+    },
+    "source": "Virtual Radar Server standing data"
+   },
+   "routeCache": {
+    "callsign": "CSN319",
+    "stops": [
+     {
+      "iata": "CAN",
+      "icao": "ZGGG",
+      "lat": 23.392401,
+      "lon": 113.299004,
+      "name": "Guangzhou"
+     },
+     {
+      "iata": "PER",
+      "icao": "YPPH",
+      "lat": -31.9403,
+      "lon": 115.967003,
+      "name": "Perth"
+     }
+    ]
+   },
    "routeNote": null,
    "since": null,
-   "state": "unknown"
+   "state": "airborne"
   },
   "B-1200": {
    "airport": null,
@@ -3590,18 +3791,22 @@
    "basis": "observed",
    "error": null,
    "eta": null,
-   "near": null,
+   "near": {
+    "iata": "IBR",
+    "km": 150,
+    "name": "Omitama"
+   },
    "observed": {
-    "alt_ft": 34000,
+    "alt_ft": 19375,
     "callsign": "CXA850",
     "ground": false,
-    "gs_kt": 486,
-    "lat": 62.1002,
-    "lon": -113.2053,
+    "gs_kt": 279,
+    "lat": 35.8999,
+    "lon": 142.0483,
     "source": "adsb.lol",
-    "time": "2026-12-25T22:44:41Z",
-    "track": 277,
-    "vrate": 0
+    "time": "2026-12-26T09:06:54Z",
+    "track": 242,
+    "vrate": -672
    },
    "route": null,
    "routeCache": {
@@ -3632,7 +3837,7 @@
    },
    "routeNote": "callsign covers several legs",
    "since": null,
-   "state": "last_seen"
+   "state": "airborne"
   },
   "B-1358": {
    "airport": null,
@@ -3850,38 +4055,27 @@
    "state": "unknown"
   },
   "B-16333": {
-   "airport": null,
+   "airport": {
+    "iata": "TPE",
+    "name": "Taipei Taoyuan"
+   },
    "basis": "observed",
    "error": null,
    "eta": null,
-   "near": {
-    "iata": "MNL",
-    "km": 179,
-    "name": "Manila"
-   },
+   "near": null,
    "observed": {
-    "alt_ft": 32000,
-    "callsign": "EVA255",
-    "ground": false,
-    "gs_kt": 479,
-    "lat": 13.0507,
-    "lon": 120.3184,
-    "source": "adsb.fi",
-    "time": "2026-12-25T04:20:42Z",
-    "track": 205,
-    "vrate": 0
+    "alt_ft": 0,
+    "callsign": "EVA266",
+    "ground": true,
+    "gs_kt": 0,
+    "lat": 25.0784,
+    "lon": 121.2372,
+    "source": "adsb.lol",
+    "time": "2026-12-26T09:06:12Z",
+    "track": null,
+    "vrate": null
    },
-   "route": {
-    "destination": {
-     "iata": "DPS",
-     "name": "Bali"
-    },
-    "origin": {
-     "iata": "TPE",
-     "name": "Taipei Taoyuan"
-    },
-    "source": "Virtual Radar Server standing data"
-   },
+   "route": null,
    "routeCache": {
     "callsign": "EVA255",
     "stops": [
@@ -3902,8 +4096,8 @@
     ]
    },
    "routeNote": null,
-   "since": null,
-   "state": "last_seen"
+   "since": "2026-12-26T09:06:12Z",
+   "state": "on_ground"
   },
   "B-16715": {
    "airport": null,
@@ -4023,30 +4217,30 @@
    "error": null,
    "eta": null,
    "near": {
-    "iata": "SDJ",
-    "km": 111,
-    "name": "Natori"
+    "iata": "CGP",
+    "km": 288,
+    "name": "Chattogram"
    },
    "observed": {
-    "alt_ft": 34000,
-    "callsign": "EVA009",
+    "alt_ft": 32000,
+    "callsign": "EVA067",
     "ground": false,
-    "gs_kt": 342,
-    "lat": 38.0987,
-    "lon": 142.1816,
-    "source": "adsb.lol",
-    "time": "2026-12-25T17:57:09Z",
-    "track": 226,
+    "gs_kt": 480,
+    "lat": 19.8978,
+    "lon": 90.6465,
+    "source": "adsb.fi",
+    "time": "2026-12-26T09:06:54Z",
+    "track": 307,
     "vrate": 0
    },
    "route": null,
    "routeCache": {
-    "callsign": "EVA009",
+    "callsign": "EVA067",
     "stops": []
    },
    "routeNote": "no route listed for this callsign",
    "since": null,
-   "state": "last_seen"
+   "state": "airborne"
   },
   "B-1700": {
    "airport": null,
@@ -4106,16 +4300,56 @@
   },
   "B-1745": {
    "airport": null,
-   "basis": null,
+   "basis": "observed",
    "error": null,
    "eta": null,
-   "near": null,
-   "observed": null,
+   "near": {
+    "iata": "SWA",
+    "km": 116,
+    "name": "Jieyang"
+   },
+   "observed": {
+    "alt_ft": 31075,
+    "callsign": "CDG2270",
+    "ground": false,
+    "gs_kt": 534,
+    "lat": 24.1378,
+    "lon": 115.5629,
+    "source": "adsb.fi",
+    "time": "2026-12-26T09:06:50Z",
+    "track": 96,
+    "vrate": 0
+   },
    "route": null,
-   "routeCache": null,
-   "routeNote": null,
+   "routeCache": {
+    "callsign": "CDG2270",
+    "stops": [
+     {
+      "iata": "CGO",
+      "icao": "ZHCC",
+      "lat": 34.519699,
+      "lon": 113.841003,
+      "name": "Zhengzhou"
+     },
+     {
+      "iata": "KWL",
+      "icao": "ZGKL",
+      "lat": 25.2181,
+      "lon": 110.039001,
+      "name": "Guilin City"
+     },
+     {
+      "iata": "XMN",
+      "icao": "ZSAM",
+      "lat": 24.544001,
+      "lon": 118.127998,
+      "name": "Xiamen"
+     }
+    ]
+   },
+   "routeNote": "callsign covers several legs",
    "since": null,
-   "state": "unknown"
+   "state": "airborne"
   },
   "B-1758": {
    "airport": null,
@@ -4203,7 +4437,7 @@
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": "2026-12-26T04:10:00Z",
+   "eta": null,
    "near": {
     "iata": "CNX",
     "km": 40,
@@ -4253,7 +4487,7 @@
    },
    "routeNote": null,
    "since": null,
-   "state": "airborne"
+   "state": "last_seen"
   },
   "B-1790": {
    "airport": null,
@@ -4269,15 +4503,14 @@
    "state": "unknown"
   },
   "B-1792": {
-   "airport": null,
-   "basis": "observed",
-   "error": null,
-   "eta": null,
-   "near": {
+   "airport": {
     "iata": "HKG",
-    "km": 14,
     "name": "Hong Kong"
    },
+   "basis": "inferred",
+   "error": null,
+   "eta": null,
+   "near": null,
    "observed": {
     "alt_ft": 1550,
     "callsign": "CES9623",
@@ -4290,17 +4523,7 @@
     "track": 70,
     "vrate": 64
    },
-   "route": {
-    "destination": {
-     "iata": "HKG",
-     "name": "Hong Kong"
-    },
-    "origin": {
-     "iata": "KMG",
-     "name": "Kunming"
-    },
-    "source": "Virtual Radar Server standing data"
-   },
+   "route": null,
    "routeCache": {
     "callsign": "CES9623",
     "stops": [
@@ -4321,8 +4544,8 @@
     ]
    },
    "routeNote": null,
-   "since": null,
-   "state": "airborne"
+   "since": "2026-12-26T02:39:49Z",
+   "state": "on_ground"
   },
   "B-1807": {
    "airport": null,
@@ -4519,16 +4742,59 @@
   },
   "B-1930": {
    "airport": null,
-   "basis": null,
+   "basis": "observed",
    "error": null,
-   "eta": null,
-   "near": null,
-   "observed": null,
-   "route": null,
-   "routeCache": null,
+   "eta": "2026-12-26T10:25:00Z",
+   "near": {
+    "iata": "XIY",
+    "km": 184,
+    "name": "Xi'an"
+   },
+   "observed": {
+    "alt_ft": 32100,
+    "callsign": "HBH8001",
+    "ground": false,
+    "gs_kt": 376,
+    "lat": 36.0272,
+    "lon": 109.3331,
+    "source": "adsb.lol",
+    "time": "2026-12-26T09:06:54Z",
+    "track": 236,
+    "vrate": 0
+   },
+   "route": {
+    "destination": {
+     "iata": "TFU",
+     "name": "Chengdu"
+    },
+    "origin": {
+     "iata": "PKX",
+     "name": "Beijing Daxing"
+    },
+    "source": "Virtual Radar Server standing data"
+   },
+   "routeCache": {
+    "callsign": "HBH8001",
+    "stops": [
+     {
+      "iata": "PKX",
+      "icao": "ZBAD",
+      "lat": 39.509167,
+      "lon": 116.410556,
+      "name": "Beijing"
+     },
+     {
+      "iata": "TFU",
+      "icao": "ZUTF",
+      "lat": 30.319,
+      "lon": 104.445,
+      "name": "Chengdu"
+     }
+    ]
+   },
    "routeNote": null,
    "since": null,
-   "state": "unknown"
+   "state": "airborne"
   },
   "B-1931": {
    "airport": null,
@@ -4545,16 +4811,56 @@
   },
   "B-1932": {
    "airport": null,
-   "basis": null,
+   "basis": "observed",
    "error": null,
    "eta": null,
-   "near": null,
-   "observed": null,
+   "near": {
+    "iata": "XIY",
+    "km": 152,
+    "name": "Xi'an"
+   },
+   "observed": {
+    "alt_ft": 34100,
+    "callsign": "CDG8837",
+    "ground": false,
+    "gs_kt": 392,
+    "lat": 33.0763,
+    "lon": 108.8538,
+    "source": "adsb.lol",
+    "time": "2026-12-26T09:06:53Z",
+    "track": 215,
+    "vrate": 0
+   },
    "route": null,
-   "routeCache": null,
-   "routeNote": null,
+   "routeCache": {
+    "callsign": "CDG8837",
+    "stops": [
+     {
+      "iata": "YNT",
+      "icao": "ZSYT",
+      "lat": 37.401699,
+      "lon": 121.372002,
+      "name": "Yantai"
+     },
+     {
+      "iata": "TNA",
+      "icao": "ZSJN",
+      "lat": 36.857201,
+      "lon": 117.216003,
+      "name": "Jinan"
+     },
+     {
+      "iata": "KMG",
+      "icao": "ZPPP",
+      "lat": 25.105,
+      "lon": 102.941667,
+      "name": "Kunming"
+     }
+    ]
+   },
+   "routeNote": "callsign covers several legs",
    "since": null,
-   "state": "unknown"
+   "state": "airborne"
   },
   "B-1979": {
    "airport": null,
@@ -5078,7 +5384,7 @@
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": "2026-12-26T03:00:00Z",
+   "eta": null,
    "near": {
     "iata": "MYE",
     "km": 93,
@@ -5128,7 +5434,7 @@
    },
    "routeNote": null,
    "since": null,
-   "state": "airborne"
+   "state": "last_seen"
   },
   "B-226N": {
    "airport": null,
@@ -5526,7 +5832,7 @@
    },
    "routeNote": "callsign covers several legs",
    "since": null,
-   "state": "airborne"
+   "state": "last_seen"
   },
   "B-30AL": {
    "airport": null,
@@ -5610,7 +5916,7 @@
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": "2026-12-26T03:30:00Z",
+   "eta": null,
    "near": {
     "iata": "TSA",
     "km": 166,
@@ -5660,7 +5966,7 @@
    },
    "routeNote": null,
    "since": null,
-   "state": "airborne"
+   "state": "last_seen"
   },
   "B-30FQ": {
    "airport": null,
@@ -5679,7 +5985,7 @@
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": "2026-12-26T03:20:00Z",
+   "eta": null,
    "near": {
     "iata": "WTB",
     "km": 277,
@@ -5729,7 +6035,7 @@
    },
    "routeNote": null,
    "since": null,
-   "state": "airborne"
+   "state": "last_seen"
   },
   "B-325L": {
    "airport": null,
@@ -5795,7 +6101,7 @@
    },
    "routeNote": "callsign covers several legs",
    "since": null,
-   "state": "airborne"
+   "state": "last_seen"
   },
   "B-326J": {
    "airport": null,
@@ -5853,7 +6159,7 @@
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": "2026-12-26T04:35:00Z",
+   "eta": null,
    "near": {
     "iata": "PEK",
     "km": 38,
@@ -5903,7 +6209,7 @@
    },
    "routeNote": null,
    "since": null,
-   "state": "airborne"
+   "state": "last_seen"
   },
   "B-329J": {
    "airport": null,
@@ -6076,7 +6382,7 @@
    "routeCache": null,
    "routeNote": "no callsign",
    "since": null,
-   "state": "airborne"
+   "state": "last_seen"
   },
   "B-32Q1": {
    "airport": null,
@@ -6362,7 +6668,7 @@
    },
    "routeNote": "callsign covers several legs",
    "since": null,
-   "state": "airborne"
+   "state": "last_seen"
   },
   "B-5448": {
    "airport": null,
@@ -6554,51 +6860,51 @@
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": "2026-12-26T03:20:00Z",
+   "eta": null,
    "near": {
-    "iata": "SHM",
-    "km": 80,
-    "name": "Shirahama"
+    "iata": "TPE",
+    "km": 7,
+    "name": "Taipei Taoyuan"
    },
    "observed": {
-    "alt_ft": 39000,
-    "callsign": "SJX800",
+    "alt_ft": 750,
+    "callsign": "SJX801",
     "ground": false,
-    "gs_kt": 669,
-    "lat": 33.0188,
-    "lon": 134.9692,
+    "gs_kt": 119,
+    "lat": 25.0392,
+    "lon": 121.1731,
     "source": "adsb.lol",
-    "time": "2026-12-26T02:40:08Z",
-    "track": 83,
-    "vrate": 0
+    "time": "2026-12-26T09:06:54Z",
+    "track": 49,
+    "vrate": -704
    },
    "route": {
     "destination": {
-     "iata": "NRT",
-     "name": "Narita"
-    },
-    "origin": {
      "iata": "TPE",
      "name": "Taipei Taoyuan"
+    },
+    "origin": {
+     "iata": "NRT",
+     "name": "Narita"
     },
     "source": "Virtual Radar Server standing data"
    },
    "routeCache": {
-    "callsign": "SJX800",
+    "callsign": "SJX801",
     "stops": [
-     {
-      "iata": "TPE",
-      "icao": "RCTP",
-      "lat": 25.0777,
-      "lon": 121.233002,
-      "name": "Taipei"
-     },
      {
       "iata": "NRT",
       "icao": "RJAA",
       "lat": 35.764702,
       "lon": 140.386002,
       "name": "Tokyo"
+     },
+     {
+      "iata": "TPE",
+      "icao": "RCTP",
+      "lat": 25.0777,
+      "lon": 121.233002,
+      "name": "Taipei"
      }
     ]
    },
@@ -6646,7 +6952,7 @@
    },
    "routeNote": "no callsign",
    "since": null,
-   "state": "airborne"
+   "state": "last_seen"
   },
   "B-5908": {
    "airport": null,
@@ -6825,7 +7131,7 @@
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": "2026-12-26T03:45:00Z",
+   "eta": null,
    "near": {
     "iata": "XIY",
     "km": 99,
@@ -6875,46 +7181,172 @@
    },
    "routeNote": null,
    "since": null,
-   "state": "airborne"
+   "state": "last_seen"
   },
   "B-6365": {
    "airport": null,
-   "basis": null,
+   "basis": "observed",
    "error": null,
-   "eta": null,
-   "near": null,
-   "observed": null,
-   "route": null,
-   "routeCache": null,
+   "eta": "2026-12-26T09:25:00Z",
+   "near": {
+    "iata": "RMQ",
+    "km": 33,
+    "name": "Taichung"
+   },
+   "observed": {
+    "alt_ft": 13475,
+    "callsign": "CCA417",
+    "ground": false,
+    "gs_kt": 302,
+    "lat": 24.5444,
+    "lon": 120.5202,
+    "source": "adsb.lol",
+    "time": "2026-12-26T09:06:54Z",
+    "track": 33,
+    "vrate": -1280
+   },
+   "route": {
+    "destination": {
+     "iata": "TPE",
+     "name": "Taipei Taoyuan"
+    },
+    "origin": {
+     "iata": "CTU",
+     "name": "Chengdu"
+    },
+    "source": "Virtual Radar Server standing data"
+   },
+   "routeCache": {
+    "callsign": "CCA417",
+    "stops": [
+     {
+      "iata": "CTU",
+      "icao": "ZUUU",
+      "lat": 30.578501,
+      "lon": 103.946999,
+      "name": "Chengdu"
+     },
+     {
+      "iata": "TPE",
+      "icao": "RCTP",
+      "lat": 25.0777,
+      "lon": 121.233002,
+      "name": "Taipei"
+     }
+    ]
+   },
    "routeNote": null,
    "since": null,
-   "state": "unknown"
+   "state": "airborne"
   },
   "B-6381": {
    "airport": null,
-   "basis": null,
+   "basis": "observed",
    "error": null,
    "eta": null,
-   "near": null,
-   "observed": null,
+   "near": {
+    "iata": "XIY",
+    "km": 122,
+    "name": "Xi'an"
+   },
+   "observed": {
+    "alt_ft": 26600,
+    "callsign": "SNG6632",
+    "ground": false,
+    "gs_kt": 519,
+    "lat": 33.3811,
+    "lon": 109.1054,
+    "source": "adsb.lol",
+    "time": "2026-12-26T09:06:53Z",
+    "track": 85,
+    "vrate": 0
+   },
    "route": null,
-   "routeCache": null,
-   "routeNote": null,
+   "routeCache": {
+    "callsign": "SNG6632",
+    "stops": [
+     {
+      "iata": "KMG",
+      "icao": "ZPPP",
+      "lat": 25.105,
+      "lon": 102.941667,
+      "name": "Kunming"
+     },
+     {
+      "iata": "NNY",
+      "icao": "ZHNY",
+      "lat": 32.9808,
+      "lon": 112.615,
+      "name": "Nanyang"
+     },
+     {
+      "iata": "HRB",
+      "icao": "ZYHB",
+      "lat": 45.623402,
+      "lon": 126.25,
+      "name": "Harbin"
+     }
+    ]
+   },
+   "routeNote": "callsign covers several legs",
    "since": null,
-   "state": "unknown"
+   "state": "airborne"
   },
   "B-6383": {
    "airport": null,
-   "basis": null,
+   "basis": "observed",
    "error": null,
-   "eta": null,
-   "near": null,
-   "observed": null,
-   "route": null,
-   "routeCache": null,
+   "eta": "2026-12-26T10:30:00Z",
+   "near": {
+    "iata": "SWA",
+    "km": 184,
+    "name": "Jieyang"
+   },
+   "observed": {
+    "alt_ft": 26975,
+    "callsign": "CCA1829",
+    "ground": false,
+    "gs_kt": 453,
+    "lat": 24.3139,
+    "lon": 114.8921,
+    "source": "adsb.fi",
+    "time": "2026-12-26T09:06:47Z",
+    "track": 49,
+    "vrate": 576
+   },
+   "route": {
+    "destination": {
+     "iata": "SHA",
+     "name": "Shanghai Hongqiao"
+    },
+    "origin": {
+     "iata": "CAN",
+     "name": "Guangzhou"
+    },
+    "source": "Virtual Radar Server standing data"
+   },
+   "routeCache": {
+    "callsign": "CCA1829",
+    "stops": [
+     {
+      "iata": "CAN",
+      "icao": "ZGGG",
+      "lat": 23.392401,
+      "lon": 113.299004,
+      "name": "Guangzhou"
+     },
+     {
+      "iata": "SHA",
+      "icao": "ZSSS",
+      "lat": 31.197901,
+      "lon": 121.335999,
+      "name": "Shanghai"
+     }
+    ]
+   },
    "routeNote": null,
    "since": null,
-   "state": "unknown"
+   "state": "airborne"
   },
   "B-6388": {
    "airport": null,
@@ -7167,16 +7599,59 @@
   },
   "B-6988": {
    "airport": null,
-   "basis": null,
+   "basis": "observed",
    "error": null,
-   "eta": null,
-   "near": null,
-   "observed": null,
-   "route": null,
-   "routeCache": null,
+   "eta": "2026-12-26T10:00:00Z",
+   "near": {
+    "iata": "HFE",
+    "km": 41,
+    "name": "Hefei"
+   },
+   "observed": {
+    "alt_ft": 32100,
+    "callsign": "CDG8404",
+    "ground": false,
+    "gs_kt": 397,
+    "lat": 31.9313,
+    "lon": 117.4112,
+    "source": "adsb.lol",
+    "time": "2026-12-26T09:06:34Z",
+    "track": 358,
+    "vrate": 0
+   },
+   "route": {
+    "destination": {
+     "iata": "TNA",
+     "name": "Jinan"
+    },
+    "origin": {
+     "iata": "XMN",
+     "name": "Xiamen"
+    },
+    "source": "Virtual Radar Server standing data"
+   },
+   "routeCache": {
+    "callsign": "CDG8404",
+    "stops": [
+     {
+      "iata": "XMN",
+      "icao": "ZSAM",
+      "lat": 24.544001,
+      "lon": 118.127998,
+      "name": "Xiamen"
+     },
+     {
+      "iata": "TNA",
+      "icao": "ZSJN",
+      "lat": 36.857201,
+      "lon": 117.216003,
+      "name": "Jinan"
+     }
+    ]
+   },
    "routeNote": null,
    "since": null,
-   "state": "unknown"
+   "state": "airborne"
   },
   "B-7300": {
    "airport": null,
@@ -7351,16 +7826,59 @@
   },
   "B-8068": {
    "airport": null,
-   "basis": null,
+   "basis": "observed",
    "error": null,
-   "eta": null,
-   "near": null,
-   "observed": null,
-   "route": null,
-   "routeCache": null,
+   "eta": "2026-12-26T09:35:00Z",
+   "near": {
+    "iata": "NKG",
+    "km": 86,
+    "name": "Nanjing"
+   },
+   "observed": {
+    "alt_ft": 29100,
+    "callsign": "DKH1212",
+    "ground": false,
+    "gs_kt": 597,
+    "lat": 31.679,
+    "lon": 117.9548,
+    "source": "adsb.lol",
+    "time": "2026-12-26T09:06:34Z",
+    "track": 95,
+    "vrate": 64
+   },
+   "route": {
+    "destination": {
+     "iata": "SHA",
+     "name": "Shanghai Hongqiao"
+    },
+    "origin": {
+     "iata": "XIY",
+     "name": "Xi'an"
+    },
+    "source": "Virtual Radar Server standing data"
+   },
+   "routeCache": {
+    "callsign": "DKH1212",
+    "stops": [
+     {
+      "iata": "XIY",
+      "icao": "ZLXY",
+      "lat": 34.447102,
+      "lon": 108.751999,
+      "name": "Xianyang"
+     },
+     {
+      "iata": "SHA",
+      "icao": "ZSSS",
+      "lat": 31.197901,
+      "lon": 121.335999,
+      "name": "Shanghai"
+     }
+    ]
+   },
    "routeNote": null,
    "since": null,
-   "state": "unknown"
+   "state": "airborne"
   },
   "B-8119": {
    "airport": null,
@@ -7795,38 +8313,27 @@
    "state": "last_seen"
   },
   "B-KPD": {
-   "airport": null,
+   "airport": {
+    "iata": "HKG",
+    "name": "Hong Kong"
+   },
    "basis": "observed",
    "error": null,
    "eta": null,
-   "near": {
-    "iata": "MST",
-    "km": 33,
-    "name": "Maastricht"
-   },
+   "near": null,
    "observed": {
-    "alt_ft": 31000,
-    "callsign": "CPA252",
-    "ground": false,
-    "gs_kt": 502,
-    "lat": 50.6454,
-    "lon": 5.5472,
+    "alt_ft": 0,
+    "callsign": "CPA391",
+    "ground": true,
+    "gs_kt": 22,
+    "lat": 22.3177,
+    "lon": 113.9133,
     "source": "adsb.lol",
-    "time": "2026-12-25T11:41:12Z",
-    "track": 102,
-    "vrate": 0
+    "time": "2026-12-26T09:06:20Z",
+    "track": null,
+    "vrate": null
    },
-   "route": {
-    "destination": {
-     "iata": "HKG",
-     "name": "Hong Kong"
-    },
-    "origin": {
-     "iata": "LHR",
-     "name": "London Heathrow"
-    },
-    "source": "Virtual Radar Server standing data"
-   },
+   "route": null,
    "routeCache": {
     "callsign": "CPA252",
     "stops": [
@@ -7847,8 +8354,8 @@
     ]
    },
    "routeNote": null,
-   "since": null,
-   "state": "last_seen"
+   "since": "2026-12-26T09:06:20Z",
+   "state": "on_ground"
   },
   "B-KQI": {
    "airport": null,
@@ -8182,7 +8689,7 @@
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": "2026-12-26T04:55:00Z",
+   "eta": null,
    "near": {
     "iata": "HKG",
     "km": 61,
@@ -8232,13 +8739,13 @@
    },
    "routeNote": null,
    "since": null,
-   "state": "airborne"
+   "state": "last_seen"
   },
   "B-MBM": {
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": "2026-12-26T03:40:00Z",
+   "eta": null,
    "near": {
     "iata": "JJN",
     "km": 89,
@@ -8288,7 +8795,7 @@
    },
    "routeNote": null,
    "since": null,
-   "state": "airborne"
+   "state": "last_seen"
   },
   "B-MCI": {
    "airport": null,
@@ -8322,28 +8829,28 @@
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": null,
+   "eta": "2026-12-26T10:05:00Z",
    "near": {
-    "iata": "YYC",
-    "km": 208,
-    "name": "Calgary"
+    "iata": "NOC",
+    "km": 230,
+    "name": "Charlestown"
    },
    "observed": {
-    "alt_ft": 34000,
-    "callsign": "ACA105",
+    "alt_ft": 33000,
+    "callsign": "ACA858",
     "ground": false,
-    "gs_kt": 448,
-    "lat": 50.009,
-    "lon": -111.6377,
+    "gs_kt": 531,
+    "lat": 53.4908,
+    "lon": -12.241,
     "source": "adsb.lol",
-    "time": "2026-12-25T17:57:09Z",
-    "track": 270,
+    "time": "2026-12-26T09:06:54Z",
+    "track": 108,
     "vrate": 0
    },
    "route": {
     "destination": {
-     "iata": "YVR",
-     "name": "Vancouver"
+     "iata": "LHR",
+     "name": "London Heathrow"
     },
     "origin": {
      "iata": "YYZ",
@@ -8352,7 +8859,7 @@
     "source": "Virtual Radar Server standing data"
    },
    "routeCache": {
-    "callsign": "ACA105",
+    "callsign": "ACA858",
     "stops": [
      {
       "iata": "YYZ",
@@ -8362,17 +8869,17 @@
       "name": "Toronto"
      },
      {
-      "iata": "YVR",
-      "icao": "CYVR",
-      "lat": 49.193901,
-      "lon": -123.183998,
-      "name": "Vancouver"
+      "iata": "LHR",
+      "icao": "EGLL",
+      "lat": 51.4706,
+      "lon": -0.461941,
+      "name": "London"
      }
     ]
    },
    "routeNote": null,
    "since": null,
-   "state": "last_seen"
+   "state": "airborne"
   },
   "C-FNVV": {
    "airport": null,
@@ -8404,57 +8911,57 @@
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": null,
+   "eta": "2026-12-26T18:20:00Z",
    "near": {
-    "iata": "YOW",
-    "km": 71,
-    "name": "Ottawa"
+    "iata": "FRA",
+    "km": 43,
+    "name": "Frankfurt"
    },
    "observed": {
-    "alt_ft": 32975,
-    "callsign": "ACA840",
+    "alt_ft": 11275,
+    "callsign": "ACA845",
     "ground": false,
-    "gs_kt": 528,
-    "lat": 44.8742,
-    "lon": -76.3087,
+    "gs_kt": 346,
+    "lat": 50.1845,
+    "lon": 8.0045,
     "source": "adsb.lol",
-    "time": "2026-12-25T22:44:41Z",
-    "track": 52,
+    "time": "2026-12-26T09:06:54Z",
+    "track": 321,
     "vrate": 896
    },
    "route": {
     "destination": {
-     "iata": "FRA",
-     "name": "Frankfurt"
+     "iata": "YUL",
+     "name": "Montréal"
     },
     "origin": {
-     "iata": "YYZ",
-     "name": "Toronto"
+     "iata": "FRA",
+     "name": "Frankfurt"
     },
     "source": "Virtual Radar Server standing data"
    },
    "routeCache": {
-    "callsign": "ACA840",
+    "callsign": "ACA845",
     "stops": [
-     {
-      "iata": "YYZ",
-      "icao": "CYYZ",
-      "lat": 43.6772,
-      "lon": -79.6306,
-      "name": "Toronto"
-     },
      {
       "iata": "FRA",
       "icao": "EDDF",
       "lat": 50.026402,
       "lon": 8.54313,
       "name": "Frankfurt-am-Main"
+     },
+     {
+      "iata": "YUL",
+      "icao": "CYUL",
+      "lat": 45.4706,
+      "lon": -73.740799,
+      "name": "Montréal"
      }
     ]
    },
    "routeNote": null,
    "since": null,
-   "state": "last_seen"
+   "state": "airborne"
   },
   "C-GHLM": {
    "airport": null,
@@ -8470,38 +8977,27 @@
    "state": "unknown"
   },
   "C-GNBN": {
-   "airport": null,
+   "airport": {
+    "iata": "YOW",
+    "name": "Ottawa"
+   },
    "basis": "observed",
    "error": null,
-   "eta": "2026-12-26T03:15:00Z",
-   "near": {
-    "iata": "GRR",
-    "km": 57,
-    "name": "Grand Rapids"
-   },
+   "eta": null,
+   "near": null,
    "observed": {
-    "alt_ft": 39000,
-    "callsign": "ACA1040",
-    "ground": false,
-    "gs_kt": 515,
-    "lat": 43.1918,
-    "lon": -84.9685,
+    "alt_ft": 0,
+    "callsign": "ACA472",
+    "ground": true,
+    "gs_kt": 0,
+    "lat": 45.3201,
+    "lon": -75.6649,
     "source": "adsb.lol",
-    "time": "2026-12-26T02:40:08Z",
-    "track": 82,
-    "vrate": 0
+    "time": "2026-12-26T09:06:50Z",
+    "track": null,
+    "vrate": null
    },
-   "route": {
-    "destination": {
-     "iata": "YYZ",
-     "name": "Toronto"
-    },
-    "origin": {
-     "iata": "DEN",
-     "name": "Denver"
-    },
-    "source": "Virtual Radar Server standing data"
-   },
+   "route": null,
    "routeCache": {
     "callsign": "ACA1040",
     "stops": [
@@ -8522,8 +9018,8 @@
     ]
    },
    "routeNote": null,
-   "since": null,
-   "state": "airborne"
+   "since": "2026-12-26T09:06:50Z",
+   "state": "on_ground"
   },
   "C-GOFV": {
    "airport": null,
@@ -8542,23 +9038,23 @@
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": null,
+   "eta": "2026-12-26T20:30:00Z",
    "near": {
-    "iata": "YHZ",
-    "km": 239,
-    "name": "Halifax"
+    "iata": "OPO",
+    "km": 13,
+    "name": "Porto"
    },
    "observed": {
-    "alt_ft": 33975,
-    "callsign": "TSC123",
+    "alt_ft": 5900,
+    "callsign": "TSC765",
     "ground": false,
-    "gs_kt": 403,
-    "lat": 44.9868,
-    "lon": -60.4771,
+    "gs_kt": 272,
+    "lat": 41.1623,
+    "lon": -8.7884,
     "source": "adsb.lol",
-    "time": "2026-12-25T17:57:09Z",
-    "track": 277,
-    "vrate": 0
+    "time": "2026-12-26T09:06:54Z",
+    "track": 292,
+    "vrate": 2496
    },
    "route": {
     "destination": {
@@ -8566,20 +9062,20 @@
      "name": "Toronto"
     },
     "origin": {
-     "iata": "LGW",
-     "name": "London"
+     "iata": "OPO",
+     "name": "Porto"
     },
     "source": "Virtual Radar Server standing data"
    },
    "routeCache": {
-    "callsign": "TSC123",
+    "callsign": "TSC765",
     "stops": [
      {
-      "iata": "LGW",
-      "icao": "EGKK",
-      "lat": 51.148102,
-      "lon": -0.190278,
-      "name": "London"
+      "iata": "OPO",
+      "icao": "LPPR",
+      "lat": 41.2481,
+      "lon": -8.68139,
+      "name": "Porto"
      },
      {
       "iata": "YYZ",
@@ -8592,7 +9088,7 @@
    },
    "routeNote": null,
    "since": null,
-   "state": "last_seen"
+   "state": "airborne"
   },
   "C-GWJN": {
    "airport": {
@@ -8645,20 +9141,20 @@
    "near": null,
    "observed": {
     "alt_ft": 0,
-    "callsign": "JES3159",
+    "callsign": "JES3031",
     "ground": true,
     "gs_kt": 0,
     "lat": -34.5553,
     "lon": -58.4172,
     "source": "adsb.lol",
-    "time": "2026-12-26T02:40:06Z",
+    "time": "2026-12-26T09:06:54Z",
     "track": null,
     "vrate": null
    },
    "route": null,
    "routeCache": null,
    "routeNote": null,
-   "since": "2026-12-26T02:40:06Z",
+   "since": "2026-12-26T09:06:54Z",
    "state": "on_ground"
   },
   "CN-RGB": {
@@ -8721,82 +9217,107 @@
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": null,
+   "eta": "2026-12-26T10:05:00Z",
    "near": {
-    "iata": "AGA",
-    "km": 20,
-    "name": "Agadir"
+    "iata": "GRO",
+    "km": 52,
+    "name": "Girona"
    },
    "observed": {
-    "alt_ft": 40000,
-    "callsign": "RAM576",
+    "alt_ft": 38000,
+    "callsign": "RAM954V",
     "ground": false,
-    "gs_kt": 431,
-    "lat": 30.4428,
-    "lon": -9.2602,
+    "gs_kt": 427,
+    "lat": 41.4435,
+    "lon": 2.8872,
     "source": "adsb.lol",
-    "time": "2026-12-25T22:44:31Z",
-    "track": 22,
-    "vrate": 0
-   },
-   "route": null,
-   "routeCache": {
-    "callsign": "RAM576",
-    "stops": []
-   },
-   "routeNote": "no route listed for this callsign",
-   "since": null,
-   "state": "last_seen"
-  },
-  "CN-RGV": {
-   "airport": null,
-   "basis": "observed",
-   "error": null,
-   "eta": "2026-12-26T05:30:00Z",
-   "near": {
-    "iata": "BVC",
-    "km": 30,
-    "name": "Rabil"
-   },
-   "observed": {
-    "alt_ft": 31150,
-    "callsign": "RAM594",
-    "ground": false,
-    "gs_kt": 491,
-    "lat": 16.1384,
-    "lon": -22.6038,
-    "source": "adsb.lol",
-    "time": "2026-12-26T02:40:08Z",
-    "track": 38,
-    "vrate": 832
+    "time": "2026-12-26T09:06:54Z",
+    "track": 77,
+    "vrate": 64
    },
    "route": {
     "destination": {
-     "iata": "CMN",
-     "name": "Casablanca"
+     "iata": "MXP",
+     "name": "Ferno"
     },
     "origin": {
-     "iata": "RAI",
-     "name": "Praia"
+     "iata": "CMN",
+     "name": "Casablanca"
     },
     "source": "Virtual Radar Server standing data"
    },
    "routeCache": {
-    "callsign": "RAM594",
+    "callsign": "RAM954V",
     "stops": [
-     {
-      "iata": "RAI",
-      "icao": "GVNP",
-      "lat": 14.9245,
-      "lon": -23.4935,
-      "name": "Praia"
-     },
      {
       "iata": "CMN",
       "icao": "GMMN",
       "lat": 33.3675,
       "lon": -7.58997,
       "name": "Casablanca"
+     },
+     {
+      "iata": "MXP",
+      "icao": "LIMC",
+      "lat": 45.6306,
+      "lon": 8.72811,
+      "name": "Milan"
+     }
+    ]
+   },
+   "routeNote": null,
+   "since": null,
+   "state": "airborne"
+  },
+  "CN-RGV": {
+   "airport": null,
+   "basis": "observed",
+   "error": null,
+   "eta": "2026-12-26T10:05:00Z",
+   "near": {
+    "iata": "BIO",
+    "km": 77,
+    "name": "Bilbao"
+   },
+   "observed": {
+    "alt_ft": 38000,
+    "callsign": "RAM778H",
+    "ground": false,
+    "gs_kt": 454,
+    "lat": 43.5472,
+    "lon": -2.026,
+    "source": "adsb.lol",
+    "time": "2026-12-26T09:06:54Z",
+    "track": 28,
+    "vrate": 0
+   },
+   "route": {
+    "destination": {
+     "iata": "CDG",
+     "name": "Paris CDG"
+    },
+    "origin": {
+     "iata": "CMN",
+     "name": "Casablanca"
+    },
+    "source": "Virtual Radar Server standing data"
+   },
+   "routeCache": {
+    "callsign": "RAM778H",
+    "stops": [
+     {
+      "iata": "CMN",
+      "icao": "GMMN",
+      "lat": 33.3675,
+      "lon": -7.58997,
+      "name": "Casablanca"
+     },
+     {
+      "iata": "CDG",
+      "icao": "LFPG",
+      "lat": 49.012798,
+      "lon": 2.55,
+      "name": "Paris"
      }
     ]
    },
@@ -9055,7 +9576,7 @@
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": "2026-12-26T04:45:00Z",
+   "eta": null,
    "near": {
     "iata": "CZL",
     "km": 65,
@@ -9105,7 +9626,7 @@
    },
    "routeNote": null,
    "since": null,
-   "state": "airborne"
+   "state": "last_seen"
   },
   "D-ABYN": {
    "airport": null,
@@ -9137,28 +9658,28 @@
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": null,
+   "eta": "2026-12-26T09:50:00Z",
    "near": {
-    "iata": "ARN",
-    "km": 20,
-    "name": "Stockholm"
+    "iata": "ZAZ",
+    "km": 148,
+    "name": "Zaragoza"
    },
    "observed": {
-    "alt_ft": 4975,
-    "callsign": "EWG91FA",
+    "alt_ft": 39000,
+    "callsign": "EWG9W",
     "ground": false,
-    "gs_kt": 289,
-    "lat": 59.5517,
-    "lon": 18.2307,
+    "gs_kt": 440,
+    "lat": 42.4481,
+    "lon": 0.402,
     "source": "adsb.lol",
-    "time": "2026-12-25T17:57:10Z",
-    "track": 31,
-    "vrate": -2432
+    "time": "2026-12-26T09:06:54Z",
+    "track": 205,
+    "vrate": 0
    },
    "route": {
     "destination": {
-     "iata": "ARN",
-     "name": "Stockholm"
+     "iata": "ALC",
+     "name": "Alicante"
     },
     "origin": {
      "iata": "DUS",
@@ -9167,7 +9688,7 @@
     "source": "Virtual Radar Server standing data"
    },
    "routeCache": {
-    "callsign": "EWG91FA",
+    "callsign": "EWG9W",
     "stops": [
      {
       "iata": "DUS",
@@ -9177,43 +9698,53 @@
       "name": "Düsseldorf"
      },
      {
-      "iata": "ARN",
-      "icao": "ESSA",
-      "lat": 59.651901,
-      "lon": 17.9186,
-      "name": "Stockholm"
+      "iata": "ALC",
+      "icao": "LEAL",
+      "lat": 38.2822,
+      "lon": -0.558156,
+      "name": "Alicante"
      }
     ]
    },
    "routeNote": null,
    "since": null,
-   "state": "last_seen"
+   "state": "airborne"
   },
   "D-AEWP": {
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": null,
+   "eta": "2026-12-26T12:00:00Z",
    "near": {
-    "iata": "DRS",
-    "km": 45,
-    "name": "Dresden"
+    "iata": "TZL",
+    "km": 46,
+    "name": "Dubrave Gornje"
    },
    "observed": {
-    "alt_ft": 39025,
-    "callsign": "EWG35E",
+    "alt_ft": 35000,
+    "callsign": "EWG8G",
     "ground": false,
-    "gs_kt": 486,
-    "lat": 51.2867,
-    "lon": 14.3613,
+    "gs_kt": 468,
+    "lat": 44.5813,
+    "lon": 18.1643,
     "source": "adsb.lol",
-    "time": "2026-12-25T17:57:09Z",
-    "track": 142,
+    "time": "2026-12-26T09:06:53Z",
+    "track": 157,
     "vrate": 0
    },
-   "route": null,
+   "route": {
+    "destination": {
+     "iata": "HRG",
+     "name": "Hurghada"
+    },
+    "origin": {
+     "iata": "HAM",
+     "name": "Hamburg"
+    },
+    "source": "Virtual Radar Server standing data"
+   },
    "routeCache": {
-    "callsign": "EWG35E",
+    "callsign": "EWG8G",
     "stops": [
      {
       "iata": "HAM",
@@ -9223,24 +9754,17 @@
       "name": "Hamburg"
      },
      {
-      "iata": "BUD",
-      "icao": "LHBP",
-      "lat": 47.436901,
-      "lon": 19.2556,
-      "name": "Budapest"
-     },
-     {
-      "iata": "HAM",
-      "icao": "EDDH",
-      "lat": 53.630402,
-      "lon": 9.98823,
-      "name": "Hamburg"
+      "iata": "HRG",
+      "icao": "HEGN",
+      "lat": 27.178301,
+      "lon": 33.7994,
+      "name": "Hurghada"
      }
     ]
    },
-   "routeNote": "callsign covers several legs",
+   "routeNote": null,
    "since": null,
-   "state": "last_seen"
+   "state": "airborne"
   },
   "D-AIBH": {
    "airport": null,
@@ -9299,49 +9823,35 @@
    "state": "last_seen"
   },
   "D-AIBI": {
-   "airport": {
-    "iata": "HAJ",
-    "name": "Hannover"
-   },
+   "airport": null,
    "basis": "observed",
    "error": null,
    "eta": null,
-   "near": null,
+   "near": {
+    "iata": "DRS",
+    "km": 23,
+    "name": "Dresden"
+   },
    "observed": {
-    "alt_ft": 0,
-    "callsign": "DLH2V",
-    "ground": true,
-    "gs_kt": 13,
-    "lat": 52.4556,
-    "lon": 9.7103,
-    "source": "adsb.fi",
-    "time": "2026-12-25T17:57:09Z",
-    "track": null,
-    "vrate": null
+    "alt_ft": 4050,
+    "callsign": "DLH062",
+    "ground": false,
+    "gs_kt": 238,
+    "lat": 51.3345,
+    "lon": 13.8717,
+    "source": "adsb.lol",
+    "time": "2026-12-26T09:06:54Z",
+    "track": 123,
+    "vrate": -832
    },
    "route": null,
    "routeCache": {
-    "callsign": "DLH9MJ",
-    "stops": [
-     {
-      "iata": "FRA",
-      "icao": "EDDF",
-      "lat": 50.026402,
-      "lon": 8.54313,
-      "name": "Frankfurt-am-Main"
-     },
-     {
-      "iata": "GDN",
-      "icao": "EPGD",
-      "lat": 54.377602,
-      "lon": 18.4662,
-      "name": "Gdańsk"
-     }
-    ]
+    "callsign": "DLH062",
+    "stops": []
    },
-   "routeNote": null,
-   "since": "2026-12-25T17:57:09Z",
-   "state": "on_ground"
+   "routeNote": "no route listed for this callsign",
+   "since": null,
+   "state": "airborne"
   },
   "D-AIBJ": {
    "airport": null,
@@ -9569,37 +10079,80 @@
   },
   "D-AIEP": {
    "airport": null,
-   "basis": null,
+   "basis": "observed",
    "error": null,
-   "eta": null,
-   "near": null,
-   "observed": null,
-   "route": null,
-   "routeCache": null,
+   "eta": "2026-12-26T11:35:00Z",
+   "near": {
+    "iata": "FKB",
+    "km": 54,
+    "name": "Rheinmünster"
+   },
+   "observed": {
+    "alt_ft": 21075,
+    "callsign": "DLH44E",
+    "ground": false,
+    "gs_kt": 414,
+    "lat": 49.2379,
+    "lon": 8.3252,
+    "source": "adsb.lol",
+    "time": "2026-12-26T09:06:54Z",
+    "track": 197,
+    "vrate": 2816
+   },
+   "route": {
+    "destination": {
+     "iata": "AGP",
+     "name": "Málaga"
+    },
+    "origin": {
+     "iata": "FRA",
+     "name": "Frankfurt"
+    },
+    "source": "Virtual Radar Server standing data"
+   },
+   "routeCache": {
+    "callsign": "DLH44E",
+    "stops": [
+     {
+      "iata": "FRA",
+      "icao": "EDDF",
+      "lat": 50.026402,
+      "lon": 8.54313,
+      "name": "Frankfurt-am-Main"
+     },
+     {
+      "iata": "AGP",
+      "icao": "LEMG",
+      "lat": 36.6749,
+      "lon": -4.49911,
+      "name": "Málaga"
+     }
+    ]
+   },
    "routeNote": null,
    "since": null,
-   "state": "unknown"
+   "state": "airborne"
   },
   "D-AIFA": {
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": null,
+   "eta": "2026-12-26T09:25:00Z",
    "near": {
-    "iata": "TSR",
-    "km": 47,
-    "name": "Timişoara"
+    "iata": "JHB",
+    "km": 65,
+    "name": "Johor Bahru"
    },
    "observed": {
-    "alt_ft": 35000,
+    "alt_ft": 25000,
     "callsign": "DLH768",
     "ground": false,
-    "gs_kt": 466,
-    "lat": 46.0508,
-    "lon": 21.8385,
+    "gs_kt": 372,
+    "lat": 1.65,
+    "lon": 103.0823,
     "source": "adsb.lol",
-    "time": "2026-12-25T22:44:41Z",
-    "track": 113,
+    "time": "2026-12-26T09:06:54Z",
+    "track": 133,
     "vrate": 0
    },
    "route": {
@@ -9634,7 +10187,7 @@
    },
    "routeNote": null,
    "since": null,
-   "state": "last_seen"
+   "state": "airborne"
   },
   "D-AIGN": {
    "airport": null,
@@ -9778,7 +10331,7 @@
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": "2026-12-26T04:30:00Z",
+   "eta": null,
    "near": {
     "iata": "VAR",
     "km": 107,
@@ -9828,7 +10381,7 @@
    },
    "routeNote": null,
    "since": null,
-   "state": "airborne"
+   "state": "last_seen"
   },
   "D-AIND": {
    "airport": null,
@@ -9836,55 +10389,30 @@
    "error": null,
    "eta": null,
    "near": {
-    "iata": "MUC",
-    "km": 29,
-    "name": "Munich"
+    "iata": "GVA",
+    "km": 73,
+    "name": "Geneva"
    },
    "observed": {
-    "alt_ft": 4575,
-    "callsign": "DLH9AX",
+    "alt_ft": 37975,
+    "callsign": "DLH03F",
     "ground": false,
-    "gs_kt": 280,
-    "lat": 48.4076,
-    "lon": 12.17,
+    "gs_kt": 429,
+    "lat": 46.4026,
+    "lon": 7.0326,
     "source": "adsb.lol",
-    "time": "2026-12-25T17:57:09Z",
-    "track": 215,
+    "time": "2026-12-26T09:06:54Z",
+    "track": 56,
     "vrate": 0
    },
-   "route": {
-    "destination": {
-     "iata": "MUC",
-     "name": "Munich"
-    },
-    "origin": {
-     "iata": "LHR",
-     "name": "London Heathrow"
-    },
-    "source": "Virtual Radar Server standing data"
-   },
+   "route": null,
    "routeCache": {
-    "callsign": "DLH9AX",
-    "stops": [
-     {
-      "iata": "LHR",
-      "icao": "EGLL",
-      "lat": 51.4706,
-      "lon": -0.461941,
-      "name": "London"
-     },
-     {
-      "iata": "MUC",
-      "icao": "EDDM",
-      "lat": 48.353802,
-      "lon": 11.7861,
-      "name": "Munich"
-     }
-    ]
+    "callsign": "DLH03F",
+    "stops": []
    },
-   "routeNote": null,
+   "routeNote": "no route listed for this callsign",
    "since": null,
-   "state": "last_seen"
+   "state": "airborne"
   },
   "D-AING": {
    "airport": null,
@@ -9957,42 +10485,46 @@
    "error": null,
    "eta": null,
    "near": {
-    "iata": "KVA",
-    "km": 115,
-    "name": "Kavala"
+    "iata": "NTE",
+    "km": 38,
+    "name": "Nantes"
    },
    "observed": {
-    "alt_ft": 40000,
-    "callsign": "TUI5MT",
+    "alt_ft": 35000,
+    "callsign": "TUI6BL",
     "ground": false,
-    "gs_kt": 455,
-    "lat": 39.8827,
-    "lon": 24.5138,
+    "gs_kt": 412,
+    "lat": 46.908,
+    "lon": -1.2597,
     "source": "adsb.lol",
-    "time": "2026-12-25T17:57:09Z",
-    "track": 332,
+    "time": "2026-12-26T09:06:54Z",
+    "track": 223,
     "vrate": 0
    },
-   "route": {
-    "destination": {
-     "iata": "DUS",
-     "name": "Düsseldorf"
-    },
-    "origin": {
-     "iata": "RMF",
-     "name": "Marsa Alam"
-    },
-    "source": "Virtual Radar Server standing data"
-   },
+   "route": null,
    "routeCache": {
-    "callsign": "TUI5MT",
+    "callsign": "TUI6BL",
     "stops": [
      {
-      "iata": "RMF",
-      "icao": "HEMA",
-      "lat": 25.5571,
-      "lon": 34.583698,
-      "name": "Marsa Alam"
+      "iata": "DUS",
+      "icao": "EDDL",
+      "lat": 51.289501,
+      "lon": 6.76678,
+      "name": "Düsseldorf"
+     },
+     {
+      "iata": "BVC",
+      "icao": "GVBA",
+      "lat": 16.136499,
+      "lon": -22.888901,
+      "name": "Rabil"
+     },
+     {
+      "iata": "SID",
+      "icao": "GVAC",
+      "lat": 16.7414,
+      "lon": -22.9494,
+      "name": "Espargos"
      },
      {
       "iata": "DUS",
@@ -10003,15 +10535,15 @@
      }
     ]
    },
-   "routeNote": null,
+   "routeNote": "callsign covers several legs",
    "since": null,
-   "state": "last_seen"
+   "state": "airborne"
   },
   "DQ-FJU": {
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": "2026-12-26T03:00:00Z",
+   "eta": null,
    "near": {
     "iata": "AKL",
     "km": 77,
@@ -10061,7 +10593,7 @@
    },
    "routeNote": null,
    "since": null,
-   "state": "airborne"
+   "state": "last_seen"
   },
   "EC-KDG": {
    "airport": {
@@ -10115,76 +10647,79 @@
    "eta": null,
    "near": {
     "iata": "BIO",
-    "km": 83,
+    "km": 113,
     "name": "Bilbao"
    },
    "observed": {
-    "alt_ft": 10050,
-    "callsign": "IBE0445",
+    "alt_ft": 23000,
+    "callsign": "IBE0032",
     "ground": false,
-    "gs_kt": 280,
-    "lat": 43.2023,
-    "lon": -1.8962,
+    "gs_kt": 414,
+    "lat": 42.4348,
+    "lon": -3.6464,
     "source": "adsb.lol",
-    "time": "2026-12-25T11:41:12Z",
-    "track": 18,
-    "vrate": -704
+    "time": "2026-12-26T09:06:54Z",
+    "track": 220,
+    "vrate": 0
    },
    "route": null,
    "routeCache": {
-    "callsign": "IBE0445",
+    "callsign": "IBE0032",
     "stops": []
    },
    "routeNote": "no route listed for this callsign",
    "since": null,
-   "state": "last_seen"
+   "state": "airborne"
   },
   "EC-KLB": {
-   "airport": null,
-   "basis": null,
-   "error": null,
-   "eta": null,
-   "near": null,
-   "observed": null,
-   "route": null,
-   "routeCache": null,
-   "routeNote": null,
-   "since": null,
-   "state": "unknown"
-  },
-  "EC-KRH": {
-   "airport": null,
+   "airport": {
+    "iata": "CPH",
+    "name": "Copenhagen"
+   },
    "basis": "observed",
    "error": null,
    "eta": null,
-   "near": {
-    "iata": "BIO",
-    "km": 61,
-    "name": "Bilbao"
-   },
+   "near": null,
    "observed": {
-    "alt_ft": 36000,
-    "callsign": "VLG77EU",
-    "ground": false,
-    "gs_kt": 423,
-    "lat": 43.0118,
-    "lon": -2.2645,
+    "alt_ft": 0,
+    "callsign": "VLG26HN",
+    "ground": true,
+    "gs_kt": 15,
+    "lat": 55.6254,
+    "lon": 12.6377,
     "source": "adsb.lol",
-    "time": "2026-12-25T17:57:09Z",
-    "track": 19,
-    "vrate": 0
+    "time": "2026-12-26T09:06:27Z",
+    "track": null,
+    "vrate": null
    },
-   "route": {
-    "destination": {
-     "iata": "ORY",
-     "name": "Paris"
-    },
-    "origin": {
-     "iata": "AGP",
-     "name": "Málaga"
-    },
-    "source": "Virtual Radar Server standing data"
+   "route": null,
+   "routeCache": null,
+   "routeNote": null,
+   "since": "2026-12-26T09:06:27Z",
+   "state": "on_ground"
+  },
+  "EC-KRH": {
+   "airport": {
+    "iata": "BCN",
+    "name": "Barcelona"
    },
+   "basis": "observed",
+   "error": null,
+   "eta": null,
+   "near": null,
+   "observed": {
+    "alt_ft": 0,
+    "callsign": "VLG59BL",
+    "ground": true,
+    "gs_kt": 11,
+    "lat": 41.2926,
+    "lon": 2.1032,
+    "source": "adsb.lol",
+    "time": "2026-12-26T09:06:05Z",
+    "track": null,
+    "vrate": null
+   },
+   "route": null,
    "routeCache": {
     "callsign": "VLG77EU",
     "stops": [
@@ -10205,75 +10740,151 @@
     ]
    },
    "routeNote": null,
-   "since": null,
-   "state": "last_seen"
+   "since": "2026-12-26T09:06:05Z",
+   "state": "on_ground"
   },
   "EC-LPQ": {
    "airport": null,
-   "basis": null,
+   "basis": "observed",
    "error": null,
    "eta": null,
-   "near": null,
-   "observed": null,
-   "route": null,
-   "routeCache": null,
+   "near": {
+    "iata": "OVD",
+    "km": 37,
+    "name": "Ranón"
+   },
+   "observed": {
+    "alt_ft": null,
+    "callsign": "AEA45CG",
+    "ground": false,
+    "gs_kt": null,
+    "lat": 43.3097,
+    "lon": -5.7341,
+    "source": "adsb.lol",
+    "time": "2026-12-26T09:05:51Z",
+    "track": null,
+    "vrate": null
+   },
+   "route": {
+    "destination": {
+     "iata": "OVD",
+     "name": "Ranón"
+    },
+    "origin": {
+     "iata": "MAD",
+     "name": "Madrid"
+    },
+    "source": "Virtual Radar Server standing data"
+   },
+   "routeCache": {
+    "callsign": "AEA45CG",
+    "stops": [
+     {
+      "iata": "MAD",
+      "icao": "LEMD",
+      "lat": 40.4936,
+      "lon": -3.56676,
+      "name": "Madrid"
+     },
+     {
+      "iata": "OVD",
+      "icao": "LEAS",
+      "lat": 43.563599,
+      "lon": -6.03462,
+      "name": "Ranón"
+     }
+    ]
+   },
    "routeNote": null,
    "since": null,
-   "state": "unknown"
+   "state": "airborne"
   },
   "EC-LUO": {
-   "airport": {
-    "iata": "AMS",
-    "name": "Amsterdam"
-   },
+   "airport": null,
    "basis": "observed",
    "error": null,
    "eta": null,
-   "near": null,
+   "near": {
+    "iata": "AGP",
+    "km": 25,
+    "name": "Málaga"
+   },
    "observed": {
-    "alt_ft": 0,
-    "callsign": "VLG69AN",
-    "ground": true,
-    "gs_kt": 26,
-    "lat": 52.3346,
-    "lon": 4.7122,
+    "alt_ft": 3975,
+    "callsign": "VLG1689",
+    "ground": false,
+    "gs_kt": 231,
+    "lat": 36.4952,
+    "lon": -4.3429,
     "source": "adsb.lol",
-    "time": "2026-12-25T17:57:08Z",
-    "track": null,
-    "vrate": null
+    "time": "2026-12-26T09:06:54Z",
+    "track": 43,
+    "vrate": -768
    },
    "route": null,
-   "routeCache": null,
-   "routeNote": null,
-   "since": "2026-12-25T17:57:08Z",
-   "state": "on_ground"
+   "routeCache": {
+    "callsign": "VLG1689",
+    "stops": []
+   },
+   "routeNote": "no route listed for this callsign",
+   "since": null,
+   "state": "airborne"
   },
   "EC-LVS": {
-   "airport": {
-    "iata": "BCN",
-    "name": "Barcelona"
-   },
+   "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": null,
-   "near": null,
-   "observed": {
-    "alt_ft": 0,
-    "callsign": "VLG73ND",
-    "ground": true,
-    "gs_kt": 14,
-    "lat": 41.2917,
-    "lon": 2.0963,
-    "source": "adsb.lol",
-    "time": "2026-12-25T11:40:58Z",
-    "track": null,
-    "vrate": null
+   "eta": "2026-12-26T09:45:00Z",
+   "near": {
+    "iata": "ZRH",
+    "km": 89,
+    "name": "Zurich"
    },
-   "route": null,
-   "routeCache": null,
+   "observed": {
+    "alt_ft": 38000,
+    "callsign": "VLG33PG",
+    "ground": false,
+    "gs_kt": 423,
+    "lat": 46.7548,
+    "lon": 7.9925,
+    "source": "adsb.lol",
+    "time": "2026-12-26T09:06:54Z",
+    "track": 29,
+    "vrate": 0
+   },
+   "route": {
+    "destination": {
+     "iata": "NUE",
+     "name": "Nuremberg"
+    },
+    "origin": {
+     "iata": "BCN",
+     "name": "Barcelona"
+    },
+    "source": "Virtual Radar Server standing data"
+   },
+   "routeCache": {
+    "callsign": "VLG33PG",
+    "stops": [
+     {
+      "iata": "BCN",
+      "icao": "LEBL",
+      "lat": 41.2971,
+      "lon": 2.07846,
+      "name": "Barcelona"
+     },
+     {
+      "iata": "NUE",
+      "icao": "EDDN",
+      "lat": 49.498699,
+      "lon": 11.0669,
+      "name": "Nürnberg"
+     }
+    ]
+   },
    "routeNote": null,
-   "since": "2026-12-25T11:40:58Z",
-   "state": "on_ground"
+   "since": null,
+   "state": "airborne"
   },
   "EC-MBS": {
    "airport": {
@@ -10304,38 +10915,81 @@
   },
   "EC-MJB": {
    "airport": null,
-   "basis": null,
+   "basis": "observed",
    "error": null,
-   "eta": null,
-   "near": null,
-   "observed": null,
-   "route": null,
-   "routeCache": null,
+   "eta": "2026-12-26T09:20:00Z",
+   "near": {
+    "iata": "AGP",
+    "km": 33,
+    "name": "Málaga"
+   },
+   "observed": {
+    "alt_ft": 14100,
+    "callsign": "VLG55YQ",
+    "ground": false,
+    "gs_kt": 281,
+    "lat": 36.8737,
+    "lon": -4.7829,
+    "source": "adsb.lol",
+    "time": "2026-12-26T09:06:54Z",
+    "track": 152,
+    "vrate": -1728
+   },
+   "route": {
+    "destination": {
+     "iata": "AGP",
+     "name": "Málaga"
+    },
+    "origin": {
+     "iata": "BIO",
+     "name": "Bilbao"
+    },
+    "source": "Virtual Radar Server standing data"
+   },
+   "routeCache": {
+    "callsign": "VLG55YQ",
+    "stops": [
+     {
+      "iata": "BIO",
+      "icao": "LEBB",
+      "lat": 43.301102,
+      "lon": -2.91061,
+      "name": "Bilbao"
+     },
+     {
+      "iata": "AGP",
+      "icao": "LEMG",
+      "lat": 36.6749,
+      "lon": -4.49911,
+      "name": "Málaga"
+     }
+    ]
+   },
    "routeNote": null,
    "since": null,
-   "state": "unknown"
+   "state": "airborne"
   },
   "EC-MNZ": {
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": null,
+   "eta": "2026-12-26T09:45:00Z",
    "near": {
-    "iata": "VLC",
-    "km": 30,
-    "name": "Valencia"
+    "iata": "REU",
+    "km": 46,
+    "name": "Reus"
    },
    "observed": {
-    "alt_ft": 31450,
-    "callsign": "VLG7865",
+    "alt_ft": 23375,
+    "callsign": "VLG9EK",
     "ground": false,
-    "gs_kt": 470,
-    "lat": 39.7559,
-    "lon": -0.3996,
+    "gs_kt": 377,
+    "lat": 40.7811,
+    "lon": 1.4262,
     "source": "adsb.lol",
-    "time": "2026-12-25T22:44:41Z",
-    "track": 194,
-    "vrate": -3392
+    "time": "2026-12-26T09:06:54Z",
+    "track": 229,
+    "vrate": 896
    },
    "route": {
     "destination": {
@@ -10343,20 +10997,20 @@
      "name": "Alicante"
     },
     "origin": {
-     "iata": "BRU",
-     "name": "Zaventem"
+     "iata": "BCN",
+     "name": "Barcelona"
     },
     "source": "Virtual Radar Server standing data"
    },
    "routeCache": {
-    "callsign": "VLG7865",
+    "callsign": "VLG9EK",
     "stops": [
      {
-      "iata": "BRU",
-      "icao": "EBBR",
-      "lat": 50.901402,
-      "lon": 4.48444,
-      "name": "Brussels"
+      "iata": "BCN",
+      "icao": "LEBL",
+      "lat": 41.2971,
+      "lon": 2.07846,
+      "name": "Barcelona"
      },
      {
       "iata": "ALC",
@@ -10369,7 +11023,7 @@
    },
    "routeNote": null,
    "since": null,
-   "state": "last_seen"
+   "state": "airborne"
   },
   "EC-MVD": {
    "airport": null,
@@ -10456,7 +11110,7 @@
    },
    "routeNote": "no route listed for this callsign",
    "since": null,
-   "state": "airborne"
+   "state": "last_seen"
   },
   "EC-NFZ": {
    "airport": null,
@@ -10593,57 +11247,57 @@
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": null,
+   "eta": "2026-12-26T09:35:00Z",
    "near": {
-    "iata": "PFO",
-    "km": 174,
-    "name": "Paphos"
+    "iata": "NAP",
+    "km": 104,
+    "name": "Napoli"
    },
    "observed": {
-    "alt_ft": 32300,
-    "callsign": "ITY812",
+    "alt_ft": 38000,
+    "callsign": "ITY815",
     "ground": false,
-    "gs_kt": 476,
-    "lat": 33.2007,
-    "lon": 32.9484,
+    "gs_kt": 460,
+    "lat": 40.9413,
+    "lon": 15.5285,
     "source": "adsb.lol",
-    "time": "2026-12-25T17:57:09Z",
-    "track": 123,
-    "vrate": -1280
+    "time": "2026-12-26T09:06:54Z",
+    "track": 287,
+    "vrate": 0
    },
    "route": {
     "destination": {
-     "iata": "TLV",
-     "name": "Tel Aviv"
-    },
-    "origin": {
      "iata": "FCO",
      "name": "Rome"
+    },
+    "origin": {
+     "iata": "TLV",
+     "name": "Tel Aviv"
     },
     "source": "Virtual Radar Server standing data"
    },
    "routeCache": {
-    "callsign": "ITY812",
+    "callsign": "ITY815",
     "stops": [
-     {
-      "iata": "FCO",
-      "icao": "LIRF",
-      "lat": 41.804501,
-      "lon": 12.2508,
-      "name": "Rome"
-     },
      {
       "iata": "TLV",
       "icao": "LLBG",
       "lat": 32.011398,
       "lon": 34.8867,
       "name": "Tel Aviv"
+     },
+     {
+      "iata": "FCO",
+      "icao": "LIRF",
+      "lat": 41.804501,
+      "lon": 12.2508,
+      "name": "Rome"
      }
     ]
    },
    "routeNote": null,
    "since": null,
-   "state": "last_seen"
+   "state": "airborne"
   },
   "ER-00014": {
    "airport": null,
@@ -10738,33 +11392,90 @@
    },
    "routeNote": null,
    "since": null,
-   "state": "airborne"
+   "state": "last_seen"
   },
   "G-EUPJ": {
-   "airport": null,
-   "basis": null,
+   "airport": {
+    "iata": "LHR",
+    "name": "London Heathrow"
+   },
+   "basis": "observed",
    "error": null,
    "eta": null,
    "near": null,
-   "observed": null,
+   "observed": {
+    "alt_ft": 0,
+    "callsign": "BAW388",
+    "ground": true,
+    "gs_kt": 9,
+    "lat": 51.477,
+    "lon": -0.4338,
+    "source": "adsb.lol",
+    "time": "2026-12-26T09:06:54Z",
+    "track": null,
+    "vrate": null
+   },
    "route": null,
    "routeCache": null,
    "routeNote": null,
-   "since": null,
-   "state": "unknown"
+   "since": "2026-12-26T09:06:54Z",
+   "state": "on_ground"
   },
   "G-EUYP": {
    "airport": null,
-   "basis": null,
+   "basis": "observed",
    "error": null,
-   "eta": null,
-   "near": null,
-   "observed": null,
-   "route": null,
-   "routeCache": null,
+   "eta": "2026-12-26T11:05:00Z",
+   "near": {
+    "iata": "STN",
+    "km": 8,
+    "name": "London"
+   },
+   "observed": {
+    "alt_ft": 15250,
+    "callsign": "BAW844",
+    "ground": false,
+    "gs_kt": 417,
+    "lat": 51.8197,
+    "lon": 0.1836,
+    "source": "adsb.lol",
+    "time": "2026-12-26T09:06:54Z",
+    "track": 76,
+    "vrate": 2240
+   },
+   "route": {
+    "destination": {
+     "iata": "WAW",
+     "name": "Warsaw"
+    },
+    "origin": {
+     "iata": "LHR",
+     "name": "London Heathrow"
+    },
+    "source": "Virtual Radar Server standing data"
+   },
+   "routeCache": {
+    "callsign": "BAW844",
+    "stops": [
+     {
+      "iata": "LHR",
+      "icao": "EGLL",
+      "lat": 51.4706,
+      "lon": -0.461941,
+      "name": "London"
+     },
+     {
+      "iata": "WAW",
+      "icao": "EPWA",
+      "lat": 52.165699,
+      "lon": 20.9671,
+      "name": "Warsaw"
+     }
+    ]
+   },
    "routeNote": null,
    "since": null,
-   "state": "unknown"
+   "state": "airborne"
   },
   "G-EUYR": {
    "airport": null,
@@ -10908,23 +11619,23 @@
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": "2026-12-26T09:15:00Z",
+   "eta": "2026-12-26T09:25:00Z",
    "near": {
-    "iata": "CHS",
-    "km": 278,
-    "name": "Charleston"
+    "iata": "LGW",
+    "km": 100,
+    "name": "London"
    },
    "observed": {
-    "alt_ft": 35000,
+    "alt_ft": 16900,
     "callsign": "BAW2202",
     "ground": false,
-    "gs_kt": 556,
-    "lat": 30.9237,
-    "lon": -78.2258,
+    "gs_kt": 452,
+    "lat": 50.6652,
+    "lon": -1.3916,
     "source": "adsb.lol",
-    "time": "2026-12-26T02:40:08Z",
-    "track": 10,
-    "vrate": 0
+    "time": "2026-12-26T09:06:54Z",
+    "track": 88,
+    "vrate": -1600
    },
    "route": {
     "destination": {
@@ -10961,23 +11672,37 @@
    "state": "airborne"
   },
   "G-YMMR": {
-   "airport": null,
-   "basis": null,
+   "airport": {
+    "iata": "LGW",
+    "name": "London"
+   },
+   "basis": "observed",
    "error": null,
    "eta": null,
    "near": null,
-   "observed": null,
+   "observed": {
+    "alt_ft": 0,
+    "callsign": "BAW9151",
+    "ground": true,
+    "gs_kt": 10,
+    "lat": 51.1521,
+    "lon": -0.1728,
+    "source": "adsb.lol",
+    "time": "2026-12-26T09:06:54Z",
+    "track": null,
+    "vrate": null
+   },
    "route": null,
    "routeCache": null,
    "routeNote": null,
-   "since": null,
-   "state": "unknown"
+   "since": "2026-12-26T09:06:54Z",
+   "state": "on_ground"
   },
   "G-YMMT": {
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": "2026-12-26T08:20:00Z",
+   "eta": null,
    "near": {
     "iata": "ALB",
     "km": 84,
@@ -11027,7 +11752,7 @@
    },
    "routeNote": null,
    "since": null,
-   "state": "airborne"
+   "state": "last_seen"
   },
   "G-YMMU": {
    "airport": null,
@@ -11142,70 +11867,110 @@
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": null,
+   "eta": "2026-12-26T10:25:00Z",
    "near": {
-    "iata": "CFE",
-    "km": 87,
-    "name": "Clermont-Ferrand"
+    "iata": "ZAZ",
+    "km": 110,
+    "name": "Zaragoza"
    },
    "observed": {
-    "alt_ft": 37000,
-    "callsign": "EDW220M",
+    "alt_ft": 38000,
+    "callsign": "EDW25H",
     "ground": false,
-    "gs_kt": 441,
-    "lat": 45.0224,
-    "lon": 2.9526,
+    "gs_kt": 444,
+    "lat": 42.5929,
+    "lon": -1.5206,
     "source": "adsb.lol",
-    "time": "2026-12-25T17:57:09Z",
-    "track": 242,
-    "vrate": 64
+    "time": "2026-12-26T09:06:54Z",
+    "track": 78,
+    "vrate": 0
    },
    "route": {
     "destination": {
-     "iata": "SVQ",
-     "name": "Seville"
-    },
-    "origin": {
      "iata": "ZRH",
      "name": "Zurich"
+    },
+    "origin": {
+     "iata": "SVQ",
+     "name": "Seville"
     },
     "source": "Virtual Radar Server standing data"
    },
    "routeCache": {
-    "callsign": "EDW220M",
+    "callsign": "EDW25H",
     "stops": [
-     {
-      "iata": "ZRH",
-      "icao": "LSZH",
-      "lat": 47.464699,
-      "lon": 8.54917,
-      "name": "Zürich"
-     },
      {
       "iata": "SVQ",
       "icao": "LEZL",
       "lat": 37.417999,
       "lon": -5.89311,
       "name": "Sevilla"
+     },
+     {
+      "iata": "ZRH",
+      "icao": "LSZH",
+      "lat": 47.464699,
+      "lon": 8.54917,
+      "name": "Zürich"
      }
     ]
    },
    "routeNote": null,
    "since": null,
-   "state": "last_seen"
+   "state": "airborne"
   },
   "HC-CJW": {
    "airport": null,
-   "basis": null,
+   "basis": "observed",
    "error": null,
    "eta": null,
-   "near": null,
-   "observed": null,
+   "near": {
+    "iata": "UIO",
+    "km": 25,
+    "name": "Quito"
+   },
+   "observed": {
+    "alt_ft": 34700,
+    "callsign": "GLG8380",
+    "ground": false,
+    "gs_kt": 473,
+    "lat": 0.0933,
+    "lon": -78.4135,
+    "source": "adsb.lol",
+    "time": "2026-12-26T09:06:47Z",
+    "track": 37,
+    "vrate": 832
+   },
    "route": null,
-   "routeCache": null,
-   "routeNote": null,
+   "routeCache": {
+    "callsign": "GLG8380",
+    "stops": [
+     {
+      "iata": "GYE",
+      "icao": "SEGU",
+      "lat": -2.15742,
+      "lon": -79.883598,
+      "name": "Guayaquil"
+     },
+     {
+      "iata": "BOG",
+      "icao": "SKBO",
+      "lat": 4.70159,
+      "lon": -74.1469,
+      "name": "Bogota"
+     },
+     {
+      "iata": "PTY",
+      "icao": "MPTO",
+      "lat": 9.07136,
+      "lon": -79.383499,
+      "name": "Tocumen"
+     }
+    ]
+   },
+   "routeNote": "callsign covers several legs",
    "since": null,
-   "state": "unknown"
+   "state": "airborne"
   },
   "HC-CPR": {
    "airport": null,
@@ -11302,7 +12067,7 @@
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": "2026-12-26T03:10:00Z",
+   "eta": null,
    "near": {
     "iata": "IWJ",
     "km": 100,
@@ -11352,7 +12117,7 @@
    },
    "routeNote": null,
    "since": null,
-   "state": "airborne"
+   "state": "last_seen"
   },
   "HP-1728CMP": {
    "airport": null,
@@ -11470,7 +12235,7 @@
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": "2026-12-26T03:35:00Z",
+   "eta": null,
    "near": null,
    "observed": {
     "alt_ft": 37000,
@@ -11516,7 +12281,7 @@
    },
    "routeNote": null,
    "since": null,
-   "state": "airborne"
+   "state": "last_seen"
   },
   "HP-1841CMP": {
    "airport": null,
@@ -11660,7 +12425,7 @@
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": "2026-12-26T02:55:00Z",
+   "eta": null,
    "near": {
     "iata": "MIA",
     "km": 32,
@@ -11710,7 +12475,7 @@
    },
    "routeNote": null,
    "since": null,
-   "state": "airborne"
+   "state": "last_seen"
   },
   "HP-9926CMP": {
    "airport": null,
@@ -11718,21 +12483,21 @@
    "error": null,
    "eta": null,
    "near": {
-    "iata": "ASU",
-    "km": 15,
-    "name": "Asunción"
+    "iata": "BZE",
+    "km": 178,
+    "name": "Belize City"
    },
    "observed": {
-    "alt_ft": 3975,
-    "callsign": "CMP206",
+    "alt_ft": null,
+    "callsign": "CMP362",
     "ground": false,
-    "gs_kt": 240,
-    "lat": -25.1129,
-    "lon": -57.5746,
+    "gs_kt": null,
+    "lat": 16.8471,
+    "lon": -89.8128,
     "source": "adsb.fi",
-    "time": "2026-12-25T04:58:47Z",
-    "track": 331,
-    "vrate": 1920
+    "time": "2026-12-26T09:05:39Z",
+    "track": null,
+    "vrate": null
    },
    "route": {
     "destination": {
@@ -11740,20 +12505,20 @@
      "name": "Tocumen"
     },
     "origin": {
-     "iata": "ASU",
-     "name": "Asunción"
+     "iata": "LAX",
+     "name": "Los Angeles"
     },
     "source": "Virtual Radar Server standing data"
    },
    "routeCache": {
-    "callsign": "CMP206",
+    "callsign": "CMP362",
     "stops": [
      {
-      "iata": "ASU",
-      "icao": "SGAS",
-      "lat": -25.24,
-      "lon": -57.52,
-      "name": "Asunción"
+      "iata": "LAX",
+      "icao": "KLAX",
+      "lat": 33.942501,
+      "lon": -118.407997,
+      "name": "Los Angeles"
      },
      {
       "iata": "PTY",
@@ -11766,13 +12531,13 @@
    },
    "routeNote": null,
    "since": null,
-   "state": "last_seen"
+   "state": "airborne"
   },
   "HP-9927CMP": {
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": "2026-12-26T03:15:00Z",
+   "eta": null,
    "near": {
     "iata": "VCP",
     "km": 241,
@@ -11822,7 +12587,7 @@
    },
    "routeNote": null,
    "since": null,
-   "state": "airborne"
+   "state": "last_seen"
   },
   "HS-ABR": {
    "airport": null,
@@ -11868,7 +12633,7 @@
    },
    "routeNote": "no callsign",
    "since": null,
-   "state": "airborne"
+   "state": "last_seen"
   },
   "HS-ABV": {
    "airport": {
@@ -12013,51 +12778,51 @@
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": "2026-12-26T03:45:00Z",
+   "eta": "2026-12-26T10:05:00Z",
    "near": {
-    "iata": "DMK",
-    "km": 47,
-    "name": "Bangkok Don Mueang"
+    "iata": "CNX",
+    "km": 30,
+    "name": "Chiang Mai"
    },
    "observed": {
-    "alt_ft": 12000,
-    "callsign": "NOK524",
+    "alt_ft": 13300,
+    "callsign": "NOK135",
     "ground": false,
-    "gs_kt": 397,
-    "lat": 13.7532,
-    "lon": 100.2045,
+    "gs_kt": 363,
+    "lat": 18.5695,
+    "lon": 99.1545,
     "source": "adsb.lol",
-    "time": "2026-12-26T02:40:08Z",
-    "track": 245,
-    "vrate": 1920
+    "time": "2026-12-26T09:06:54Z",
+    "track": 155,
+    "vrate": 2624
    },
    "route": {
     "destination": {
-     "iata": "HKT",
-     "name": "Phuket"
-    },
-    "origin": {
      "iata": "DMK",
      "name": "Bangkok Don Mueang"
+    },
+    "origin": {
+     "iata": "CNX",
+     "name": "Chiang Mai"
     },
     "source": "Virtual Radar Server standing data"
    },
    "routeCache": {
-    "callsign": "NOK524",
+    "callsign": "NOK135",
     "stops": [
+     {
+      "iata": "CNX",
+      "icao": "VTCC",
+      "lat": 18.7668,
+      "lon": 98.962601,
+      "name": "Chiang Mai"
+     },
      {
       "iata": "DMK",
       "icao": "VTBD",
       "lat": 13.9126,
       "lon": 100.607002,
       "name": "Bangkok"
-     },
-     {
-      "iata": "HKT",
-      "icao": "VTSP",
-      "lat": 8.1132,
-      "lon": 98.316902,
-      "name": "Phuket"
      }
     ]
    },
@@ -12069,23 +12834,23 @@
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": "2026-12-26T09:20:00Z",
+   "eta": "2026-12-26T09:35:00Z",
    "near": {
-    "iata": "KIJ",
-    "km": 19,
-    "name": "Niigata"
+    "iata": "SAI",
+    "km": 216,
+    "name": "Siem Reap"
    },
    "observed": {
     "alt_ft": 38000,
     "callsign": "THA671",
     "ground": false,
-    "gs_kt": 385,
-    "lat": 37.9685,
-    "lon": 138.8978,
+    "gs_kt": 438,
+    "lat": 14.891,
+    "lon": 102.975,
     "source": "adsb.lol",
-    "time": "2026-12-26T02:40:08Z",
-    "track": 198,
-    "vrate": 0
+    "time": "2026-12-26T09:06:53Z",
+    "track": 251,
+    "vrate": 32
    },
    "route": {
     "destination": {
@@ -12181,7 +12946,7 @@
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": "2026-12-26T06:15:00Z",
+   "eta": null,
    "near": {
     "iata": "TSA",
     "km": 196,
@@ -12231,20 +12996,63 @@
    },
    "routeNote": null,
    "since": null,
-   "state": "airborne"
+   "state": "last_seen"
   },
   "HZ-AK28": {
    "airport": null,
-   "basis": null,
+   "basis": "observed",
    "error": null,
-   "eta": null,
-   "near": null,
-   "observed": null,
-   "route": null,
-   "routeCache": null,
+   "eta": "2026-12-26T11:30:00Z",
+   "near": {
+    "iata": "MLA",
+    "km": 161,
+    "name": "Valletta"
+   },
+   "observed": {
+    "alt_ft": 32000,
+    "callsign": "SVA373",
+    "ground": false,
+    "gs_kt": 454,
+    "lat": 35.9452,
+    "lon": 12.7117,
+    "source": "adsb.lol",
+    "time": "2026-12-26T09:06:54Z",
+    "track": 276,
+    "vrate": 0
+   },
+   "route": {
+    "destination": {
+     "iata": "CMN",
+     "name": "Casablanca"
+    },
+    "origin": {
+     "iata": "JED",
+     "name": "Jeddah"
+    },
+    "source": "Virtual Radar Server standing data"
+   },
+   "routeCache": {
+    "callsign": "SVA373",
+    "stops": [
+     {
+      "iata": "JED",
+      "icao": "OEJN",
+      "lat": 21.6796,
+      "lon": 39.156502,
+      "name": "Jeddah"
+     },
+     {
+      "iata": "CMN",
+      "icao": "GMMN",
+      "lat": 33.3675,
+      "lon": -7.58997,
+      "name": "Casablanca"
+     }
+    ]
+   },
    "routeNote": null,
    "since": null,
-   "state": "unknown"
+   "state": "airborne"
   },
   "HZ-AR29": {
    "airport": null,
@@ -12413,16 +13221,59 @@
   },
   "HZ-ASF": {
    "airport": null,
-   "basis": null,
+   "basis": "observed",
    "error": null,
-   "eta": null,
-   "near": null,
-   "observed": null,
-   "route": null,
-   "routeCache": null,
+   "eta": "2026-12-26T12:30:00Z",
+   "near": {
+    "iata": "HBE",
+    "km": 70,
+    "name": "Alexandria"
+   },
+   "observed": {
+    "alt_ft": 35800,
+    "callsign": "SVA175",
+    "ground": false,
+    "gs_kt": 412,
+    "lat": 31.4755,
+    "lon": 30.0729,
+    "source": "adsb.lol",
+    "time": "2026-12-26T09:06:49Z",
+    "track": 340,
+    "vrate": 256
+   },
+   "route": {
+    "destination": {
+     "iata": "MUC",
+     "name": "Munich"
+    },
+    "origin": {
+     "iata": "JED",
+     "name": "Jeddah"
+    },
+    "source": "Virtual Radar Server standing data"
+   },
+   "routeCache": {
+    "callsign": "SVA175",
+    "stops": [
+     {
+      "iata": "JED",
+      "icao": "OEJN",
+      "lat": 21.6796,
+      "lon": 39.156502,
+      "name": "Jeddah"
+     },
+     {
+      "iata": "MUC",
+      "icao": "EDDM",
+      "lat": 48.353802,
+      "lon": 11.7861,
+      "name": "Munich"
+     }
+    ]
+   },
    "routeNote": null,
    "since": null,
-   "state": "unknown"
+   "state": "airborne"
   },
   "HZ-NS35": {
    "airport": null,
@@ -12443,55 +13294,30 @@
    "error": null,
    "eta": null,
    "near": {
-    "iata": "OKA",
-    "km": 35,
-    "name": "Naha"
+    "iata": "KIX",
+    "km": 21,
+    "name": "Kansai"
    },
    "observed": {
-    "alt_ft": 39000,
-    "callsign": "JTA86",
+    "alt_ft": 11425,
+    "callsign": "JTA268",
     "ground": false,
-    "gs_kt": 494,
-    "lat": 26.3646,
-    "lon": 127.939,
+    "gs_kt": 285,
+    "lat": 34.2384,
+    "lon": 135.2593,
     "source": "adsb.lol",
-    "time": "2026-12-25T11:41:11Z",
-    "track": 33,
-    "vrate": 0
+    "time": "2026-12-26T09:06:54Z",
+    "track": 35,
+    "vrate": -1024
    },
-   "route": {
-    "destination": {
-     "iata": "KIX",
-     "name": "Kansai"
-    },
-    "origin": {
-     "iata": "ISG",
-     "name": "Ishigaki"
-    },
-    "source": "Virtual Radar Server standing data"
-   },
+   "route": null,
    "routeCache": {
-    "callsign": "JTA86",
-    "stops": [
-     {
-      "iata": "ISG",
-      "icao": "ROIG",
-      "lat": 24.3445,
-      "lon": 124.186996,
-      "name": "Ishigaki"
-     },
-     {
-      "iata": "KIX",
-      "icao": "RJBB",
-      "lat": 34.427299,
-      "lon": 135.244003,
-      "name": "Osaka"
-     }
-    ]
+    "callsign": "JTA268",
+    "stops": []
    },
-   "routeNote": null,
+   "routeNote": "no route listed for this callsign",
    "since": null,
-   "state": "last_seen"
+   "state": "airborne"
   },
   "JA10RJ": {
    "airport": null,
@@ -12611,23 +13437,23 @@
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": null,
+   "eta": "2026-12-26T09:25:00Z",
    "near": {
-    "iata": "NGS",
-    "km": 16,
-    "name": "Nagasaki"
+    "iata": "HND",
+    "km": 41,
+    "name": "Haneda"
    },
    "observed": {
-    "alt_ft": 12725,
-    "callsign": "JAL606",
+    "alt_ft": 5050,
+    "callsign": "JAL262",
     "ground": false,
-    "gs_kt": 368,
-    "lat": 33.0468,
-    "lon": 129.9902,
+    "gs_kt": 223,
+    "lat": 35.2331,
+    "lon": 140.0113,
     "source": "adsb.lol",
-    "time": "2026-12-25T22:44:41Z",
-    "track": 105,
-    "vrate": 1952
+    "time": "2026-12-26T09:06:54Z",
+    "track": 317,
+    "vrate": 0
    },
    "route": {
     "destination": {
@@ -12635,20 +13461,20 @@
      "name": "Haneda"
     },
     "origin": {
-     "iata": "NGS",
-     "name": "Nagasaki"
+     "iata": "HIJ",
+     "name": "Hiroshima"
     },
     "source": "Virtual Radar Server standing data"
    },
    "routeCache": {
-    "callsign": "JAL606",
+    "callsign": "JAL262",
     "stops": [
      {
-      "iata": "NGS",
-      "icao": "RJFU",
-      "lat": 32.916901,
-      "lon": 129.914001,
-      "name": "Nagasaki"
+      "iata": "HIJ",
+      "icao": "RJOA",
+      "lat": 34.4361,
+      "lon": 132.919006,
+      "name": "Hiroshima"
      },
      {
       "iata": "HND",
@@ -12661,7 +13487,7 @@
    },
    "routeNote": null,
    "since": null,
-   "state": "last_seen"
+   "state": "airborne"
   },
   "JA381A": {
    "airport": null,
@@ -12904,7 +13730,7 @@
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": "2026-12-26T03:30:00Z",
+   "eta": null,
    "near": {
     "iata": "ITM",
     "km": 24,
@@ -12954,26 +13780,40 @@
    },
    "routeNote": null,
    "since": null,
-   "state": "airborne"
+   "state": "last_seen"
   },
   "JA614A": {
-   "airport": null,
-   "basis": null,
+   "airport": {
+    "iata": "HND",
+    "name": "Haneda"
+   },
+   "basis": "observed",
    "error": null,
    "eta": null,
    "near": null,
-   "observed": null,
+   "observed": {
+    "alt_ft": 0,
+    "callsign": "ANA680",
+    "ground": true,
+    "gs_kt": 3,
+    "lat": 35.5615,
+    "lon": 139.7858,
+    "source": "adsb.lol",
+    "time": "2026-12-26T09:06:49Z",
+    "track": null,
+    "vrate": null
+   },
    "route": null,
    "routeCache": null,
    "routeNote": null,
-   "since": null,
-   "state": "unknown"
+   "since": "2026-12-26T09:06:49Z",
+   "state": "on_ground"
   },
   "JA73NG": {
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": "2026-12-26T02:55:00Z",
+   "eta": null,
    "near": {
     "iata": "CTS",
     "km": 49,
@@ -13023,162 +13863,50 @@
    },
    "routeNote": null,
    "since": null,
-   "state": "airborne"
+   "state": "last_seen"
   },
   "JA784A": {
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": null,
+   "eta": "2026-12-26T18:50:00Z",
    "near": {
     "iata": "SFO",
-    "km": 59,
+    "km": 93,
     "name": "San Francisco"
    },
    "observed": {
-    "alt_ft": 16825,
-    "callsign": "ANA108",
+    "alt_ft": 26600,
+    "callsign": "ANA107",
     "ground": false,
-    "gs_kt": 324,
-    "lat": 38.0714,
-    "lon": -122.7224,
+    "gs_kt": 462,
+    "lat": 38.1522,
+    "lon": -123.1878,
     "source": "adsb.lol",
-    "time": "2026-12-25T22:44:41Z",
-    "track": 168,
-    "vrate": -1536
+    "time": "2026-12-26T09:06:54Z",
+    "track": 333,
+    "vrate": 1728
    },
    "route": {
     "destination": {
-     "iata": "SFO",
-     "name": "San Francisco"
-    },
-    "origin": {
      "iata": "HND",
      "name": "Haneda"
+    },
+    "origin": {
+     "iata": "SFO",
+     "name": "San Francisco"
     },
     "source": "Virtual Radar Server standing data"
    },
    "routeCache": {
-    "callsign": "ANA108",
+    "callsign": "ANA107",
     "stops": [
-     {
-      "iata": "HND",
-      "icao": "RJTT",
-      "lat": 35.552299,
-      "lon": 139.779999,
-      "name": "Tokyo"
-     },
      {
       "iata": "SFO",
       "icao": "KSFO",
       "lat": 37.618999,
       "lon": -122.375,
       "name": "San Francisco"
-     }
-    ]
-   },
-   "routeNote": null,
-   "since": null,
-   "state": "last_seen"
-  },
-  "JA807X": {
-   "airport": null,
-   "basis": "observed",
-   "error": null,
-   "eta": null,
-   "near": {
-    "iata": "KCZ",
-    "km": 82,
-    "name": "Nankoku"
-   },
-   "observed": {
-    "alt_ft": 32000,
-    "callsign": "SNJ109",
-    "ground": false,
-    "gs_kt": 331,
-    "lat": 32.812,
-    "lon": 133.5703,
-    "source": "adsb.lol",
-    "time": "2026-12-25T11:40:59Z",
-    "track": 242,
-    "vrate": 32
-   },
-   "route": {
-    "destination": {
-     "iata": "KMI",
-     "name": "Miyazaki"
-    },
-    "origin": {
-     "iata": "NGO",
-     "name": "Chubu"
-    },
-    "source": "Virtual Radar Server standing data"
-   },
-   "routeCache": {
-    "callsign": "SNJ109",
-    "stops": [
-     {
-      "iata": "NGO",
-      "icao": "RJGG",
-      "lat": 34.858398,
-      "lon": 136.804993,
-      "name": "Tokoname"
-     },
-     {
-      "iata": "KMI",
-      "icao": "RJFM",
-      "lat": 31.877199,
-      "lon": 131.449005,
-      "name": "Miyazaki"
-     }
-    ]
-   },
-   "routeNote": null,
-   "since": null,
-   "state": "last_seen"
-  },
-  "JA819A": {
-   "airport": null,
-   "basis": "observed",
-   "error": null,
-   "eta": null,
-   "near": {
-    "iata": "FSZ",
-    "km": 29,
-    "name": "Makinohara"
-   },
-   "observed": {
-    "alt_ft": 30050,
-    "callsign": "ANA532",
-    "ground": false,
-    "gs_kt": 579,
-    "lat": 34.5368,
-    "lon": 138.1542,
-    "source": "adsb.lol",
-    "time": "2026-12-25T22:44:42Z",
-    "track": 75,
-    "vrate": -2944
-   },
-   "route": {
-    "destination": {
-     "iata": "HND",
-     "name": "Haneda"
-    },
-    "origin": {
-     "iata": "TAK",
-     "name": "Takamatsu"
-    },
-    "source": "Virtual Radar Server standing data"
-   },
-   "routeCache": {
-    "callsign": "ANA532",
-    "stops": [
-     {
-      "iata": "TAK",
-      "icao": "RJOT",
-      "lat": 34.214199,
-      "lon": 134.016006,
-      "name": "Takamatsu"
      },
      {
       "iata": "HND",
@@ -13191,7 +13919,119 @@
    },
    "routeNote": null,
    "since": null,
-   "state": "last_seen"
+   "state": "airborne"
+  },
+  "JA807X": {
+   "airport": null,
+   "basis": "observed",
+   "error": null,
+   "eta": "2026-12-26T09:25:00Z",
+   "near": {
+    "iata": "OIM",
+    "km": 65,
+    "name": "Izu Oshima"
+   },
+   "observed": {
+    "alt_ft": 12725,
+    "callsign": "SNJ96",
+    "ground": false,
+    "gs_kt": 334,
+    "lat": 34.8495,
+    "lon": 140.0637,
+    "source": "adsb.lol",
+    "time": "2026-12-26T09:06:54Z",
+    "track": 82,
+    "vrate": -480
+   },
+   "route": {
+    "destination": {
+     "iata": "HND",
+     "name": "Haneda"
+    },
+    "origin": {
+     "iata": "OIT",
+     "name": "Oita"
+    },
+    "source": "Virtual Radar Server standing data"
+   },
+   "routeCache": {
+    "callsign": "SNJ96",
+    "stops": [
+     {
+      "iata": "OIT",
+      "icao": "RJFO",
+      "lat": 33.479401,
+      "lon": 131.737,
+      "name": "Oita"
+     },
+     {
+      "iata": "HND",
+      "icao": "RJTT",
+      "lat": 35.552299,
+      "lon": 139.779999,
+      "name": "Tokyo"
+     }
+    ]
+   },
+   "routeNote": null,
+   "since": null,
+   "state": "airborne"
+  },
+  "JA819A": {
+   "airport": null,
+   "basis": "observed",
+   "error": null,
+   "eta": "2026-12-26T09:30:00Z",
+   "near": {
+    "iata": "NGO",
+    "km": 135,
+    "name": "Chubu"
+   },
+   "observed": {
+    "alt_ft": 36975,
+    "callsign": "ANA628",
+    "ground": false,
+    "gs_kt": 668,
+    "lat": 33.7044,
+    "lon": 137.2665,
+    "source": "adsb.lol",
+    "time": "2026-12-26T09:06:54Z",
+    "track": 70,
+    "vrate": 160
+   },
+   "route": {
+    "destination": {
+     "iata": "HND",
+     "name": "Haneda"
+    },
+    "origin": {
+     "iata": "KOJ",
+     "name": "Kagoshima"
+    },
+    "source": "Virtual Radar Server standing data"
+   },
+   "routeCache": {
+    "callsign": "ANA628",
+    "stops": [
+     {
+      "iata": "KOJ",
+      "icao": "RJFK",
+      "lat": 31.8034,
+      "lon": 130.718994,
+      "name": "Kagoshima"
+     },
+     {
+      "iata": "HND",
+      "icao": "RJTT",
+      "lat": 35.552299,
+      "lon": 139.779999,
+      "name": "Tokyo"
+     }
+    ]
+   },
+   "routeNote": null,
+   "since": null,
+   "state": "airborne"
   },
   "JA861J": {
    "airport": {
@@ -13522,16 +14362,31 @@
   },
   "JA899A": {
    "airport": null,
-   "basis": null,
+   "basis": "observed",
    "error": null,
    "eta": null,
-   "near": null,
-   "observed": null,
+   "near": {
+    "iata": "OKE",
+    "km": 36,
+    "name": "Wadomari"
+   },
+   "observed": {
+    "alt_ft": 41000,
+    "callsign": null,
+    "ground": false,
+    "gs_kt": 568,
+    "lat": 27.4974,
+    "lon": 129.0663,
+    "source": "adsb.lol",
+    "time": "2026-12-26T09:06:17Z",
+    "track": 42,
+    "vrate": -64
+   },
    "route": null,
    "routeCache": null,
-   "routeNote": null,
+   "routeNote": "no callsign",
    "since": null,
-   "state": "unknown"
+   "state": "airborne"
   },
   "JA923A": {
    "airport": null,
@@ -13591,16 +14446,59 @@
   },
   "JY-RAK": {
    "airport": null,
-   "basis": null,
+   "basis": "observed",
    "error": null,
-   "eta": null,
-   "near": null,
-   "observed": null,
-   "route": null,
-   "routeCache": null,
+   "eta": "2026-12-26T12:15:00Z",
+   "near": {
+    "iata": "BEY",
+    "km": 110,
+    "name": "Beirut"
+   },
+   "observed": {
+    "alt_ft": 36000,
+    "callsign": "RJA137",
+    "ground": false,
+    "gs_kt": 472,
+    "lat": 33.9836,
+    "lon": 34.3092,
+    "source": "adsb.lol",
+    "time": "2026-12-26T09:06:54Z",
+    "track": 353,
+    "vrate": 0
+   },
+   "route": {
+    "destination": {
+     "iata": "BER",
+     "name": "Berlin"
+    },
+    "origin": {
+     "iata": "AMM",
+     "name": "Amman"
+    },
+    "source": "Virtual Radar Server standing data"
+   },
+   "routeCache": {
+    "callsign": "RJA137",
+    "stops": [
+     {
+      "iata": "AMM",
+      "icao": "OJAI",
+      "lat": 31.722601,
+      "lon": 35.993198,
+      "name": "Amman"
+     },
+     {
+      "iata": "BER",
+      "icao": "EDDB",
+      "lat": 52.36222,
+      "lon": 13.50056,
+      "name": "Berlin"
+     }
+    ]
+   },
    "routeNote": null,
    "since": null,
-   "state": "unknown"
+   "state": "airborne"
   },
   "JY-REH": {
    "airport": null,
@@ -13825,7 +14723,7 @@
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": "2026-12-26T03:15:00Z",
+   "eta": null,
    "near": {
     "iata": "PNS",
     "km": 294,
@@ -13875,7 +14773,7 @@
    },
    "routeNote": null,
    "since": null,
-   "state": "airborne"
+   "state": "last_seen"
   },
   "N1776R": {
    "airport": {
@@ -13989,7 +14887,7 @@
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": "2026-12-26T03:50:00Z",
+   "eta": null,
    "near": {
     "iata": "SDF",
     "km": 100,
@@ -14039,7 +14937,7 @@
    },
    "routeNote": null,
    "since": null,
-   "state": "airborne"
+   "state": "last_seen"
   },
   "N198NV": {
    "airport": null,
@@ -14085,7 +14983,7 @@
    },
    "routeNote": "listed route does not fit the position",
    "since": null,
-   "state": "airborne"
+   "state": "last_seen"
   },
   "N218UA": {
    "airport": null,
@@ -14201,7 +15099,7 @@
    },
    "routeNote": "callsign covers several legs",
    "since": null,
-   "state": "airborne"
+   "state": "last_seen"
   },
   "N26210": {
    "airport": null,
@@ -14362,7 +15260,7 @@
    },
    "routeNote": "listed route does not fit the position",
    "since": null,
-   "state": "airborne"
+   "state": "last_seen"
   },
   "N328NV": {
    "airport": null,
@@ -14414,7 +15312,7 @@
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": "2026-12-26T03:00:00Z",
+   "eta": null,
    "near": {
     "iata": "DJT",
     "km": 84,
@@ -14464,7 +15362,7 @@
    },
    "routeNote": null,
    "since": null,
-   "state": "airborne"
+   "state": "last_seen"
   },
   "N33284": {
    "airport": null,
@@ -14526,7 +15424,7 @@
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": "2026-12-26T05:55:00Z",
+   "eta": null,
    "near": {
     "iata": "GEG",
     "km": 163,
@@ -14576,58 +15474,61 @@
    },
    "routeNote": null,
    "since": null,
-   "state": "airborne"
+   "state": "last_seen"
   },
   "N381DN": {
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": null,
+   "eta": "2026-12-26T10:05:00Z",
    "near": {
-    "iata": "GRR",
-    "km": 59,
-    "name": "Grand Rapids"
+    "iata": "DSM",
+    "km": 94,
+    "name": "Des Moines"
    },
    "observed": {
-    "alt_ft": 31650,
-    "callsign": "DAL1134",
+    "alt_ft": 39000,
+    "callsign": "DAL1096",
     "ground": false,
-    "gs_kt": 375,
-    "lat": 42.4495,
-    "lon": -85.1002,
+    "gs_kt": 516,
+    "lat": 42.1477,
+    "lon": -92.8814,
     "source": "adsb.lol",
-    "time": "2026-12-26T02:40:08Z",
-    "track": 272,
-    "vrate": 1408
+    "time": "2026-12-26T09:06:54Z",
+    "track": 80,
+    "vrate": 0
    },
-   "route": null,
+   "route": {
+    "destination": {
+     "iata": "DTW",
+     "name": "Detroit"
+    },
+    "origin": {
+     "iata": "DEN",
+     "name": "Denver"
+    },
+    "source": "Virtual Radar Server standing data"
+   },
    "routeCache": {
-    "callsign": "DAL1134",
+    "callsign": "DAL1096",
     "stops": [
      {
-      "iata": "MSP",
-      "icao": "KMSP",
-      "lat": 44.882,
-      "lon": -93.221802,
-      "name": "Minneapolis"
+      "iata": "DEN",
+      "icao": "KDEN",
+      "lat": 39.861698,
+      "lon": -104.672997,
+      "name": "Denver"
      },
      {
-      "iata": "CVG",
-      "icao": "KCVG",
-      "lat": 39.048801,
-      "lon": -84.667801,
-      "name": "Cincinnati"
-     },
-     {
-      "iata": "MSP",
-      "icao": "KMSP",
-      "lat": 44.882,
-      "lon": -93.221802,
-      "name": "Minneapolis"
+      "iata": "DTW",
+      "icao": "KDTW",
+      "lat": 42.212399,
+      "lon": -83.353401,
+      "name": "Detroit"
      }
     ]
    },
-   "routeNote": "callsign covers several legs",
+   "routeNote": null,
    "since": null,
    "state": "airborne"
   },
@@ -14635,7 +15536,7 @@
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": "2026-12-26T02:55:00Z",
+   "eta": null,
    "near": {
     "iata": "MIA",
     "km": 40,
@@ -14685,7 +15586,7 @@
    },
    "routeNote": null,
    "since": null,
-   "state": "airborne"
+   "state": "last_seen"
   },
   "N398AV": {
    "airport": null,
@@ -14935,7 +15836,7 @@
    },
    "routeNote": null,
    "since": null,
-   "state": "airborne"
+   "state": "last_seen"
   },
   "N491AS": {
    "airport": null,
@@ -15178,17 +16079,31 @@
    "state": "on_ground"
   },
   "N522DZ": {
-   "airport": null,
-   "basis": null,
+   "airport": {
+    "iata": "LAX",
+    "name": "Los Angeles"
+   },
+   "basis": "observed",
    "error": null,
    "eta": null,
    "near": null,
-   "observed": null,
+   "observed": {
+    "alt_ft": 0,
+    "callsign": "DAL87",
+    "ground": true,
+    "gs_kt": 0,
+    "lat": 33.9406,
+    "lon": -118.3821,
+    "source": "adsb.lol",
+    "time": "2026-12-26T09:06:54Z",
+    "track": null,
+    "vrate": null
+   },
    "route": null,
    "routeCache": null,
    "routeNote": null,
-   "since": null,
-   "state": "unknown"
+   "since": "2026-12-26T09:06:54Z",
+   "state": "on_ground"
   },
   "N527DN": {
    "airport": {
@@ -15266,7 +16181,7 @@
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": "2026-12-26T06:05:00Z",
+   "eta": null,
    "near": {
     "iata": "PUJ",
     "km": 123,
@@ -15316,7 +16231,7 @@
    },
    "routeNote": null,
    "since": null,
-   "state": "airborne"
+   "state": "last_seen"
   },
   "N536AV": {
    "airport": null,
@@ -15400,13 +16315,13 @@
    },
    "routeNote": "callsign covers several legs",
    "since": null,
-   "state": "airborne"
+   "state": "last_seen"
   },
   "N537JT": {
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": "2026-12-26T03:10:00Z",
+   "eta": null,
    "near": {
     "iata": "DCA",
     "km": 86,
@@ -15456,7 +16371,7 @@
    },
    "routeNote": null,
    "since": null,
-   "state": "airborne"
+   "state": "last_seen"
   },
   "N538VL": {
    "airport": null,
@@ -15540,7 +16455,7 @@
    "routeCache": null,
    "routeNote": "no callsign",
    "since": null,
-   "state": "airborne"
+   "state": "last_seen"
   },
   "N561JB": {
    "airport": null,
@@ -15633,7 +16548,7 @@
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": "2026-12-26T03:25:00Z",
+   "eta": null,
    "near": {
     "iata": "LIR",
     "km": 58,
@@ -15683,7 +16598,7 @@
    },
    "routeNote": null,
    "since": null,
-   "state": "airborne"
+   "state": "last_seen"
   },
   "N570AS": {
    "airport": null,
@@ -15742,38 +16657,27 @@
    "state": "last_seen"
   },
   "N578UW": {
-   "airport": null,
+   "airport": {
+    "iata": "ORD",
+    "name": "Chicago O’Hare"
+   },
    "basis": "observed",
    "error": null,
-   "eta": "2026-12-26T05:35:00Z",
-   "near": {
-    "iata": "SBD",
-    "km": 106,
-    "name": "San Bernardino"
-   },
+   "eta": null,
+   "near": null,
    "observed": {
-    "alt_ft": 31000,
-    "callsign": "AAL1438",
-    "ground": false,
-    "gs_kt": 518,
-    "lat": 34.8912,
-    "lon": -116.5958,
+    "alt_ft": 0,
+    "callsign": ".N578UW",
+    "ground": true,
+    "gs_kt": 0,
+    "lat": 41.9728,
+    "lon": -87.8994,
     "source": "adsb.lol",
-    "time": "2026-12-26T02:40:08Z",
-    "track": 48,
-    "vrate": -64
+    "time": "2026-12-26T09:06:53Z",
+    "track": null,
+    "vrate": null
    },
-   "route": {
-    "destination": {
-     "iata": "ORD",
-     "name": "Chicago O’Hare"
-    },
-    "origin": {
-     "iata": "LAX",
-     "name": "Los Angeles"
-    },
-    "source": "Virtual Radar Server standing data"
-   },
+   "route": null,
    "routeCache": {
     "callsign": "AAL1438",
     "stops": [
@@ -15794,8 +16698,8 @@
     ]
    },
    "routeNote": null,
-   "since": null,
-   "state": "airborne"
+   "since": "2026-12-26T09:06:53Z",
+   "state": "on_ground"
   },
   "N579UW": {
    "airport": {
@@ -15908,7 +16812,7 @@
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": "2026-12-26T03:05:00Z",
+   "eta": null,
    "near": {
     "iata": "DFW",
     "km": 268,
@@ -15958,7 +16862,7 @@
    },
    "routeNote": null,
    "since": null,
-   "state": "airborne"
+   "state": "last_seen"
   },
   "N586JB": {
    "airport": {
@@ -16009,27 +16913,37 @@
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": null,
+   "eta": "2026-12-26T10:40:00Z",
    "near": {
-    "iata": "ABQ",
-    "km": 237,
-    "name": "Albuquerque"
+    "iata": "OMA",
+    "km": 330,
+    "name": "Omaha"
    },
    "observed": {
-    "alt_ft": 28000,
-    "callsign": "DAL2693",
+    "alt_ft": 33000,
+    "callsign": "DAL407",
     "ground": false,
-    "gs_kt": 396,
-    "lat": 33.7709,
-    "lon": -104.5301,
+    "gs_kt": 516,
+    "lat": 39.6108,
+    "lon": -99.0944,
     "source": "adsb.lol",
-    "time": "2026-12-26T02:40:08Z",
-    "track": 278,
+    "time": "2026-12-26T09:06:54Z",
+    "track": 69,
     "vrate": 0
    },
-   "route": null,
+   "route": {
+    "destination": {
+     "iata": "DTW",
+     "name": "Detroit"
+    },
+    "origin": {
+     "iata": "LAX",
+     "name": "Los Angeles"
+    },
+    "source": "Virtual Radar Server standing data"
+   },
    "routeCache": {
-    "callsign": "DAL2693",
+    "callsign": "DAL407",
     "stops": [
      {
       "iata": "LAX",
@@ -16039,15 +16953,15 @@
       "name": "Los Angeles"
      },
      {
-      "iata": "MCO",
-      "icao": "KMCO",
-      "lat": 28.429399,
-      "lon": -81.308998,
-      "name": "Orlando"
+      "iata": "DTW",
+      "icao": "KDTW",
+      "lat": 42.212399,
+      "lon": -83.353401,
+      "name": "Detroit"
      }
     ]
    },
-   "routeNote": "listed route does not fit the heading",
+   "routeNote": null,
    "since": null,
    "state": "airborne"
   },
@@ -16124,38 +17038,27 @@
    "state": "on_ground"
   },
   "N598JB": {
-   "airport": null,
+   "airport": {
+    "iata": "SDQ",
+    "name": "Santo Domingo"
+   },
    "basis": "observed",
    "error": null,
-   "eta": "2026-12-26T03:20:00Z",
-   "near": {
-    "iata": "ORF",
-    "km": 21,
-    "name": "Norfolk"
-   },
+   "eta": null,
+   "near": null,
    "observed": {
-    "alt_ft": 38975,
-    "callsign": "JBU1030",
-    "ground": false,
-    "gs_kt": 508,
-    "lat": 36.9531,
-    "lon": -75.9802,
-    "source": "adsb.lol",
-    "time": "2026-12-26T02:40:08Z",
-    "track": 18,
-    "vrate": 128
+    "alt_ft": 0,
+    "callsign": "JBU1510",
+    "ground": true,
+    "gs_kt": 0,
+    "lat": 18.431,
+    "lon": -69.6756,
+    "source": "adsb.fi",
+    "time": "2026-12-26T09:06:54Z",
+    "track": null,
+    "vrate": null
    },
-   "route": {
-    "destination": {
-     "iata": "JFK",
-     "name": "New York JFK"
-    },
-    "origin": {
-     "iata": "DJT",
-     "name": "West Palm Beach"
-    },
-    "source": "Virtual Radar Server standing data"
-   },
+   "route": null,
    "routeCache": {
     "callsign": "JBU1030",
     "stops": [
@@ -16176,8 +17079,8 @@
     ]
    },
    "routeNote": null,
-   "since": null,
-   "state": "airborne"
+   "since": "2026-12-26T09:06:54Z",
+   "state": "on_ground"
   },
   "N599JB": {
    "airport": null,
@@ -16252,7 +17155,7 @@
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": "2026-12-26T03:35:00Z",
+   "eta": null,
    "near": {
     "iata": "RDU",
     "km": 68,
@@ -16302,13 +17205,13 @@
    },
    "routeNote": null,
    "since": null,
-   "state": "airborne"
+   "state": "last_seen"
   },
   "N604FR": {
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": "2026-12-26T05:40:00Z",
+   "eta": null,
    "near": {
     "iata": "CLE",
     "km": 23,
@@ -16358,7 +17261,7 @@
    },
    "routeNote": null,
    "since": null,
-   "state": "airborne"
+   "state": "last_seen"
   },
   "N605FR": {
    "airport": {
@@ -16409,7 +17312,7 @@
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": "2026-12-26T04:25:00Z",
+   "eta": null,
    "near": {
     "iata": "JAX",
     "km": 34,
@@ -16459,7 +17362,7 @@
    },
    "routeNote": null,
    "since": null,
-   "state": "airborne"
+   "state": "last_seen"
   },
   "N615JB": {
    "airport": {
@@ -16507,38 +17410,27 @@
    "state": "on_ground"
   },
   "N623JB": {
-   "airport": null,
+   "airport": {
+    "iata": "EWR",
+    "name": "Newark"
+   },
    "basis": "observed",
    "error": null,
-   "eta": "2026-12-26T04:50:00Z",
-   "near": {
-    "iata": "SFB",
-    "km": 39,
-    "name": "Orlando"
-   },
+   "eta": null,
+   "near": null,
    "observed": {
-    "alt_ft": 22325,
-    "callsign": "JBU128",
-    "ground": false,
-    "gs_kt": 391,
-    "lat": 29.1194,
-    "lon": -81.3151,
+    "alt_ft": 0,
+    "callsign": null,
+    "ground": true,
+    "gs_kt": 0,
+    "lat": 40.6862,
+    "lon": -74.1869,
     "source": "adsb.lol",
-    "time": "2026-12-26T02:40:08Z",
-    "track": 354,
-    "vrate": 1728
+    "time": "2026-12-26T09:06:52Z",
+    "track": null,
+    "vrate": null
    },
-   "route": {
-    "destination": {
-     "iata": "EWR",
-     "name": "Newark"
-    },
-    "origin": {
-     "iata": "MCO",
-     "name": "Orlando"
-    },
-    "source": "Virtual Radar Server standing data"
-   },
+   "route": null,
    "routeCache": {
     "callsign": "JBU128",
     "stops": [
@@ -16559,14 +17451,14 @@
     ]
    },
    "routeNote": null,
-   "since": null,
-   "state": "airborne"
+   "since": "2026-12-26T09:06:52Z",
+   "state": "on_ground"
   },
   "N632JB": {
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": "2026-12-26T03:00:00Z",
+   "eta": null,
    "near": {
     "iata": "JFK",
     "km": 29,
@@ -16616,13 +17508,13 @@
    },
    "routeNote": null,
    "since": null,
-   "state": "airborne"
+   "state": "last_seen"
   },
   "N643JB": {
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": "2026-12-26T02:55:00Z",
+   "eta": null,
    "near": {
     "iata": "JFK",
     "km": 36,
@@ -16672,13 +17564,13 @@
    },
    "routeNote": null,
    "since": null,
-   "state": "airborne"
+   "state": "last_seen"
   },
   "N648JB": {
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": "2026-12-26T03:05:00Z",
+   "eta": null,
    "near": {
     "iata": "PHL",
     "km": 86,
@@ -16728,7 +17620,7 @@
    },
    "routeNote": null,
    "since": null,
-   "state": "airborne"
+   "state": "last_seen"
   },
   "N652MK": {
    "airport": {
@@ -16781,33 +17673,23 @@
    "error": null,
    "eta": null,
    "near": {
-    "iata": "GRR",
-    "km": 278,
-    "name": "Grand Rapids"
+    "iata": "FAE",
+    "km": 145,
+    "name": "Vágar"
    },
    "observed": {
-    "alt_ft": 29000,
-    "callsign": "UAL929",
+    "alt_ft": null,
+    "callsign": null,
     "ground": false,
-    "gs_kt": 469,
-    "lat": 45.3541,
-    "lon": -85.0213,
-    "source": "adsb.lol",
-    "time": "2026-12-25T22:44:40Z",
-    "track": 29,
+    "gs_kt": 472,
+    "lat": 61.1744,
+    "lon": -5.2559,
+    "source": "adsb.fi",
+    "time": "2026-12-26T09:04:25Z",
+    "track": 324,
     "vrate": 0
    },
-   "route": {
-    "destination": {
-     "iata": "LHR",
-     "name": "London Heathrow"
-    },
-    "origin": {
-     "iata": "ORD",
-     "name": "Chicago O’Hare"
-    },
-    "source": "Virtual Radar Server standing data"
-   },
+   "route": null,
    "routeCache": {
     "callsign": "UAL929",
     "stops": [
@@ -16827,15 +17709,15 @@
      }
     ]
    },
-   "routeNote": null,
+   "routeNote": "no callsign",
    "since": null,
-   "state": "last_seen"
+   "state": "airborne"
   },
   "N657JB": {
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": "2026-12-26T03:00:00Z",
+   "eta": null,
    "near": {
     "iata": "MIA",
     "km": 80,
@@ -16885,13 +17767,13 @@
    },
    "routeNote": null,
    "since": null,
-   "state": "airborne"
+   "state": "last_seen"
   },
   "N661QX": {
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": "2026-12-26T03:55:00Z",
+   "eta": null,
    "near": {
     "iata": "RNO",
     "km": 62,
@@ -16941,7 +17823,7 @@
    },
    "routeNote": null,
    "since": null,
-   "state": "airborne"
+   "state": "last_seen"
   },
   "N662QX": {
    "airport": null,
@@ -17021,7 +17903,7 @@
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": "2026-12-26T03:25:00Z",
+   "eta": null,
    "near": {
     "iata": "MDE",
     "km": 191,
@@ -17071,13 +17953,13 @@
    },
    "routeNote": null,
    "since": null,
-   "state": "airborne"
+   "state": "last_seen"
   },
   "N706JB": {
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": "2026-12-26T04:35:00Z",
+   "eta": null,
    "near": {
     "iata": "FPO",
     "km": 216,
@@ -17127,7 +18009,7 @@
    },
    "routeNote": null,
    "since": null,
-   "state": "airborne"
+   "state": "last_seen"
   },
   "N735AT": {
    "airport": null,
@@ -17193,7 +18075,7 @@
    },
    "routeNote": "callsign covers several legs",
    "since": null,
-   "state": "airborne"
+   "state": "last_seen"
   },
   "N76021": {
    "airport": null,
@@ -17361,38 +18243,27 @@
    "state": "last_seen"
   },
   "N763JB": {
-   "airport": null,
+   "airport": {
+    "iata": "BUF",
+    "name": "Buffalo"
+   },
    "basis": "observed",
    "error": null,
-   "eta": "2026-12-26T03:00:00Z",
-   "near": {
-    "iata": "ROC",
-    "km": 83,
-    "name": "Rochester"
-   },
+   "eta": null,
+   "near": null,
    "observed": {
-    "alt_ft": 18275,
-    "callsign": "JBU634",
-    "ground": false,
-    "gs_kt": 351,
-    "lat": 42.3985,
-    "lon": -77.9567,
+    "alt_ft": 0,
+    "callsign": null,
+    "ground": true,
+    "gs_kt": 0,
+    "lat": 42.9348,
+    "lon": -78.7324,
     "source": "adsb.lol",
-    "time": "2026-12-26T02:40:08Z",
-    "track": 294,
-    "vrate": -2496
+    "time": "2026-12-26T09:06:04Z",
+    "track": null,
+    "vrate": null
    },
-   "route": {
-    "destination": {
-     "iata": "BUF",
-     "name": "Buffalo"
-    },
-    "origin": {
-     "iata": "SJU",
-     "name": "San Juan"
-    },
-    "source": "Virtual Radar Server standing data"
-   },
+   "route": null,
    "routeCache": {
     "callsign": "JBU634",
     "stops": [
@@ -17413,14 +18284,14 @@
     ]
    },
    "routeNote": null,
-   "since": null,
-   "state": "airborne"
+   "since": "2026-12-26T09:06:04Z",
+   "state": "on_ground"
   },
   "N76516": {
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": "2026-12-26T03:20:00Z",
+   "eta": null,
    "near": {
     "iata": "TUL",
     "km": 97,
@@ -17470,13 +18341,13 @@
    },
    "routeNote": null,
    "since": null,
-   "state": "airborne"
+   "state": "last_seen"
   },
   "N76522": {
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": "2026-12-26T04:25:00Z",
+   "eta": null,
    "near": {
     "iata": "ORD",
     "km": 175,
@@ -17526,7 +18397,7 @@
    },
    "routeNote": null,
    "since": null,
-   "state": "airborne"
+   "state": "last_seen"
   },
   "N76523": {
    "airport": {
@@ -17615,51 +18486,51 @@
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": "2026-12-26T07:00:00Z",
+   "eta": "2026-12-26T18:35:00Z",
    "near": {
-    "iata": "PTY",
-    "km": 71,
-    "name": "Tocumen"
+    "iata": "JFK",
+    "km": 12,
+    "name": "New York JFK"
    },
    "observed": {
-    "alt_ft": 37975,
-    "callsign": "GLG7394",
+    "alt_ft": 4875,
+    "callsign": "GLG7395",
     "ground": false,
-    "gs_kt": 450,
-    "lat": 9.6916,
-    "lon": -79.5302,
+    "gs_kt": 278,
+    "lat": 40.5592,
+    "lon": -73.8699,
     "source": "adsb.lol",
-    "time": "2026-12-26T02:40:07Z",
-    "track": 2,
-    "vrate": 0
+    "time": "2026-12-26T09:06:54Z",
+    "track": 150,
+    "vrate": 1280
    },
    "route": {
     "destination": {
-     "iata": "JFK",
-     "name": "New York JFK"
-    },
-    "origin": {
      "iata": "GYE",
      "name": "Guayaquil"
+    },
+    "origin": {
+     "iata": "JFK",
+     "name": "New York JFK"
     },
     "source": "Virtual Radar Server standing data"
    },
    "routeCache": {
-    "callsign": "GLG7394",
+    "callsign": "GLG7395",
     "stops": [
-     {
-      "iata": "GYE",
-      "icao": "SEGU",
-      "lat": -2.15742,
-      "lon": -79.883598,
-      "name": "Guayaquil"
-     },
      {
       "iata": "JFK",
       "icao": "KJFK",
       "lat": 40.639801,
       "lon": -73.7789,
       "name": "New York"
+     },
+     {
+      "iata": "GYE",
+      "icao": "SEGU",
+      "lat": -2.15742,
+      "lon": -79.883598,
+      "name": "Guayaquil"
      }
     ]
    },
@@ -17671,7 +18542,7 @@
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": "2026-12-26T04:50:00Z",
+   "eta": null,
    "near": {
     "iata": "PHL",
     "km": 101,
@@ -17721,7 +18592,7 @@
    },
    "routeNote": null,
    "since": null,
-   "state": "airborne"
+   "state": "last_seen"
   },
   "N78285": {
    "airport": {
@@ -17772,7 +18643,7 @@
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": "2026-12-26T02:55:00Z",
+   "eta": null,
    "near": {
     "iata": "JFK",
     "km": 71,
@@ -17822,7 +18693,7 @@
    },
    "routeNote": null,
    "since": null,
-   "state": "airborne"
+   "state": "last_seen"
   },
   "N791AN": {
    "airport": null,
@@ -17830,96 +18701,67 @@
    "error": null,
    "eta": null,
    "near": {
-    "iata": "LIS",
-    "km": 92,
-    "name": "Lisbon"
+    "iata": "MAD",
+    "km": 120,
+    "name": "Madrid"
    },
    "observed": {
-    "alt_ft": 36000,
-    "callsign": "AAL68",
+    "alt_ft": 21000,
+    "callsign": "AAL9602",
     "ground": false,
-    "gs_kt": 463,
-    "lat": 39.1082,
-    "lon": -10.1093,
+    "gs_kt": 441,
+    "lat": 40.6642,
+    "lon": -4.9731,
     "source": "adsb.lol",
-    "time": "2026-12-25T04:58:47Z",
-    "track": 75,
-    "vrate": 0
+    "time": "2026-12-26T09:06:54Z",
+    "track": 266,
+    "vrate": -64
    },
-   "route": {
-    "destination": {
-     "iata": "MAD",
-     "name": "Madrid"
-    },
-    "origin": {
-     "iata": "MIA",
-     "name": "Miami"
-    },
-    "source": "Virtual Radar Server standing data"
-   },
+   "route": null,
    "routeCache": {
-    "callsign": "AAL68",
-    "stops": [
-     {
-      "iata": "MIA",
-      "icao": "KMIA",
-      "lat": 25.7932,
-      "lon": -80.290604,
-      "name": "Miami"
-     },
-     {
-      "iata": "MAD",
-      "icao": "LEMD",
-      "lat": 40.4936,
-      "lon": -3.56676,
-      "name": "Madrid"
-     }
-    ]
+    "callsign": "AAL9602",
+    "stops": []
    },
-   "routeNote": null,
+   "routeNote": "no route listed for this callsign",
    "since": null,
-   "state": "last_seen"
+   "state": "airborne"
   },
   "N794UA": {
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": null,
+   "eta": "2026-12-26T11:15:00Z",
    "near": {
-    "iata": "DEN",
-    "km": 243,
-    "name": "Denver"
+    "iata": "MCI",
+    "km": 218,
+    "name": "Kansas City"
    },
    "observed": {
-    "alt_ft": 36000,
-    "callsign": "UAL353",
+    "alt_ft": 37000,
+    "callsign": "UAL2303",
     "ground": false,
-    "gs_kt": 422,
-    "lat": 39.9483,
-    "lon": -101.825,
+    "gs_kt": 544,
+    "lat": 38.5314,
+    "lon": -97.0353,
     "source": "adsb.lol",
-    "time": "2026-12-26T02:40:08Z",
-    "track": 258,
-    "vrate": -64
+    "time": "2026-12-26T09:06:54Z",
+    "track": 71,
+    "vrate": 0
    },
-   "route": null,
+   "route": {
+    "destination": {
+     "iata": "EWR",
+     "name": "Newark"
+    },
+    "origin": {
+     "iata": "LAX",
+     "name": "Los Angeles"
+    },
+    "source": "Virtual Radar Server standing data"
+   },
    "routeCache": {
-    "callsign": "UAL353",
+    "callsign": "UAL2303",
     "stops": [
-     {
-      "iata": "DJT",
-      "icao": "KDJT",
-      "lat": 26.683201,
-      "lon": -80.095596,
-      "name": "West Palm Beach"
-     },
-     {
-      "iata": "EWR",
-      "icao": "KEWR",
-      "lat": 40.692501,
-      "lon": -74.168701,
-      "name": "Newark"
-     },
      {
       "iata": "LAX",
       "icao": "KLAX",
@@ -17928,15 +18770,15 @@
       "name": "Los Angeles"
      },
      {
-      "iata": "ORD",
-      "icao": "KORD",
-      "lat": 41.9786,
-      "lon": -87.9048,
-      "name": "Chicago"
+      "iata": "EWR",
+      "icao": "KEWR",
+      "lat": 40.692501,
+      "lon": -74.168701,
+      "name": "Newark"
      }
     ]
    },
-   "routeNote": "callsign covers several legs",
+   "routeNote": null,
    "since": null,
    "state": "airborne"
   },
@@ -17957,7 +18799,7 @@
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": "2026-12-26T08:20:00Z",
+   "eta": null,
    "near": {
     "iata": "YYJ",
     "km": 340,
@@ -18007,7 +18849,7 @@
    },
    "routeNote": null,
    "since": null,
-   "state": "airborne"
+   "state": "last_seen"
   },
   "N809JB": {
    "airport": {
@@ -18427,57 +19269,57 @@
    },
    "routeNote": "listed route does not fit the position",
    "since": null,
-   "state": "airborne"
+   "state": "last_seen"
   },
   "N8660A": {
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": "2026-12-26T04:35:00Z",
+   "eta": "2026-12-26T10:15:00Z",
    "near": {
-    "iata": "COS",
-    "km": 198,
-    "name": "Colorado Springs"
+    "iata": "SDF",
+    "km": 118,
+    "name": "Louisville"
    },
    "observed": {
-    "alt_ft": 34000,
-    "callsign": "SWA452",
+    "alt_ft": 35000,
+    "callsign": "SWA2490",
     "ground": false,
-    "gs_kt": 360,
-    "lat": 38.7594,
-    "lon": -106.981,
+    "gs_kt": 507,
+    "lat": 38.3595,
+    "lon": -87.0623,
     "source": "adsb.lol",
-    "time": "2026-12-26T02:40:08Z",
-    "track": 260,
-    "vrate": -64
+    "time": "2026-12-26T09:06:54Z",
+    "track": 88,
+    "vrate": 0
    },
    "route": {
     "destination": {
-     "iata": "LAX",
-     "name": "Los Angeles"
+     "iata": "BWI",
+     "name": "Baltimore"
     },
     "origin": {
-     "iata": "MCI",
-     "name": "Kansas City"
+     "iata": "LAX",
+     "name": "Los Angeles"
     },
     "source": "Virtual Radar Server standing data"
    },
    "routeCache": {
-    "callsign": "SWA452",
+    "callsign": "SWA2490",
     "stops": [
-     {
-      "iata": "MCI",
-      "icao": "KMCI",
-      "lat": 39.2976,
-      "lon": -94.713898,
-      "name": "Kansas City"
-     },
      {
       "iata": "LAX",
       "icao": "KLAX",
       "lat": 33.942501,
       "lon": -118.407997,
       "name": "Los Angeles"
+     },
+     {
+      "iata": "BWI",
+      "icao": "KBWI",
+      "lat": 39.1754,
+      "lon": -76.668297,
+      "name": "Baltimore"
      }
     ]
    },
@@ -18489,51 +19331,51 @@
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": "2026-12-26T04:05:00Z",
+   "eta": "2026-12-26T10:40:00Z",
    "near": {
-    "iata": "COS",
-    "km": 166,
-    "name": "Colorado Springs"
+    "iata": "IAH",
+    "km": 124,
+    "name": "Houston"
    },
    "observed": {
-    "alt_ft": 34025,
-    "callsign": "SWA2705",
+    "alt_ft": 37000,
+    "callsign": "SWA4989",
     "ground": false,
-    "gs_kt": 378,
-    "lat": 37.5243,
-    "lon": -103.7199,
+    "gs_kt": 576,
+    "lat": 30.8178,
+    "lon": -96.1978,
     "source": "adsb.lol",
-    "time": "2026-12-26T02:40:08Z",
-    "track": 246,
+    "time": "2026-12-26T09:06:54Z",
+    "track": 104,
     "vrate": 0
    },
    "route": {
     "destination": {
-     "iata": "PHX",
-     "name": "Phoenix"
+     "iata": "MCO",
+     "name": "Orlando"
     },
     "origin": {
-     "iata": "MCI",
-     "name": "Kansas City"
+     "iata": "PHX",
+     "name": "Phoenix"
     },
     "source": "Virtual Radar Server standing data"
    },
    "routeCache": {
-    "callsign": "SWA2705",
+    "callsign": "SWA4989",
     "stops": [
-     {
-      "iata": "MCI",
-      "icao": "KMCI",
-      "lat": 39.2976,
-      "lon": -94.713898,
-      "name": "Kansas City"
-     },
      {
       "iata": "PHX",
       "icao": "KPHX",
       "lat": 33.434299,
       "lon": -112.012001,
       "name": "Phoenix"
+     },
+     {
+      "iata": "MCO",
+      "icao": "KMCO",
+      "lat": 28.429399,
+      "lon": -81.308998,
+      "name": "Orlando"
      }
     ]
    },
@@ -18659,7 +19501,7 @@
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": "2026-12-26T03:15:00Z",
+   "eta": null,
    "near": {
     "iata": "PIE",
     "km": 199,
@@ -18709,7 +19551,7 @@
    },
    "routeNote": null,
    "since": null,
-   "state": "airborne"
+   "state": "last_seen"
   },
   "N872CB": {
    "airport": {
@@ -18823,7 +19665,7 @@
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": "2026-12-26T03:10:00Z",
+   "eta": null,
    "near": {
     "iata": "PIT",
     "km": 14,
@@ -18873,7 +19715,7 @@
    },
    "routeNote": null,
    "since": null,
-   "state": "airborne"
+   "state": "last_seen"
   },
   "N9019R": {
    "airport": {
@@ -18931,7 +19773,7 @@
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": "2026-12-26T03:25:00Z",
+   "eta": null,
    "near": {
     "iata": "MTY",
     "km": 105,
@@ -18981,24 +19823,28 @@
    },
    "routeNote": null,
    "since": null,
-   "state": "airborne"
+   "state": "last_seen"
   },
   "N91007": {
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": "2026-12-26T10:10:00Z",
-   "near": null,
+   "eta": "2026-12-26T11:05:00Z",
+   "near": {
+    "iata": "ORF",
+    "km": 350,
+    "name": "Norfolk"
+   },
    "observed": {
-    "alt_ft": 34000,
+    "alt_ft": 37975,
     "callsign": "UAL844",
     "ground": false,
-    "gs_kt": 535,
-    "lat": -12.7831,
-    "lon": -49.8429,
-    "source": "adsb.lol",
-    "time": "2026-12-26T02:40:08Z",
-    "track": 341,
+    "gs_kt": 452,
+    "lat": 34.3061,
+    "lon": -73.9953,
+    "source": "adsb.fi",
+    "time": "2026-12-26T09:06:47Z",
+    "track": 312,
     "vrate": -64
    },
    "route": {
@@ -19081,15 +19927,14 @@
    "state": "on_ground"
   },
   "N916NN": {
-   "airport": null,
-   "basis": "observed",
-   "error": null,
-   "eta": null,
-   "near": {
+   "airport": {
     "iata": "SMF",
-    "km": 13,
     "name": "Sacramento"
    },
+   "basis": "inferred",
+   "error": null,
+   "eta": null,
+   "near": null,
    "observed": {
     "alt_ft": 1725,
     "callsign": "AAL2554",
@@ -19102,17 +19947,7 @@
     "track": 359,
     "vrate": 0
    },
-   "route": {
-    "destination": {
-     "iata": "SMF",
-     "name": "Sacramento"
-    },
-    "origin": {
-     "iata": "DFW",
-     "name": "Dallas-Fort Worth"
-    },
-    "source": "Virtual Radar Server standing data"
-   },
+   "route": null,
    "routeCache": {
     "callsign": "AAL2554",
     "stops": [
@@ -19133,8 +19968,8 @@
     ]
    },
    "routeNote": null,
-   "since": null,
-   "state": "airborne"
+   "since": "2026-12-26T02:40:08Z",
+   "state": "on_ground"
   },
   "N917NN": {
    "airport": null,
@@ -19302,7 +20137,7 @@
    },
    "routeNote": null,
    "since": null,
-   "state": "airborne"
+   "state": "last_seen"
   },
   "N932AK": {
    "airport": null,
@@ -19318,49 +20153,60 @@
    "state": "unknown"
   },
   "N933AK": {
-   "airport": {
-    "iata": "SAN",
-    "name": "San Diego"
-   },
+   "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": null,
-   "near": null,
-   "observed": {
-    "alt_ft": 0,
-    "callsign": "ASA503",
-    "ground": true,
-    "gs_kt": 0,
-    "lat": 32.7339,
-    "lon": -117.2005,
-    "source": "adsb.lol",
-    "time": "2026-12-26T02:40:07Z",
-    "track": null,
-    "vrate": null
+   "eta": "2026-12-26T12:10:00Z",
+   "near": {
+    "iata": "COS",
+    "km": 78,
+    "name": "Colorado Springs"
    },
-   "route": null,
+   "observed": {
+    "alt_ft": 35000,
+    "callsign": "ASA40",
+    "ground": false,
+    "gs_kt": 503,
+    "lat": 38.359,
+    "lon": -105.3884,
+    "source": "adsb.lol",
+    "time": "2026-12-26T09:06:54Z",
+    "track": 95,
+    "vrate": 64
+   },
+   "route": {
+    "destination": {
+     "iata": "JFK",
+     "name": "New York JFK"
+    },
+    "origin": {
+     "iata": "SFO",
+     "name": "San Francisco"
+    },
+    "source": "Virtual Radar Server standing data"
+   },
    "routeCache": {
-    "callsign": "ASA33",
+    "callsign": "ASA40",
     "stops": [
-     {
-      "iata": "JFK",
-      "icao": "KJFK",
-      "lat": 40.639801,
-      "lon": -73.7789,
-      "name": "New York"
-     },
      {
       "iata": "SFO",
       "icao": "KSFO",
       "lat": 37.618999,
       "lon": -122.375,
       "name": "San Francisco"
+     },
+     {
+      "iata": "JFK",
+      "icao": "KJFK",
+      "lat": 40.639801,
+      "lon": -73.7789,
+      "name": "New York"
      }
     ]
    },
    "routeNote": null,
-   "since": "2026-12-26T02:40:07Z",
-   "state": "on_ground"
+   "since": null,
+   "state": "airborne"
   },
   "N970JB": {
    "airport": null,
@@ -19704,55 +20550,30 @@
    "error": null,
    "eta": null,
    "near": {
-    "iata": "BTS",
-    "km": 60,
-    "name": "Bratislava"
+    "iata": "JCL",
+    "km": 83,
+    "name": "České Budějovice"
    },
    "observed": {
-    "alt_ft": 14775,
-    "callsign": "AUA772",
+    "alt_ft": 26850,
+    "callsign": "AUA98N",
     "ground": false,
-    "gs_kt": 328,
-    "lat": 47.684,
-    "lon": 17.5631,
+    "gs_kt": 392,
+    "lat": 48.9729,
+    "lon": 15.5602,
     "source": "adsb.lol",
-    "time": "2026-12-25T11:41:12Z",
-    "track": 292,
-    "vrate": -2432
+    "time": "2026-12-26T09:06:54Z",
+    "track": 336,
+    "vrate": 1088
    },
-   "route": {
-    "destination": {
-     "iata": "VIE",
-     "name": "Vienna"
-    },
-    "origin": {
-     "iata": "SOF",
-     "name": "Sofia"
-    },
-    "source": "Virtual Radar Server standing data"
-   },
+   "route": null,
    "routeCache": {
-    "callsign": "AUA772",
-    "stops": [
-     {
-      "iata": "SOF",
-      "icao": "LBSF",
-      "lat": 42.696693,
-      "lon": 23.411436,
-      "name": "Sofia"
-     },
-     {
-      "iata": "VIE",
-      "icao": "LOWW",
-      "lat": 48.110298,
-      "lon": 16.5697,
-      "name": "Vienna"
-     }
-    ]
+    "callsign": "AUA98N",
+    "stops": []
    },
-   "routeNote": null,
+   "routeNote": "no route listed for this callsign",
    "since": null,
-   "state": "last_seen"
+   "state": "airborne"
   },
   "OE-LBY": {
    "airport": null,
@@ -19811,38 +20632,27 @@
    "state": "last_seen"
   },
   "OE-LBZ": {
-   "airport": null,
+   "airport": {
+    "iata": "HAM",
+    "name": "Hamburg"
+   },
    "basis": "observed",
    "error": null,
    "eta": null,
-   "near": {
-    "iata": "BTS",
-    "km": 49,
-    "name": "Bratislava"
-   },
+   "near": null,
    "observed": {
-    "alt_ft": 13050,
-    "callsign": "AUA796B",
-    "ground": false,
-    "gs_kt": 397,
-    "lat": 47.7596,
-    "lon": 17.456,
+    "alt_ft": 0,
+    "callsign": "AUA22FA",
+    "ground": true,
+    "gs_kt": 15,
+    "lat": 53.6287,
+    "lon": 9.9983,
     "source": "adsb.lol",
-    "time": "2026-12-25T17:57:09Z",
-    "track": 288,
-    "vrate": -2496
+    "time": "2026-12-26T09:06:39Z",
+    "track": null,
+    "vrate": null
    },
-   "route": {
-    "destination": {
-     "iata": "VIE",
-     "name": "Vienna"
-    },
-    "origin": {
-     "iata": "LCA",
-     "name": "Larnaca"
-    },
-    "source": "Virtual Radar Server standing data"
-   },
+   "route": null,
    "routeCache": {
     "callsign": "AUA796B",
     "stops": [
@@ -19863,14 +20673,14 @@
     ]
    },
    "routeNote": null,
-   "since": null,
-   "state": "last_seen"
+   "since": "2026-12-26T09:06:39Z",
+   "state": "on_ground"
   },
   "OE-LPD": {
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": "2026-12-26T05:10:00Z",
+   "eta": null,
    "near": {
     "iata": "VNS",
     "km": 61,
@@ -19920,7 +20730,7 @@
    },
    "routeNote": null,
    "since": null,
-   "state": "airborne"
+   "state": "last_seen"
   },
   "OH-LTO": {
    "airport": null,
@@ -19976,16 +20786,59 @@
   },
   "OH-LVD": {
    "airport": null,
-   "basis": null,
+   "basis": "observed",
    "error": null,
-   "eta": null,
-   "near": null,
-   "observed": null,
-   "route": null,
-   "routeCache": null,
+   "eta": "2026-12-26T10:10:00Z",
+   "near": {
+    "iata": "KUN",
+    "km": 64,
+    "name": "Kaunas"
+   },
+   "observed": {
+    "alt_ft": 39025,
+    "callsign": "FIN9DZ",
+    "ground": false,
+    "gs_kt": 388,
+    "lat": 54.7117,
+    "lon": 23.1811,
+    "source": "adsb.lol",
+    "time": "2026-12-26T09:06:52Z",
+    "track": 10,
+    "vrate": 0
+   },
+   "route": {
+    "destination": {
+     "iata": "HEL",
+     "name": "Helsinki"
+    },
+    "origin": {
+     "iata": "KRK",
+     "name": "Balice"
+    },
+    "source": "Virtual Radar Server standing data"
+   },
+   "routeCache": {
+    "callsign": "FIN9DZ",
+    "stops": [
+     {
+      "iata": "KRK",
+      "icao": "EPKK",
+      "lat": 50.077702,
+      "lon": 19.7848,
+      "name": "Kraków"
+     },
+     {
+      "iata": "HEL",
+      "icao": "EFHK",
+      "lat": 60.3172,
+      "lon": 24.963301,
+      "name": "Helsinki"
+     }
+    ]
+   },
    "routeNote": null,
    "since": null,
-   "state": "unknown"
+   "state": "airborne"
   },
   "OH-LWL": {
    "airport": null,
@@ -20047,91 +20900,80 @@
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": null,
+   "eta": "2026-12-26T09:50:00Z",
    "near": {
-    "iata": "GOA",
-    "km": 2,
-    "name": "Genova"
+    "iata": "FNC",
+    "km": 220,
+    "name": "Funchal"
    },
    "observed": {
-    "alt_ft": 38025,
-    "callsign": "BEL3SG",
+    "alt_ft": 37000,
+    "callsign": "BEL9MT",
     "ground": false,
-    "gs_kt": 399,
-    "lat": 44.3924,
-    "lon": 8.8256,
+    "gs_kt": 492,
+    "lat": 32.3903,
+    "lon": -14.4523,
     "source": "adsb.lol",
-    "time": "2026-12-25T17:57:09Z",
-    "track": 324,
+    "time": "2026-12-26T09:06:54Z",
+    "track": 214,
     "vrate": 0
    },
    "route": {
     "destination": {
-     "iata": "BRU",
-     "name": "Zaventem"
+     "iata": "TFS",
+     "name": "Tenerife"
     },
     "origin": {
-     "iata": "FCO",
-     "name": "Rome"
+     "iata": "BRU",
+     "name": "Zaventem"
     },
     "source": "Virtual Radar Server standing data"
    },
    "routeCache": {
-    "callsign": "BEL3SG",
+    "callsign": "BEL9MT",
     "stops": [
-     {
-      "iata": "FCO",
-      "icao": "LIRF",
-      "lat": 41.804501,
-      "lon": 12.2508,
-      "name": "Rome"
-     },
      {
       "iata": "BRU",
       "icao": "EBBR",
       "lat": 50.901402,
       "lon": 4.48444,
       "name": "Brussels"
+     },
+     {
+      "iata": "TFS",
+      "icao": "GCTS",
+      "lat": 28.0445,
+      "lon": -16.5725,
+      "name": "Tenerife Island"
      }
     ]
    },
    "routeNote": null,
    "since": null,
-   "state": "last_seen"
+   "state": "airborne"
   },
   "OO-SNM": {
-   "airport": null,
+   "airport": {
+    "iata": "BRU",
+    "name": "Zaventem"
+   },
    "basis": "observed",
    "error": null,
    "eta": null,
-   "near": {
-    "iata": "FRA",
-    "km": 72,
-    "name": "Frankfurt"
-   },
+   "near": null,
    "observed": {
-    "alt_ft": 38025,
-    "callsign": "BEL4WF",
-    "ground": false,
-    "gs_kt": 422,
-    "lat": 50.1741,
-    "lon": 9.5355,
+    "alt_ft": 0,
+    "callsign": "BEL6NY",
+    "ground": true,
+    "gs_kt": 0,
+    "lat": 50.9035,
+    "lon": 4.4843,
     "source": "adsb.lol",
-    "time": "2026-12-25T17:57:09Z",
-    "track": 287,
-    "vrate": 0
+    "time": "2026-12-26T09:06:54Z",
+    "track": 155,
+    "vrate": null
    },
-   "route": {
-    "destination": {
-     "iata": "BRU",
-     "name": "Zaventem"
-    },
-    "origin": {
-     "iata": "BUD",
-     "name": "Budapest"
-    },
-    "source": "Virtual Radar Server standing data"
-   },
+   "route": null,
    "routeCache": {
     "callsign": "BEL4WF",
     "stops": [
@@ -20152,35 +20994,35 @@
     ]
    },
    "routeNote": null,
-   "since": null,
-   "state": "last_seen"
+   "since": "2026-12-26T09:06:54Z",
+   "state": "on_ground"
   },
   "OO-SNO": {
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": null,
+   "eta": "2026-12-26T10:25:00Z",
    "near": {
-    "iata": "BOD",
-    "km": 167,
-    "name": "Bordeaux"
+    "iata": "ORY",
+    "km": 19,
+    "name": "Paris"
    },
    "observed": {
-    "alt_ft": 37000,
-    "callsign": "BEL6EP",
+    "alt_ft": 33000,
+    "callsign": "BEL7FP",
     "ground": false,
-    "gs_kt": 458,
-    "lat": 45.9511,
-    "lon": 0.6973,
+    "gs_kt": 412,
+    "lat": 48.8308,
+    "lon": 2.5597,
     "source": "adsb.lol",
-    "time": "2026-12-25T11:41:12Z",
-    "track": 209,
+    "time": "2026-12-26T09:06:54Z",
+    "track": 202,
     "vrate": 0
    },
    "route": {
     "destination": {
-     "iata": "AGP",
-     "name": "Málaga"
+     "iata": "BCN",
+     "name": "Barcelona"
     },
     "origin": {
      "iata": "BRU",
@@ -20189,7 +21031,7 @@
     "source": "Virtual Radar Server standing data"
    },
    "routeCache": {
-    "callsign": "BEL6EP",
+    "callsign": "BEL7FP",
     "stops": [
      {
       "iata": "BRU",
@@ -20199,17 +21041,17 @@
       "name": "Brussels"
      },
      {
-      "iata": "AGP",
-      "icao": "LEMG",
-      "lat": 36.6749,
-      "lon": -4.49911,
-      "name": "Málaga"
+      "iata": "BCN",
+      "icao": "LEBL",
+      "lat": 41.2971,
+      "lon": 2.07846,
+      "name": "Barcelona"
      }
     ]
    },
    "routeNote": null,
    "since": null,
-   "state": "last_seen"
+   "state": "airborne"
   },
   "OO-SNP": {
    "airport": null,
@@ -20217,21 +21059,21 @@
    "error": null,
    "eta": null,
    "near": {
-    "iata": "BCN",
-    "km": 4,
-    "name": "Barcelona"
+    "iata": "BRU",
+    "km": 6,
+    "name": "Zaventem"
    },
    "observed": {
-    "alt_ft": 1150,
-    "callsign": "BEL6CT",
+    "alt_ft": 300,
+    "callsign": "BEL9DN",
     "ground": false,
-    "gs_kt": 168,
-    "lat": 41.265,
-    "lon": 2.0582,
+    "gs_kt": 132,
+    "lat": 50.908,
+    "lon": 4.5626,
     "source": "adsb.lol",
-    "time": "2026-12-25T11:41:12Z",
-    "track": 192,
-    "vrate": 1536
+    "time": "2026-12-26T09:06:54Z",
+    "track": 250,
+    "vrate": -704
    },
    "route": {
     "destination": {
@@ -20239,20 +21081,20 @@
      "name": "Zaventem"
     },
     "origin": {
-     "iata": "BCN",
-     "name": "Barcelona"
+     "iata": "FRA",
+     "name": "Frankfurt"
     },
     "source": "Virtual Radar Server standing data"
    },
    "routeCache": {
-    "callsign": "BEL6CT",
+    "callsign": "BEL9DN",
     "stops": [
      {
-      "iata": "BCN",
-      "icao": "LEBL",
-      "lat": 41.2971,
-      "lon": 2.07846,
-      "name": "Barcelona"
+      "iata": "FRA",
+      "icao": "EDDF",
+      "lat": 50.026402,
+      "lon": 8.54313,
+      "name": "Frankfurt-am-Main"
      },
      {
       "iata": "BRU",
@@ -20265,20 +21107,63 @@
    },
    "routeNote": null,
    "since": null,
-   "state": "last_seen"
+   "state": "airborne"
   },
   "OO-SNQ": {
    "airport": null,
-   "basis": null,
+   "basis": "observed",
    "error": null,
    "eta": null,
-   "near": null,
-   "observed": null,
-   "route": null,
-   "routeCache": null,
+   "near": {
+    "iata": "BRU",
+    "km": 17,
+    "name": "Zaventem"
+   },
+   "observed": {
+    "alt_ft": 2375,
+    "callsign": "BEL7DD",
+    "ground": false,
+    "gs_kt": 184,
+    "lat": 50.943,
+    "lon": 4.7203,
+    "source": "adsb.lol",
+    "time": "2026-12-26T09:06:54Z",
+    "track": 255,
+    "vrate": -960
+   },
+   "route": {
+    "destination": {
+     "iata": "BRU",
+     "name": "Zaventem"
+    },
+    "origin": {
+     "iata": "MUC",
+     "name": "Munich"
+    },
+    "source": "Virtual Radar Server standing data"
+   },
+   "routeCache": {
+    "callsign": "BEL7DD",
+    "stops": [
+     {
+      "iata": "MUC",
+      "icao": "EDDM",
+      "lat": 48.353802,
+      "lon": 11.7861,
+      "name": "Munich"
+     },
+     {
+      "iata": "BRU",
+      "icao": "EBBR",
+      "lat": 50.901402,
+      "lon": 4.48444,
+      "name": "Brussels"
+     }
+    ]
+   },
    "routeNote": null,
    "since": null,
-   "state": "unknown"
+   "state": "airborne"
   },
   "P2-PGA": {
    "airport": null,
@@ -20307,31 +21192,60 @@
    "state": "unknown"
   },
   "PH-BXO": {
-   "airport": {
-    "iata": "ATH",
-    "name": "Spata-Artemida"
-   },
+   "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": null,
-   "near": null,
-   "observed": {
-    "alt_ft": 0,
-    "callsign": "KLM92Y",
-    "ground": true,
-    "gs_kt": 0,
-    "lat": 37.9264,
-    "lon": 23.9252,
-    "source": "adsb.fi",
-    "time": "2026-12-25T11:41:10Z",
-    "track": null,
-    "vrate": null
+   "eta": "2026-12-26T10:05:00Z",
+   "near": {
+    "iata": "NRN",
+    "km": 59,
+    "name": "Weeze"
    },
-   "route": null,
-   "routeCache": null,
+   "observed": {
+    "alt_ft": 19175,
+    "callsign": "KLM29A",
+    "ground": false,
+    "gs_kt": 370,
+    "lat": 51.974,
+    "lon": 5.5284,
+    "source": "adsb.lol",
+    "time": "2026-12-26T09:06:54Z",
+    "track": 134,
+    "vrate": 2624
+   },
+   "route": {
+    "destination": {
+     "iata": "ZRH",
+     "name": "Zurich"
+    },
+    "origin": {
+     "iata": "AMS",
+     "name": "Amsterdam"
+    },
+    "source": "Virtual Radar Server standing data"
+   },
+   "routeCache": {
+    "callsign": "KLM29A",
+    "stops": [
+     {
+      "iata": "AMS",
+      "icao": "EHAM",
+      "lat": 52.308601,
+      "lon": 4.76389,
+      "name": "Amsterdam"
+     },
+     {
+      "iata": "ZRH",
+      "icao": "LSZH",
+      "lat": 47.464699,
+      "lon": 8.54917,
+      "name": "Zürich"
+     }
+    ]
+   },
    "routeNote": null,
-   "since": "2026-12-25T11:41:10Z",
-   "state": "on_ground"
+   "since": null,
+   "state": "airborne"
   },
   "PH-EZX": {
    "airport": null,
@@ -20613,16 +21527,59 @@
   },
   "PK-GPY": {
    "airport": null,
-   "basis": null,
+   "basis": "observed",
    "error": null,
-   "eta": null,
-   "near": null,
-   "observed": null,
-   "route": null,
-   "routeCache": null,
+   "eta": "2026-12-26T10:45:00Z",
+   "near": {
+    "iata": "BWN",
+    "km": 206,
+    "name": "Bandar Seri Begawan"
+   },
+   "observed": {
+    "alt_ft": 36000,
+    "callsign": "GIA875",
+    "ground": false,
+    "gs_kt": 482,
+    "lat": 3.2771,
+    "lon": 114.1128,
+    "source": "adsb.fi",
+    "time": "2026-12-26T09:06:34Z",
+    "track": 211,
+    "vrate": 0
+   },
+   "route": {
+    "destination": {
+     "iata": "CGK",
+     "name": "Jakarta"
+    },
+    "origin": {
+     "iata": "HND",
+     "name": "Haneda"
+    },
+    "source": "Virtual Radar Server standing data"
+   },
+   "routeCache": {
+    "callsign": "GIA875",
+    "stops": [
+     {
+      "iata": "HND",
+      "icao": "RJTT",
+      "lat": 35.552299,
+      "lon": 139.779999,
+      "name": "Tokyo"
+     },
+     {
+      "iata": "CGK",
+      "icao": "WIII",
+      "lat": -6.12557,
+      "lon": 106.655998,
+      "name": "Jakarta"
+     }
+    ]
+   },
    "routeNote": null,
    "since": null,
-   "state": "unknown"
+   "state": "airborne"
   },
   "PK-GQI": {
    "airport": null,
@@ -20684,7 +21641,7 @@
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": "2026-12-26T03:25:00Z",
+   "eta": null,
    "near": {
     "iata": "SRG",
     "km": 33,
@@ -20734,7 +21691,7 @@
    },
    "routeNote": null,
    "since": null,
-   "state": "airborne"
+   "state": "last_seen"
   },
   "PK-LHY": {
    "airport": null,
@@ -20850,57 +21807,57 @@
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": null,
+   "eta": "2026-12-26T10:10:00Z",
    "near": {
-    "iata": "HOG",
-    "km": 32,
-    "name": "Holguin"
+    "iata": "FOR",
+    "km": 197,
+    "name": "Fortaleza"
    },
    "observed": {
-    "alt_ft": 40000,
-    "callsign": "AZU8708",
+    "alt_ft": 41000,
+    "callsign": "AZU8711",
     "ground": false,
-    "gs_kt": 444,
-    "lat": 20.4976,
-    "lon": -76.3137,
+    "gs_kt": 482,
+    "lat": -3.5796,
+    "lon": -40.2982,
     "source": "adsb.lol",
-    "time": "2026-12-25T22:44:39Z",
-    "track": 331,
-    "vrate": -64
+    "time": "2026-12-26T09:06:45Z",
+    "track": 132,
+    "vrate": 0
    },
    "route": {
     "destination": {
-     "iata": "MCO",
-     "name": "Orlando"
+     "iata": "REC",
+     "name": "Recife"
     },
     "origin": {
-     "iata": "VCP",
-     "name": "Campinas"
+     "iata": "MCO",
+     "name": "Orlando"
     },
     "source": "Virtual Radar Server standing data"
    },
    "routeCache": {
-    "callsign": "AZU8708",
+    "callsign": "AZU8711",
     "stops": [
-     {
-      "iata": "VCP",
-      "icao": "SBKP",
-      "lat": -23.007401,
-      "lon": -47.134499,
-      "name": "Campinas"
-     },
      {
       "iata": "MCO",
       "icao": "KMCO",
       "lat": 28.429399,
       "lon": -81.308998,
       "name": "Orlando"
+     },
+     {
+      "iata": "REC",
+      "icao": "SBRF",
+      "lat": -8.12649,
+      "lon": -34.923599,
+      "name": "Recife"
      }
     ]
    },
    "routeNote": null,
    "since": null,
-   "state": "last_seen"
+   "state": "airborne"
   },
   "PR-GUM": {
    "airport": null,
@@ -21060,23 +22017,23 @@
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": null,
+   "eta": "2026-12-26T09:45:00Z",
    "near": {
-    "iata": "GRU",
-    "km": 20,
-    "name": "São Paulo"
+    "iata": "CNF",
+    "km": 101,
+    "name": "Belo Horizonte"
    },
    "observed": {
-    "alt_ft": 5375,
-    "callsign": "GLO1487",
+    "alt_ft": 38000,
+    "callsign": "GLO1581",
     "ground": false,
-    "gs_kt": 196,
-    "lat": -23.3621,
-    "lon": -46.285,
+    "gs_kt": 459,
+    "lat": -20.2201,
+    "lon": -44.7112,
     "source": "adsb.lol",
-    "time": "2026-12-25T22:44:41Z",
-    "track": 231,
-    "vrate": -832
+    "time": "2026-12-26T09:06:54Z",
+    "track": 205,
+    "vrate": 0
    },
    "route": {
     "destination": {
@@ -21084,20 +22041,20 @@
      "name": "São Paulo"
     },
     "origin": {
-     "iata": "CNF",
-     "name": "Belo Horizonte"
+     "iata": "JDO",
+     "name": "Juazeiro Do Norte"
     },
     "source": "Virtual Radar Server standing data"
    },
    "routeCache": {
-    "callsign": "GLO1487",
+    "callsign": "GLO1581",
     "stops": [
      {
-      "iata": "CNF",
-      "icao": "SBCF",
-      "lat": -19.624443,
-      "lon": -43.971943,
-      "name": "Belo Horizonte"
+      "iata": "JDO",
+      "icao": "SBJU",
+      "lat": -7.21896,
+      "lon": -39.2701,
+      "name": "Juazeiro Do Norte"
      },
      {
       "iata": "GRU",
@@ -21110,7 +22067,7 @@
    },
    "routeNote": null,
    "since": null,
-   "state": "last_seen"
+   "state": "airborne"
   },
   "PR-GXR": {
    "airport": null,
@@ -21174,7 +22131,7 @@
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": "2026-12-26T03:05:00Z",
+   "eta": null,
    "near": {
     "iata": "CGH",
     "km": 165,
@@ -21224,13 +22181,13 @@
    },
    "routeNote": null,
    "since": null,
-   "state": "airborne"
+   "state": "last_seen"
   },
   "PR-XBG": {
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": "2026-12-26T04:40:00Z",
+   "eta": null,
    "near": {
     "iata": "CGH",
     "km": 121,
@@ -21280,7 +22237,7 @@
    },
    "routeNote": null,
    "since": null,
-   "state": "airborne"
+   "state": "last_seen"
   },
   "PR-YJE": {
    "airport": null,
@@ -21398,57 +22355,57 @@
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": null,
+   "eta": "2026-12-26T11:15:00Z",
    "near": {
-    "iata": "POA",
-    "km": 77,
-    "name": "Porto Alegre"
+    "iata": "SSA",
+    "km": 382,
+    "name": "Salvador"
    },
    "observed": {
-    "alt_ft": 5975,
-    "callsign": "AZU2732",
+    "alt_ft": 38025,
+    "callsign": "AZU2269",
     "ground": false,
-    "gs_kt": 253,
-    "lat": -29.3288,
-    "lon": -50.9495,
+    "gs_kt": 426,
+    "lat": -10.3636,
+    "lon": -40.6774,
     "source": "adsb.lol",
-    "time": "2026-12-25T17:57:09Z",
-    "track": 96,
-    "vrate": -128
+    "time": "2026-12-26T09:06:10Z",
+    "track": 199,
+    "vrate": 0
    },
    "route": {
     "destination": {
-     "iata": "CXJ",
-     "name": "Caxias Do Sul"
-    },
-    "origin": {
      "iata": "VCP",
      "name": "Campinas"
+    },
+    "origin": {
+     "iata": "FOR",
+     "name": "Fortaleza"
     },
     "source": "Virtual Radar Server standing data"
    },
    "routeCache": {
-    "callsign": "AZU2732",
+    "callsign": "AZU2269",
     "stops": [
+     {
+      "iata": "FOR",
+      "icao": "SBFZ",
+      "lat": -3.77628,
+      "lon": -38.5326,
+      "name": "Fortaleza"
+     },
      {
       "iata": "VCP",
       "icao": "SBKP",
       "lat": -23.007401,
       "lon": -47.134499,
       "name": "Campinas"
-     },
-     {
-      "iata": "CXJ",
-      "icao": "SBCX",
-      "lat": -29.1971,
-      "lon": -51.1875,
-      "name": "Caxias Do Sul"
      }
     ]
    },
    "routeNote": null,
    "since": null,
-   "state": "last_seen"
+   "state": "airborne"
   },
   "PR-YSK": {
    "airport": null,
@@ -21566,51 +22523,51 @@
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": "2026-12-26T03:00:00Z",
+   "eta": "2026-12-26T09:35:00Z",
    "near": {
-    "iata": "NVT",
-    "km": 54,
-    "name": "Navegantes"
+    "iata": "CWB",
+    "km": 87,
+    "name": "Curitiba"
    },
    "observed": {
-    "alt_ft": 16875,
-    "callsign": "AZU4368",
+    "alt_ft": 37000,
+    "callsign": "AZU4657",
     "ground": false,
-    "gs_kt": 330,
-    "lat": -26.7921,
-    "lon": -48.1111,
+    "gs_kt": 472,
+    "lat": -25.1233,
+    "lon": -48.4386,
     "source": "adsb.lol",
-    "time": "2026-12-26T02:40:08Z",
-    "track": 191,
-    "vrate": -1536
+    "time": "2026-12-26T09:06:47Z",
+    "track": 5,
+    "vrate": -64
    },
    "route": {
     "destination": {
-     "iata": "FLN",
-     "name": "Florianópolis"
-    },
-    "origin": {
      "iata": "VCP",
      "name": "Campinas"
+    },
+    "origin": {
+     "iata": "FLN",
+     "name": "Florianópolis"
     },
     "source": "Virtual Radar Server standing data"
    },
    "routeCache": {
-    "callsign": "AZU4368",
+    "callsign": "AZU4657",
     "stops": [
-     {
-      "iata": "VCP",
-      "icao": "SBKP",
-      "lat": -23.007401,
-      "lon": -47.134499,
-      "name": "Campinas"
-     },
      {
       "iata": "FLN",
       "icao": "SBFL",
       "lat": -27.670279,
       "lon": -48.552502,
       "name": "Florianópolis"
+     },
+     {
+      "iata": "VCP",
+      "icao": "SBKP",
+      "lat": -23.007401,
+      "lon": -47.134499,
+      "name": "Campinas"
      }
     ]
    },
@@ -21840,7 +22797,7 @@
    },
    "routeNote": "no route listed for this callsign",
    "since": null,
-   "state": "airborne"
+   "state": "last_seen"
   },
   "RA-73299": {
    "airport": null,
@@ -21938,7 +22895,7 @@
    },
    "routeNote": "no position to check the listed route against",
    "since": null,
-   "state": "airborne"
+   "state": "last_seen"
   },
   "RA-73404": {
    "airport": null,
@@ -22020,7 +22977,7 @@
    },
    "routeNote": null,
    "since": null,
-   "state": "airborne"
+   "state": "last_seen"
   },
   "RA-73749": {
    "airport": null,
@@ -22094,51 +23051,51 @@
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": "2026-12-26T03:20:00Z",
+   "eta": "2026-12-26T13:30:00Z",
    "near": {
-    "iata": "SYO",
-    "km": 76,
-    "name": "Shonai"
+    "iata": "AXT",
+    "km": 54,
+    "name": "Akita"
    },
    "observed": {
-    "alt_ft": 39000,
-    "callsign": "PAL406",
+    "alt_ft": 40000,
+    "callsign": "PAL405",
     "ground": false,
-    "gs_kt": 535,
-    "lat": 38.6934,
-    "lon": 138.9282,
+    "gs_kt": 432,
+    "lat": 39.9248,
+    "lon": 139.7314,
     "source": "adsb.lol",
-    "time": "2026-12-26T02:40:08Z",
-    "track": 33,
+    "time": "2026-12-26T09:06:54Z",
+    "track": 199,
     "vrate": 0
    },
    "route": {
     "destination": {
-     "iata": "CTS",
-     "name": "Sapporo"
-    },
-    "origin": {
      "iata": "MNL",
      "name": "Manila"
+    },
+    "origin": {
+     "iata": "CTS",
+     "name": "Sapporo"
     },
     "source": "Virtual Radar Server standing data"
    },
    "routeCache": {
-    "callsign": "PAL406",
+    "callsign": "PAL405",
     "stops": [
-     {
-      "iata": "MNL",
-      "icao": "RPLL",
-      "lat": 14.5086,
-      "lon": 121.019997,
-      "name": "Manila"
-     },
      {
       "iata": "CTS",
       "icao": "RJCC",
       "lat": 42.7752,
       "lon": 141.692001,
       "name": "Chitose / Tomakomai"
+     },
+     {
+      "iata": "MNL",
+      "icao": "RPLL",
+      "lat": 14.5086,
+      "lon": 121.019997,
+      "name": "Manila"
      }
     ]
    },
@@ -22206,57 +23163,57 @@
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": null,
+   "eta": "2026-12-26T09:40:00Z",
    "near": {
-    "iata": "AGP",
-    "km": 137,
-    "name": "Málaga"
+    "iata": "BRE",
+    "km": 30,
+    "name": "Bremen"
    },
    "observed": {
-    "alt_ft": 23250,
-    "callsign": "NSZ1NW",
+    "alt_ft": 39000,
+    "callsign": "NSZ5070",
     "ground": false,
-    "gs_kt": 422,
-    "lat": 37.4521,
-    "lon": -3.2962,
+    "gs_kt": 467,
+    "lat": 53.0065,
+    "lon": 9.2353,
     "source": "adsb.lol",
-    "time": "2026-12-25T22:44:38Z",
-    "track": 223,
-    "vrate": -2048
+    "time": "2026-12-26T09:06:54Z",
+    "track": 44,
+    "vrate": 0
    },
    "route": {
     "destination": {
-     "iata": "AGP",
-     "name": "Málaga"
+     "iata": "CPH",
+     "name": "Copenhagen"
     },
     "origin": {
-     "iata": "NYO",
-     "name": "Nyköping"
+     "iata": "AGP",
+     "name": "Málaga"
     },
     "source": "Virtual Radar Server standing data"
    },
    "routeCache": {
-    "callsign": "NSZ1NW",
+    "callsign": "NSZ5070",
     "stops": [
-     {
-      "iata": "NYO",
-      "icao": "ESKN",
-      "lat": 58.788601,
-      "lon": 16.912201,
-      "name": "Stockholm / Nyköping"
-     },
      {
       "iata": "AGP",
       "icao": "LEMG",
       "lat": 36.6749,
       "lon": -4.49911,
       "name": "Málaga"
+     },
+     {
+      "iata": "CPH",
+      "icao": "EKCH",
+      "lat": 55.617901,
+      "lon": 12.656,
+      "name": "Copenhagen"
      }
     ]
    },
    "routeNote": null,
    "since": null,
-   "state": "last_seen"
+   "state": "airborne"
   },
   "SE-RXB": {
    "airport": {
@@ -22331,47 +23288,115 @@
   },
   "SP-LVG": {
    "airport": null,
-   "basis": null,
+   "basis": "observed",
    "error": null,
-   "eta": null,
-   "near": null,
-   "observed": null,
-   "route": null,
-   "routeCache": null,
+   "eta": "2026-12-26T11:05:00Z",
+   "near": {
+    "iata": "KGS",
+    "km": 75,
+    "name": "Kos Island"
+   },
+   "observed": {
+    "alt_ft": 35000,
+    "callsign": "LOT6689",
+    "ground": false,
+    "gs_kt": 448,
+    "lat": 36.6522,
+    "lon": 26.2696,
+    "source": "adsb.lol",
+    "time": "2026-12-26T09:06:48Z",
+    "track": 162,
+    "vrate": 0
+   },
+   "route": {
+    "destination": {
+     "iata": "RMF",
+     "name": "Marsa Alam"
+    },
+    "origin": {
+     "iata": "WAW",
+     "name": "Warsaw"
+    },
+    "source": "Virtual Radar Server standing data"
+   },
+   "routeCache": {
+    "callsign": "LOT6689",
+    "stops": [
+     {
+      "iata": "WAW",
+      "icao": "EPWA",
+      "lat": 52.165699,
+      "lon": 20.9671,
+      "name": "Warsaw"
+     },
+     {
+      "iata": "RMF",
+      "icao": "HEMA",
+      "lat": 25.5571,
+      "lon": 34.583698,
+      "name": "Marsa Alam"
+     }
+    ]
+   },
    "routeNote": null,
    "since": null,
-   "state": "unknown"
+   "state": "airborne"
   },
   "SP-LVK": {
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": null,
+   "eta": "2026-12-26T09:40:00Z",
    "near": {
-    "iata": "LCJ",
-    "km": 99,
-    "name": "Łódź"
+    "iata": "SZZ",
+    "km": 62,
+    "name": "Szczecin"
    },
    "observed": {
-    "alt_ft": 23550,
-    "callsign": "LOT1149",
+    "alt_ft": 38000,
+    "callsign": "LOT4NC",
     "ground": false,
-    "gs_kt": 438,
-    "lat": 51.0558,
-    "lon": 20.3371,
+    "gs_kt": 397,
+    "lat": 53.0741,
+    "lon": 14.5395,
     "source": "adsb.lol",
-    "time": "2026-12-25T22:44:41Z",
-    "track": 166,
-    "vrate": 1216
+    "time": "2026-12-26T09:06:54Z",
+    "track": 285,
+    "vrate": 0
    },
-   "route": null,
+   "route": {
+    "destination": {
+     "iata": "HAM",
+     "name": "Hamburg"
+    },
+    "origin": {
+     "iata": "WAW",
+     "name": "Warsaw"
+    },
+    "source": "Virtual Radar Server standing data"
+   },
    "routeCache": {
-    "callsign": "LOT1149",
-    "stops": []
+    "callsign": "LOT4NC",
+    "stops": [
+     {
+      "iata": "WAW",
+      "icao": "EPWA",
+      "lat": 52.165699,
+      "lon": 20.9671,
+      "name": "Warsaw"
+     },
+     {
+      "iata": "HAM",
+      "icao": "EDDH",
+      "lat": 53.630402,
+      "lon": 9.98823,
+      "name": "Hamburg"
+     }
+    ]
    },
-   "routeNote": "no route listed for this callsign",
+   "routeNote": null,
    "since": null,
-   "state": "last_seen"
+   "state": "airborne"
   },
   "SP-LVL": {
    "airport": null,
@@ -22388,16 +23413,31 @@
   },
   "SU-BQM": {
    "airport": null,
-   "basis": null,
+   "basis": "observed",
    "error": null,
    "eta": null,
-   "near": null,
-   "observed": null,
+   "near": {
+    "iata": "CHQ",
+    "km": 193,
+    "name": "Souda"
+   },
+   "observed": {
+    "alt_ft": null,
+    "callsign": null,
+    "ground": false,
+    "gs_kt": null,
+    "lat": 35.8003,
+    "lon": 22.0413,
+    "source": "adsb.fi",
+    "time": "2026-12-26T09:02:10Z",
+    "track": null,
+    "vrate": null
+   },
    "route": null,
    "routeCache": null,
-   "routeNote": null,
+   "routeNote": "no callsign",
    "since": null,
-   "state": "unknown"
+   "state": "airborne"
   },
   "SU-BQN": {
    "airport": null,
@@ -22427,16 +23467,49 @@
   },
   "SU-GCZ": {
    "airport": null,
-   "basis": null,
+   "basis": "observed",
    "error": null,
    "eta": null,
-   "near": null,
-   "observed": null,
+   "near": {
+    "iata": "DEB",
+    "km": 71,
+    "name": "Debrecen"
+   },
+   "observed": {
+    "alt_ft": 34025,
+    "callsign": "MSR729",
+    "ground": false,
+    "gs_kt": 400,
+    "lat": 47.8473,
+    "lon": 22.3946,
+    "source": "adsb.lol",
+    "time": "2026-12-26T09:06:54Z",
+    "track": 329,
+    "vrate": 0
+   },
    "route": null,
-   "routeCache": null,
-   "routeNote": null,
+   "routeCache": {
+    "callsign": "MSR729",
+    "stops": [
+     {
+      "iata": "CAI",
+      "icao": "HECA",
+      "lat": 30.121901,
+      "lon": 31.4056,
+      "name": "Cairo"
+     },
+     {
+      "iata": "DME",
+      "icao": "UUDD",
+      "lat": 55.408798,
+      "lon": 37.9063,
+      "name": "Moscow"
+     }
+    ]
+   },
+   "routeNote": "listed route does not fit the heading",
    "since": null,
-   "state": "unknown"
+   "state": "airborne"
   },
   "SU-GGB": {
    "airport": null,
@@ -22578,28 +23651,28 @@
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": null,
+   "eta": "2026-12-26T10:30:00Z",
    "near": {
-    "iata": "SCO",
-    "km": 101,
-    "name": "Aktau"
+    "iata": "ZAG",
+    "km": 59,
+    "name": "Velika Gorica"
    },
    "observed": {
-    "alt_ft": 37000,
-    "callsign": "THY354",
+    "alt_ft": 36000,
+    "callsign": "THY8VK",
     "ground": false,
-    "gs_kt": 422,
-    "lat": 43.5219,
-    "lon": 52.2615,
+    "gs_kt": 460,
+    "lat": 46.2519,
+    "lon": 15.8725,
     "source": "adsb.lol",
-    "time": "2026-12-25T17:56:55Z",
-    "track": 51,
+    "time": "2026-12-26T09:06:54Z",
+    "track": 294,
     "vrate": 0
    },
    "route": {
     "destination": {
-     "iata": "NQZ",
-     "name": "Astana"
+     "iata": "CDG",
+     "name": "Paris CDG"
     },
     "origin": {
      "iata": "IST",
@@ -22608,7 +23681,7 @@
     "source": "Virtual Radar Server standing data"
    },
    "routeCache": {
-    "callsign": "THY354",
+    "callsign": "THY8VK",
     "stops": [
      {
       "iata": "IST",
@@ -22618,17 +23691,17 @@
       "name": "Istanbul"
      },
      {
-      "iata": "NQZ",
-      "icao": "UACC",
-      "lat": 51.022202,
-      "lon": 71.466904,
-      "name": "Astana"
+      "iata": "CDG",
+      "icao": "LFPG",
+      "lat": 49.012798,
+      "lon": 2.55,
+      "name": "Paris"
      }
     ]
    },
    "routeNote": null,
    "since": null,
-   "state": "last_seen"
+   "state": "airborne"
   },
   "TC-JPK": {
    "airport": null,
@@ -22892,57 +23965,57 @@
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": null,
+   "eta": "2026-12-26T11:40:00Z",
    "near": {
-    "iata": "WAW",
-    "km": 107,
-    "name": "Warsaw"
+    "iata": "BOJ",
+    "km": 13,
+    "name": "Burgas"
    },
    "observed": {
-    "alt_ft": 21375,
-    "callsign": "THY15R",
+    "alt_ft": 26025,
+    "callsign": "THY1HZ",
     "ground": false,
-    "gs_kt": 478,
-    "lat": 51.2092,
-    "lon": 20.7882,
+    "gs_kt": 454,
+    "lat": 42.6288,
+    "lon": 27.6571,
     "source": "adsb.lol",
-    "time": "2026-12-25T17:57:09Z",
-    "track": 165,
-    "vrate": 1536
+    "time": "2026-12-26T09:06:54Z",
+    "track": 323,
+    "vrate": 0
    },
    "route": {
     "destination": {
-     "iata": "IST",
-     "name": "Istanbul"
+     "iata": "BRU",
+     "name": "Zaventem"
     },
     "origin": {
-     "iata": "WAW",
-     "name": "Warsaw"
+     "iata": "IST",
+     "name": "Istanbul"
     },
     "source": "Virtual Radar Server standing data"
    },
    "routeCache": {
-    "callsign": "THY15R",
+    "callsign": "THY1HZ",
     "stops": [
-     {
-      "iata": "WAW",
-      "icao": "EPWA",
-      "lat": 52.165699,
-      "lon": 20.9671,
-      "name": "Warsaw"
-     },
      {
       "iata": "IST",
       "icao": "LTFM",
       "lat": 41.263889,
       "lon": 28.705556,
       "name": "Istanbul"
+     },
+     {
+      "iata": "BRU",
+      "icao": "EBBR",
+      "lat": 50.901402,
+      "lon": 4.48444,
+      "name": "Brussels"
      }
     ]
    },
    "routeNote": null,
    "since": null,
-   "state": "last_seen"
+   "state": "airborne"
   },
   "TC-JRP": {
    "airport": null,
@@ -22961,79 +24034,79 @@
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": null,
+   "eta": "2026-12-26T11:45:00Z",
    "near": {
-    "iata": "LYS",
-    "km": 109,
-    "name": "Colombier-Saugnieu"
+    "iata": "BOJ",
+    "km": 82,
+    "name": "Burgas"
    },
    "observed": {
-    "alt_ft": 33950,
-    "callsign": "THY5TC",
+    "alt_ft": 20550,
+    "callsign": "THY7TH",
     "ground": false,
-    "gs_kt": 440,
-    "lat": 45.0166,
-    "lon": 6.0559,
+    "gs_kt": 418,
+    "lat": 41.9826,
+    "lon": 28.1107,
     "source": "adsb.lol",
-    "time": "2026-12-25T17:57:09Z",
-    "track": 90,
-    "vrate": 256
+    "time": "2026-12-26T09:06:54Z",
+    "track": 315,
+    "vrate": 2176
    },
    "route": {
     "destination": {
-     "iata": "IST",
-     "name": "Istanbul"
+     "iata": "DUS",
+     "name": "Düsseldorf"
     },
     "origin": {
-     "iata": "BOD",
-     "name": "Bordeaux"
+     "iata": "IST",
+     "name": "Istanbul"
     },
     "source": "Virtual Radar Server standing data"
    },
    "routeCache": {
-    "callsign": "THY5TC",
+    "callsign": "THY7TH",
     "stops": [
-     {
-      "iata": "BOD",
-      "icao": "LFBD",
-      "lat": 44.8283,
-      "lon": -0.715556,
-      "name": "Bordeaux"
-     },
      {
       "iata": "IST",
       "icao": "LTFM",
       "lat": 41.263889,
       "lon": 28.705556,
       "name": "Istanbul"
+     },
+     {
+      "iata": "DUS",
+      "icao": "EDDL",
+      "lat": 51.289501,
+      "lon": 6.76678,
+      "name": "Düsseldorf"
      }
     ]
    },
    "routeNote": null,
    "since": null,
-   "state": "last_seen"
+   "state": "airborne"
   },
   "TC-JRY": {
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": null,
+   "eta": "2026-12-26T09:25:00Z",
    "near": {
-    "iata": "FDH",
-    "km": 37,
-    "name": "Friedrichshafen"
+    "iata": "IST",
+    "km": 102,
+    "name": "Istanbul"
    },
    "observed": {
-    "alt_ft": 21825,
-    "callsign": "THY4LW",
+    "alt_ft": 20225,
+    "callsign": "THY1SQ",
     "ground": false,
-    "gs_kt": 426,
-    "lat": 47.3932,
-    "lon": 9.7734,
+    "gs_kt": 311,
+    "lat": 41.4308,
+    "lon": 27.5282,
     "source": "adsb.lol",
-    "time": "2026-12-25T17:57:09Z",
-    "track": 102,
-    "vrate": 1408
+    "time": "2026-12-26T09:06:54Z",
+    "track": 75,
+    "vrate": -640
    },
    "route": {
     "destination": {
@@ -23041,20 +24114,20 @@
      "name": "Istanbul"
     },
     "origin": {
-     "iata": "ZRH",
-     "name": "Zurich"
+     "iata": "BEG",
+     "name": "Belgrade"
     },
     "source": "Virtual Radar Server standing data"
    },
    "routeCache": {
-    "callsign": "THY4LW",
+    "callsign": "THY1SQ",
     "stops": [
      {
-      "iata": "ZRH",
-      "icao": "LSZH",
-      "lat": 47.464699,
-      "lon": 8.54917,
-      "name": "Zürich"
+      "iata": "BEG",
+      "icao": "LYBE",
+      "lat": 44.818401,
+      "lon": 20.309099,
+      "name": "Belgrad"
      },
      {
       "iata": "IST",
@@ -23067,7 +24140,7 @@
    },
    "routeNote": null,
    "since": null,
-   "state": "last_seen"
+   "state": "airborne"
   },
   "TC-LGH": {
    "airport": null,
@@ -23154,79 +24227,79 @@
    "eta": null,
    "near": {
     "iata": "SAW",
-    "km": 57,
+    "km": 12,
     "name": "Pendik"
    },
    "observed": {
-    "alt_ft": 19900,
-    "callsign": "PGT4090",
+    "alt_ft": 2050,
+    "callsign": "PGT43PH",
     "ground": false,
-    "gs_kt": 331,
-    "lat": 40.7579,
-    "lon": 29.9564,
+    "gs_kt": 146,
+    "lat": 40.8429,
+    "lon": 29.1891,
     "source": "adsb.lol",
-    "time": "2026-12-25T17:57:09Z",
-    "track": 110,
-    "vrate": 2432
+    "time": "2026-12-26T09:06:54Z",
+    "track": 64,
+    "vrate": -768
    },
    "route": null,
    "routeCache": {
-    "callsign": "PGT4090",
+    "callsign": "PGT43PH",
     "stops": []
    },
    "routeNote": "no route listed for this callsign",
    "since": null,
-   "state": "last_seen"
+   "state": "airborne"
   },
   "TC-SMF": {
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": "2026-12-26T04:40:00Z",
+   "eta": "2026-12-26T11:25:00Z",
    "near": {
-    "iata": "BTS",
-    "km": 88,
-    "name": "Bratislava"
+    "iata": "BBU",
+    "km": 131,
+    "name": "Bucharest"
    },
    "observed": {
-    "alt_ft": 37000,
-    "callsign": "SXS67W",
+    "alt_ft": 38000,
+    "callsign": "SXS2FA",
     "ground": false,
-    "gs_kt": 470,
-    "lat": 47.3974,
-    "lon": 17.4387,
+    "gs_kt": 461,
+    "lat": 43.331,
+    "lon": 25.9283,
     "source": "adsb.lol",
-    "time": "2026-12-26T02:40:08Z",
-    "track": 138,
-    "vrate": 64
+    "time": "2026-12-26T09:06:54Z",
+    "track": 314,
+    "vrate": 0
    },
    "route": {
     "destination": {
-     "iata": "AYT",
-     "name": "Antalya"
+     "iata": "TLL",
+     "name": "Tallinn"
     },
     "origin": {
-     "iata": "HAJ",
-     "name": "Hannover"
+     "iata": "AYT",
+     "name": "Antalya"
     },
     "source": "Virtual Radar Server standing data"
    },
    "routeCache": {
-    "callsign": "SXS67W",
+    "callsign": "SXS2FA",
     "stops": [
-     {
-      "iata": "HAJ",
-      "icao": "EDDV",
-      "lat": 52.461102,
-      "lon": 9.68508,
-      "name": "Hannover"
-     },
      {
       "iata": "AYT",
       "icao": "LTAI",
       "lat": 36.898701,
       "lon": 30.800501,
       "name": "Antalya"
+     },
+     {
+      "iata": "TLL",
+      "icao": "EETN",
+      "lat": 59.4133,
+      "lon": 24.8328,
+      "name": "Tallinn"
      }
     ]
    },
@@ -23269,28 +24342,28 @@
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": null,
+   "eta": "2026-12-26T12:20:00Z",
    "near": {
-    "iata": "HLP",
-    "km": 49,
-    "name": "Jakarta"
+    "iata": "MNL",
+    "km": 38,
+    "name": "Manila"
    },
    "observed": {
-    "alt_ft": 9800,
-    "callsign": "RBA735",
+    "alt_ft": 35000,
+    "callsign": "RBA651",
     "ground": false,
-    "gs_kt": 246,
-    "lat": -5.98,
-    "lon": 107.2225,
+    "gs_kt": 458,
+    "lat": 14.8354,
+    "lon": 120.9251,
     "source": "adsb.lol",
-    "time": "2026-12-25T04:58:24Z",
-    "track": 279,
-    "vrate": -1600
+    "time": "2026-12-26T09:06:54Z",
+    "track": 344,
+    "vrate": 0
    },
    "route": {
     "destination": {
-     "iata": "CGK",
-     "name": "Jakarta"
+     "iata": "ICN",
+     "name": "Seoul Incheon"
     },
     "origin": {
      "iata": "BWN",
@@ -23299,7 +24372,7 @@
     "source": "Virtual Radar Server standing data"
    },
    "routeCache": {
-    "callsign": "RBA735",
+    "callsign": "RBA651",
     "stops": [
      {
       "iata": "BWN",
@@ -23309,67 +24382,67 @@
       "name": "Bandar Seri Begawan"
      },
      {
-      "iata": "CGK",
-      "icao": "WIII",
-      "lat": -6.12557,
-      "lon": 106.655998,
-      "name": "Jakarta"
+      "iata": "ICN",
+      "icao": "RKSI",
+      "lat": 37.469101,
+      "lon": 126.450996,
+      "name": "Seoul"
      }
     ]
    },
    "routeNote": null,
    "since": null,
-   "state": "last_seen"
+   "state": "airborne"
   },
   "VH-8VI": {
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": "2026-12-26T09:35:00Z",
+   "eta": "2026-12-26T12:55:00Z",
    "near": {
-    "iata": "BNE",
-    "km": 21,
-    "name": "Brisbane"
+    "iata": "PER",
+    "km": 244,
+    "name": "Perth"
    },
    "observed": {
-    "alt_ft": 5375,
-    "callsign": "VOZ466",
+    "alt_ft": 29150,
+    "callsign": "VOZ471",
     "ground": false,
-    "gs_kt": 289,
-    "lat": -27.2845,
-    "lon": 153.2956,
+    "gs_kt": 495,
+    "lat": -32.3657,
+    "lon": 118.5066,
     "source": "adsb.lol",
-    "time": "2026-12-26T02:40:09Z",
+    "time": "2026-12-26T09:06:54Z",
     "track": 87,
-    "vrate": 960
+    "vrate": 1216
    },
    "route": {
     "destination": {
-     "iata": "PER",
-     "name": "Perth"
-    },
-    "origin": {
      "iata": "BNE",
      "name": "Brisbane"
+    },
+    "origin": {
+     "iata": "PER",
+     "name": "Perth"
     },
     "source": "Virtual Radar Server standing data"
    },
    "routeCache": {
-    "callsign": "VOZ466",
+    "callsign": "VOZ471",
     "stops": [
-     {
-      "iata": "BNE",
-      "icao": "YBBN",
-      "lat": -27.384199,
-      "lon": 153.117004,
-      "name": "Brisbane"
-     },
      {
       "iata": "PER",
       "icao": "YPPH",
       "lat": -31.9403,
       "lon": 115.967003,
       "name": "Perth"
+     },
+     {
+      "iata": "BNE",
+      "icao": "YBBN",
+      "lat": -27.384199,
+      "lon": 153.117004,
+      "name": "Brisbane"
      }
     ]
    },
@@ -23379,16 +24452,55 @@
   },
   "VH-EBS": {
    "airport": null,
-   "basis": null,
+   "basis": "observed",
    "error": null,
-   "eta": null,
+   "eta": "2026-12-26T10:15:00Z",
    "near": null,
-   "observed": null,
-   "route": null,
-   "routeCache": null,
+   "observed": {
+    "alt_ft": 41000,
+    "callsign": "QFA50",
+    "ground": false,
+    "gs_kt": 482,
+    "lat": -30.2074,
+    "lon": 146.1548,
+    "source": "adsb.fi",
+    "time": "2026-12-26T09:06:38Z",
+    "track": 181,
+    "vrate": 0
+   },
+   "route": {
+    "destination": {
+     "iata": "MEL",
+     "name": "Melbourne"
+    },
+    "origin": {
+     "iata": "NRT",
+     "name": "Narita"
+    },
+    "source": "Virtual Radar Server standing data"
+   },
+   "routeCache": {
+    "callsign": "QFA50",
+    "stops": [
+     {
+      "iata": "NRT",
+      "icao": "RJAA",
+      "lat": 35.764702,
+      "lon": 140.386002,
+      "name": "Tokyo"
+     },
+     {
+      "iata": "MEL",
+      "icao": "YMML",
+      "lat": -37.673302,
+      "lon": 144.843002,
+      "name": "Melbourne"
+     }
+    ]
+   },
    "routeNote": null,
    "since": null,
-   "state": "unknown"
+   "state": "airborne"
   },
   "VH-EBV": {
    "airport": null,
@@ -23407,7 +24519,7 @@
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": "2026-12-26T03:00:00Z",
+   "eta": null,
    "near": {
     "iata": "MEL",
     "km": 172,
@@ -23457,13 +24569,13 @@
    },
    "routeNote": null,
    "since": null,
-   "state": "airborne"
+   "state": "last_seen"
   },
   "VH-VYK": {
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": "2026-12-26T03:00:00Z",
+   "eta": null,
    "near": {
     "iata": "WSI",
     "km": 106,
@@ -23513,7 +24625,7 @@
    },
    "routeNote": null,
    "since": null,
-   "state": "airborne"
+   "state": "last_seen"
   },
   "VH-X4A": {
    "airport": {
@@ -23638,13 +24750,13 @@
    },
    "routeNote": "callsign covers several legs",
    "since": null,
-   "state": "airborne"
+   "state": "last_seen"
   },
   "VH-ZNJ": {
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": "2026-12-26T18:30:00Z",
+   "eta": null,
    "near": {
     "iata": "NTL",
     "km": 145,
@@ -23694,13 +24806,13 @@
    },
    "routeNote": null,
    "since": null,
-   "state": "airborne"
+   "state": "last_seen"
   },
   "VN-A327": {
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": "2026-12-26T02:55:00Z",
+   "eta": null,
    "near": {
     "iata": "HAN",
     "km": 40,
@@ -23750,7 +24862,7 @@
    },
    "routeNote": null,
    "since": null,
-   "state": "airborne"
+   "state": "last_seen"
   },
   "VN-A868": {
    "airport": null,
@@ -23942,35 +25054,25 @@
    "error": null,
    "eta": null,
    "near": {
-    "iata": "LKO",
-    "km": 70,
-    "name": "Lucknow"
+    "iata": "JAI",
+    "km": 7,
+    "name": "Jaipur"
    },
    "observed": {
-    "alt_ft": 40275,
-    "callsign": "AIC314",
+    "alt_ft": 38000,
+    "callsign": "AIC43Z",
     "ground": false,
-    "gs_kt": 529,
-    "lat": 26.9872,
-    "lon": 80.2255,
-    "source": "adsb.lol",
-    "time": "2026-12-25T17:57:09Z",
-    "track": 111,
-    "vrate": 928
+    "gs_kt": 371,
+    "lat": 26.7608,
+    "lon": 75.8105,
+    "source": "adsb.fi",
+    "time": "2026-12-26T09:06:54Z",
+    "track": 201,
+    "vrate": 64
    },
-   "route": {
-    "destination": {
-     "iata": "HKG",
-     "name": "Hong Kong"
-    },
-    "origin": {
-     "iata": "DEL",
-     "name": "Delhi"
-    },
-    "source": "Virtual Radar Server standing data"
-   },
+   "route": null,
    "routeCache": {
-    "callsign": "AIC314",
+    "callsign": "AIC43Z",
     "stops": [
      {
       "iata": "DEL",
@@ -23980,23 +25082,23 @@
       "name": "New Delhi"
      },
      {
-      "iata": "HKG",
-      "icao": "VHHH",
-      "lat": 22.308901,
-      "lon": 113.915001,
-      "name": "Hong Kong"
+      "iata": "MXP",
+      "icao": "LIMC",
+      "lat": 45.6306,
+      "lon": 8.72811,
+      "name": "Milan"
      }
     ]
    },
-   "routeNote": null,
+   "routeNote": "listed route does not fit the heading",
    "since": null,
-   "state": "last_seen"
+   "state": "airborne"
   },
   "VT-ATV": {
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": "2026-12-26T03:00:00Z",
+   "eta": null,
    "near": {
     "iata": "JAI",
     "km": 75,
@@ -24046,7 +25148,7 @@
    },
    "routeNote": null,
    "since": null,
-   "state": "airborne"
+   "state": "last_seen"
   },
   "VT-BWV": {
    "airport": null,
@@ -24106,16 +25208,31 @@
   },
   "VT-CIN": {
    "airport": null,
-   "basis": null,
+   "basis": "observed",
    "error": null,
    "eta": null,
-   "near": null,
-   "observed": null,
+   "near": {
+    "iata": "DMK",
+    "km": 288,
+    "name": "Bangkok Don Mueang"
+   },
+   "observed": {
+    "alt_ft": null,
+    "callsign": null,
+    "ground": false,
+    "gs_kt": null,
+    "lat": 14.1638,
+    "lon": 97.9538,
+    "source": "adsb.lol",
+    "time": "2026-12-26T09:03:49Z",
+    "track": null,
+    "vrate": null
+   },
    "route": null,
    "routeCache": null,
-   "routeNote": null,
+   "routeNote": "no callsign",
    "since": null,
-   "state": "unknown"
+   "state": "airborne"
   },
   "VT-GHC": {
    "airport": null,
@@ -24134,23 +25251,23 @@
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": null,
+   "eta": "2026-12-26T11:05:00Z",
    "near": {
-    "iata": "BJX",
-    "km": 63,
-    "name": "Silao"
+    "iata": "TUS",
+    "km": 223,
+    "name": "Tucson"
    },
    "observed": {
-    "alt_ft": 37000,
-    "callsign": "AMX703",
+    "alt_ft": 32025,
+    "callsign": "AMX1191",
     "ground": false,
-    "gs_kt": 499,
-    "lat": 21.0113,
-    "lon": -100.8691,
+    "gs_kt": 563,
+    "lat": 31.1674,
+    "lon": -113.0179,
     "source": "adsb.lol",
-    "time": "2026-12-25T17:57:09Z",
-    "track": 127,
-    "vrate": 0
+    "time": "2026-12-26T09:06:54Z",
+    "track": 129,
+    "vrate": 1280
    },
    "route": {
     "destination": {
@@ -24158,20 +25275,20 @@
      "name": "Mexico City"
     },
     "origin": {
-     "iata": "HMO",
-     "name": "Hermosillo"
+     "iata": "MXL",
+     "name": "Mexicali"
     },
     "source": "Virtual Radar Server standing data"
    },
    "routeCache": {
-    "callsign": "AMX703",
+    "callsign": "AMX1191",
     "stops": [
      {
-      "iata": "HMO",
-      "icao": "MMHO",
-      "lat": 29.0959,
-      "lon": -111.047997,
-      "name": "Hermosillo"
+      "iata": "MXL",
+      "icao": "MMML",
+      "lat": 32.6306,
+      "lon": -115.241997,
+      "name": "Mexicali"
      },
      {
       "iata": "MEX",
@@ -24184,7 +25301,7 @@
    },
    "routeNote": null,
    "since": null,
-   "state": "last_seen"
+   "state": "airborne"
   },
   "XA-VDP": {
    "airport": null,
@@ -24302,7 +25419,7 @@
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": "2026-12-26T05:15:00Z",
+   "eta": null,
    "near": {
     "iata": "GUA",
     "km": 101,
@@ -24352,57 +25469,57 @@
    },
    "routeNote": null,
    "since": null,
-   "state": "airborne"
+   "state": "last_seen"
   },
   "XA-VUR": {
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": "2026-12-26T04:10:00Z",
+   "eta": "2026-12-26T12:05:00Z",
    "near": {
-    "iata": "SAT",
-    "km": 67,
-    "name": "San Antonio"
+    "iata": "TIJ",
+    "km": 76,
+    "name": "Tijuana"
    },
    "observed": {
-    "alt_ft": 34000,
-    "callsign": "VOI7843",
+    "alt_ft": 22100,
+    "callsign": "VOI187",
     "ground": false,
-    "gs_kt": 362,
-    "lat": 28.9298,
-    "lon": -98.5328,
+    "gs_kt": 433,
+    "lat": 32.0939,
+    "lon": -116.3532,
     "source": "adsb.lol",
-    "time": "2026-12-26T02:40:08Z",
-    "track": 212,
-    "vrate": 0
+    "time": "2026-12-26T09:06:54Z",
+    "track": 125,
+    "vrate": 1600
    },
    "route": {
     "destination": {
-     "iata": "AGU",
-     "name": "Aguascalientes"
+     "iata": "MEX",
+     "name": "Mexico City"
     },
     "origin": {
-     "iata": "MDW",
-     "name": "Chicago"
+     "iata": "TIJ",
+     "name": "Tijuana"
     },
     "source": "Virtual Radar Server standing data"
    },
    "routeCache": {
-    "callsign": "VOI7843",
+    "callsign": "VOI187",
     "stops": [
      {
-      "iata": "MDW",
-      "icao": "KMDW",
-      "lat": 41.785999,
-      "lon": -87.752403,
-      "name": "Chicago"
+      "iata": "TIJ",
+      "icao": "MMTJ",
+      "lat": 32.5411,
+      "lon": -116.970001,
+      "name": "Tijuana"
      },
      {
-      "iata": "AGU",
-      "icao": "MMAS",
-      "lat": 21.705601,
-      "lon": -102.318001,
-      "name": "Aguascalientes"
+      "iata": "MEX",
+      "icao": "MMMX",
+      "lat": 19.4363,
+      "lon": -99.072098,
+      "name": "Mexico City"
      }
     ]
    },
@@ -24534,38 +25651,25 @@
   },
   "YL-ABN": {
    "airport": null,
-   "basis": null,
-   "error": null,
-   "eta": null,
-   "near": null,
-   "observed": null,
-   "route": null,
-   "routeCache": null,
-   "routeNote": null,
-   "since": null,
-   "state": "unknown"
-  },
-  "YL-ABX": {
-   "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": null,
+   "eta": "2026-12-26T11:15:00Z",
    "near": {
-    "iata": "STN",
-    "km": 57,
-    "name": "London"
+    "iata": "EIN",
+    "km": 46,
+    "name": "Eindhoven"
    },
    "observed": {
-    "alt_ft": 25000,
-    "callsign": "BTI6BM",
+    "alt_ft": 15850,
+    "callsign": "BTI60L",
     "ground": false,
-    "gs_kt": 439,
-    "lat": 51.8966,
-    "lon": 1.0689,
+    "gs_kt": 382,
+    "lat": 51.3241,
+    "lon": 4.7489,
     "source": "adsb.lol",
-    "time": "2026-12-25T17:57:09Z",
-    "track": 66,
-    "vrate": 1152
+    "time": "2026-12-26T09:06:54Z",
+    "track": 36,
+    "vrate": 1920
    },
    "route": {
     "destination": {
@@ -24573,20 +25677,20 @@
      "name": "Riga"
     },
     "origin": {
-     "iata": "LGW",
-     "name": "London"
+     "iata": "BRU",
+     "name": "Zaventem"
     },
     "source": "Virtual Radar Server standing data"
    },
    "routeCache": {
-    "callsign": "BTI6BM",
+    "callsign": "BTI60L",
     "stops": [
      {
-      "iata": "LGW",
-      "icao": "EGKK",
-      "lat": 51.148102,
-      "lon": -0.190278,
-      "name": "London"
+      "iata": "BRU",
+      "icao": "EBBR",
+      "lat": 50.901402,
+      "lon": 4.48444,
+      "name": "Brussels"
      },
      {
       "iata": "RIX",
@@ -24599,7 +25703,63 @@
    },
    "routeNote": null,
    "since": null,
-   "state": "last_seen"
+   "state": "airborne"
+  },
+  "YL-ABX": {
+   "airport": null,
+   "basis": "observed",
+   "error": null,
+   "eta": "2026-12-26T09:45:00Z",
+   "near": {
+    "iata": "OSR",
+    "km": 85,
+    "name": "Mošnov"
+   },
+   "observed": {
+    "alt_ft": 36000,
+    "callsign": "BTI8DP",
+    "ground": false,
+    "gs_kt": 464,
+    "lat": 50.1074,
+    "lon": 17.1181,
+    "source": "adsb.lol",
+    "time": "2026-12-26T09:06:54Z",
+    "track": 219,
+    "vrate": -32
+   },
+   "route": {
+    "destination": {
+     "iata": "SZG",
+     "name": "Salzburg"
+    },
+    "origin": {
+     "iata": "TLL",
+     "name": "Tallinn"
+    },
+    "source": "Virtual Radar Server standing data"
+   },
+   "routeCache": {
+    "callsign": "BTI8DP",
+    "stops": [
+     {
+      "iata": "TLL",
+      "icao": "EETN",
+      "lat": 59.4133,
+      "lon": 24.8328,
+      "name": "Tallinn"
+     },
+     {
+      "iata": "SZG",
+      "icao": "LOWS",
+      "lat": 47.793301,
+      "lon": 13.0043,
+      "name": "Salzburg"
+     }
+    ]
+   },
+   "routeNote": null,
+   "since": null,
+   "state": "airborne"
   },
   "YL-CSJ": {
    "airport": null,
@@ -24642,16 +25802,59 @@
   },
   "ZK-NNA": {
    "airport": null,
-   "basis": null,
+   "basis": "observed",
    "error": null,
-   "eta": null,
-   "near": null,
-   "observed": null,
-   "route": null,
-   "routeCache": null,
+   "eta": "2026-12-26T11:25:00Z",
+   "near": {
+    "iata": "SYD",
+    "km": 214,
+    "name": "Sydney"
+   },
+   "observed": {
+    "alt_ft": 28050,
+    "callsign": "ANZ112",
+    "ground": false,
+    "gs_kt": 488,
+    "lat": -34.6527,
+    "lon": 153.3448,
+    "source": "adsb.lol",
+    "time": "2026-12-26T09:06:54Z",
+    "track": 105,
+    "vrate": 1024
+   },
+   "route": {
+    "destination": {
+     "iata": "AKL",
+     "name": "Auckland"
+    },
+    "origin": {
+     "iata": "SYD",
+     "name": "Sydney"
+    },
+    "source": "Virtual Radar Server standing data"
+   },
+   "routeCache": {
+    "callsign": "ANZ112",
+    "stops": [
+     {
+      "iata": "SYD",
+      "icao": "YSSY",
+      "lat": -33.946098,
+      "lon": 151.177002,
+      "name": "Sydney"
+     },
+     {
+      "iata": "AKL",
+      "icao": "NZAA",
+      "lat": -37.008099,
+      "lon": 174.792007,
+      "name": "Auckland"
+     }
+    ]
+   },
    "routeNote": null,
    "since": null,
-   "state": "unknown"
+   "state": "airborne"
   },
   "ZK-NZE": {
    "airport": null,
@@ -24768,38 +25971,27 @@
    "state": "on_ground"
   },
   "ZK-OYB": {
-   "airport": null,
+   "airport": {
+    "iata": "AKL",
+    "name": "Auckland"
+   },
    "basis": "observed",
    "error": null,
-   "eta": "2026-12-26T03:10:00Z",
-   "near": {
-    "iata": "WLG",
-    "km": 192,
-    "name": "Wellington"
-   },
+   "eta": null,
+   "near": null,
    "observed": {
-    "alt_ft": 29000,
-    "callsign": "ANZ436",
-    "ground": false,
-    "gs_kt": 462,
-    "lat": -39.5982,
-    "lon": 174.8093,
+    "alt_ft": 0,
+    "callsign": "ANZ628",
+    "ground": true,
+    "gs_kt": 24,
+    "lat": -37.0097,
+    "lon": 174.7879,
     "source": "adsb.lol",
-    "time": "2026-12-26T02:40:08Z",
-    "track": 0,
-    "vrate": 64
+    "time": "2026-12-26T09:06:51Z",
+    "track": null,
+    "vrate": null
    },
-   "route": {
-    "destination": {
-     "iata": "AKL",
-     "name": "Auckland"
-    },
-    "origin": {
-     "iata": "WLG",
-     "name": "Wellington"
-    },
-    "source": "Virtual Radar Server standing data"
-   },
+   "route": null,
    "routeCache": {
     "callsign": "ANZ436",
     "stops": [
@@ -24820,8 +26012,8 @@
     ]
    },
    "routeNote": null,
-   "since": null,
-   "state": "airborne"
+   "since": "2026-12-26T09:06:51Z",
+   "state": "on_ground"
   },
   "ZS-FGZ": {
    "airport": {
@@ -24941,57 +26133,57 @@
    "airport": null,
    "basis": "observed",
    "error": null,
-   "eta": null,
+   "eta": "2026-12-26T09:35:00Z",
    "near": {
     "iata": "JNB",
-    "km": 38,
+    "km": 125,
     "name": "Johannesburg"
    },
    "observed": {
-    "alt_ft": 10250,
-    "callsign": "LNK932W",
+    "alt_ft": 25500,
+    "callsign": "LNK871S",
     "ground": false,
-    "gs_kt": 291,
-    "lat": -26.4496,
-    "lon": 28.0899,
+    "gs_kt": 436,
+    "lat": -25.4187,
+    "lon": 29.2045,
     "source": "adsb.lol",
-    "time": "2026-12-25T17:57:09Z",
-    "track": 43,
-    "vrate": -1024
+    "time": "2026-12-26T09:06:54Z",
+    "track": 58,
+    "vrate": 1216
    },
    "route": {
     "destination": {
-     "iata": "JNB",
-     "name": "Johannesburg"
+     "iata": "HDS",
+     "name": "Hoedspruit"
     },
     "origin": {
-     "iata": "CPT",
-     "name": "Cape Town"
+     "iata": "JNB",
+     "name": "Johannesburg"
     },
     "source": "Virtual Radar Server standing data"
    },
    "routeCache": {
-    "callsign": "LNK932W",
+    "callsign": "LNK871S",
     "stops": [
-     {
-      "iata": "CPT",
-      "icao": "FACT",
-      "lat": -33.964802,
-      "lon": 18.6017,
-      "name": "Cape Town"
-     },
      {
       "iata": "JNB",
       "icao": "FAOR",
       "lat": -26.1392,
       "lon": 28.246,
       "name": "Johannesburg"
+     },
+     {
+      "iata": "HDS",
+      "icao": "FAHS",
+      "lat": -24.368601,
+      "lon": 31.0487,
+      "name": "Hoedspruit"
      }
     ]
    },
    "routeNote": null,
    "since": null,
-   "state": "last_seen"
+   "state": "airborne"
   }
  },
  "schema": 1,
